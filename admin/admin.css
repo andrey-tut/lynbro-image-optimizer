@@ -1,0 +1,699 @@
+/**
+ * Lynbro Image Optimizer — admin styles.
+ *
+ * Shares the Lynbro design tokens with the rest of the suite (green #1a7f5a,
+ * soft #f3f8f5, line #e2ebe6, accent #c8102e) so every plugin feels like a
+ * sibling: same tabs, cards, buttons and status badges.
+ */
+
+.lynbro-io-settings,
+.lynbro-io-dashboard {
+	--lynbro-green: #1a7f5a;
+	--lynbro-green-dark: #145f43;
+	--lynbro-soft: #f3f8f5;
+	--lynbro-line: #e2ebe6;
+	--lynbro-accent: #c8102e;
+}
+
+/* ---------- Tabs ---------- */
+.lynbro-io-settings .lynbro-io-tabs {
+	margin-bottom: 0;
+}
+
+.lynbro-io-settings .lynbro-io-tabs .nav-tab-active,
+.lynbro-io-settings .lynbro-io-tabs .nav-tab-active:focus,
+.lynbro-io-settings .lynbro-io-tabs .nav-tab-active:hover {
+	border-bottom: 1px solid #fff;
+	box-shadow: inset 0 3px 0 var(--lynbro-green);
+	color: var(--lynbro-green-dark);
+}
+
+.lynbro-io-settings .lynbro-io-tab-panel {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+	padding: 4px 16px 16px;
+	margin-bottom: 16px;
+}
+
+/* ---------- Status / quick-start block ---------- */
+.lynbro-io-status {
+	margin: 16px 0;
+	padding: 14px 18px;
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	border-left: 4px solid var(--lynbro-green);
+	border-radius: 6px;
+}
+
+.lynbro-io-status__headline {
+	margin: 0 0 8px;
+	font-size: 14px;
+}
+
+.lynbro-io-status__dot {
+	margin-right: 4px;
+}
+
+.lynbro-io-status__items {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 22px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: 13px;
+}
+
+.lynbro-io-status__items li {
+	margin: 0;
+}
+
+.lynbro-io-status__label {
+	font-weight: 600;
+	color: #50575e;
+}
+
+/* ---------- Badges ---------- */
+.lynbro-io-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 12px;
+	font-weight: 600;
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	background: #e5e5e5;
+	color: #1d2327;
+}
+
+.lynbro-io-badge--ok {
+	background: var(--lynbro-green);
+	color: #fff;
+}
+
+.lynbro-io-badge--live {
+	background: var(--lynbro-soft);
+	color: var(--lynbro-green-dark);
+	border: 1px solid var(--lynbro-line);
+}
+
+.lynbro-io-badge--soon {
+	background: #f6f7f7;
+	color: #646970;
+	border: 1px solid #dcdcde;
+}
+
+/* ---------- Statistics: stat cards ---------- */
+.lynbro-io-stat-cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin: 16px 0 8px;
+}
+
+.lynbro-io-stat-card {
+	flex: 1 1 160px;
+	min-width: 160px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 16px 18px;
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	border-radius: 8px;
+}
+
+.lynbro-io-stat-card__value {
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.1;
+	color: var(--lynbro-green-dark);
+	font-variant-numeric: tabular-nums;
+}
+
+.lynbro-io-stat-card__label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+/* ---------- Statistics: before/after bar ---------- */
+.lynbro-io-sizebar {
+	max-width: 640px;
+	margin: 8px 0 20px;
+}
+
+.lynbro-io-sizebar__track {
+	position: relative;
+	height: 22px;
+	border-radius: 6px;
+	overflow: hidden;
+	/* Full track is the "original" size (accent); the fill is the "after" size (green). */
+	background: var(--lynbro-accent);
+}
+
+.lynbro-io-sizebar__fill {
+	display: block;
+	height: 100%;
+	background: var(--lynbro-green);
+	border-radius: 6px 0 0 6px;
+	transition: width 0.3s ease;
+}
+
+.lynbro-io-sizebar__legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 22px;
+	margin: 8px 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: 13px;
+}
+
+.lynbro-io-sizebar__legend li {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+}
+
+.lynbro-io-sizebar__swatch {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border-radius: 3px;
+}
+
+.lynbro-io-sizebar__swatch--before {
+	background: var(--lynbro-accent);
+}
+
+.lynbro-io-sizebar__swatch--after {
+	background: var(--lynbro-green);
+}
+
+.lynbro-io-stat-table {
+	max-width: 560px;
+}
+
+/* ---------- Bulk progress (Bulk page) ---------- */
+.lynbro-io .lio-progress-wrap {
+	max-width: 600px;
+	margin-top: 16px;
+}
+
+.lynbro-io .lio-progress-bar {
+	height: 18px;
+	background: var(--lynbro-line, #e2e4e7);
+	border-radius: 9px;
+	overflow: hidden;
+}
+
+.lynbro-io .lio-progress-bar span {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: #1a7f5a;
+	transition: width 0.3s ease;
+}
+
+.lynbro-io #lio-progress-text {
+	margin-top: 8px;
+	font-variant-numeric: tabular-nums;
+}
+
+.lynbro-io .lio-flag,
+.lynbro-io-settings .lio-flag {
+	color: #c8102e;
+}
+
+.lynbro-io table.widefat img,
+.lynbro-io-settings table.widefat img {
+	vertical-align: middle;
+	margin-right: 6px;
+	border-radius: 3px;
+}
+
+/* Legacy badge on the Bulk page. */
+.lynbro-io .lynbro-io-badge {
+	background: #1a7f5a;
+	color: #fff;
+}
+
+/* ---------- Device sizes (responsive analysis) ---------- */
+.lynbro-io-settings .lynbro-io-device-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.lynbro-io-settings .lynbro-io-device-progress {
+	max-width: 600px;
+	margin: 8px 0 16px;
+}
+
+.lynbro-io-settings .lynbro-io-device-progress .lio-progress-bar {
+	height: 14px;
+	background: var(--lynbro-line, #e2ebe6);
+	border-radius: 7px;
+	overflow: hidden;
+}
+
+.lynbro-io-settings .lynbro-io-device-progress .lio-progress-bar span {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: var(--lynbro-green);
+	transition: width 0.3s ease;
+}
+
+.lynbro-io-settings .lynbro-io-device-table {
+	margin-top: 8px;
+}
+
+.lynbro-io-settings .lynbro-io-device-table .lio-rightsize-result {
+	margin-left: 8px;
+	font-size: 12px;
+	color: var(--lynbro-green-dark);
+}
+
+.lynbro-io-settings .lynbro-io-device-sep {
+	margin: 24px 0;
+	border: none;
+	border-top: 1px solid var(--lynbro-line);
+}
+
+/* ---------- Tools ---------- */
+.lynbro-io-tool-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.lynbro-io-diagnostics {
+	max-width: 560px;
+}
+
+/* ---------- About ---------- */
+.lynbro-io-about {
+	max-width: 760px;
+}
+
+.lynbro-io-about__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 14px 0 20px;
+}
+
+.lynbro-io-feedback-form {
+	max-width: 760px;
+}
+
+/* ---------- Our Modules ---------- */
+
+
+
+.lynbro-io-module__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.lynbro-io-module__name {
+	margin: 0;
+	font-size: 14px;
+}
+
+.lynbro-io-module__tagline {
+	margin: 0;
+	font-size: 13px;
+	color: #50575e;
+	line-height: 1.5;
+	flex: 1 1 auto;
+}
+
+.lynbro-io-module__action {
+	margin: 4px 0 0;
+}
+
+.lynbro-io-module__hint {
+	font-size: 13px;
+	color: var(--lynbro-green-dark);
+	font-weight: 600;
+}
+
+/* --- AI module actions panel --- */
+.lynbro-io-ai-panel {
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	border-radius: 6px;
+	padding: 16px 18px;
+	margin-top: 8px;
+}
+
+.lynbro-io-ai-out {
+	background: #fff;
+	border: 1px solid var(--lynbro-line);
+	border-radius: 6px;
+	padding: 12px 14px;
+	margin-top: 12px;
+}
+
+.lio-ai-verdict {
+	padding: 8px 12px;
+	border-radius: 4px;
+	font-weight: 600;
+}
+
+.lio-ai-verdict.ok {
+	background: var(--lynbro-soft);
+	color: var(--lynbro-green-dark);
+	border: 1px solid var(--lynbro-line);
+}
+
+.lio-ai-verdict.warn {
+	background: #fcf0f1;
+	color: var(--lynbro-accent);
+	border: 1px solid #f3c9cf;
+}
+
+/* ============================================================
+ * Top-level tool UI (Dashboard, Images, page headers)
+ * ============================================================ */
+
+.lynbro-io-h1 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.lynbro-io-h1 .dashicons {
+	color: var(--lynbro-green);
+	font-size: 26px;
+	width: 26px;
+	height: 26px;
+}
+
+.lynbro-io-intro {
+	font-size: 14px;
+	margin: 4px 0 4px;
+}
+
+.lynbro-io-backlink {
+	text-decoration: none;
+}
+
+.lynbro-io-section-title {
+	font-size: 15px;
+	margin: 24px 0 6px;
+	color: #1d2327;
+}
+
+/* ---------- Dashboard: status hero ---------- */
+.lynbro-io-hero {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 170px, 1fr ) );
+	gap: 14px;
+	margin: 16px 0 10px;
+}
+
+.lynbro-io-hero-card {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 18px 20px;
+	background: #fff;
+	border: 1px solid var(--lynbro-line);
+	border-top: 3px solid var(--lynbro-green);
+	border-radius: 8px;
+}
+
+.lynbro-io-hero-card__value {
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.05;
+	color: var(--lynbro-green-dark);
+	font-variant-numeric: tabular-nums;
+}
+
+.lynbro-io-hero-card__label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.lynbro-io-hero-card--off {
+	border-top-color: #b8c0bb;
+}
+
+.lynbro-io-hero-card--off .lynbro-io-hero-card__value {
+	color: #646970;
+}
+
+/* ---------- Dashboard: compact pills ---------- */
+.lynbro-io-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 8px;
+}
+
+.lynbro-io-pill {
+	display: inline-flex;
+	gap: 5px;
+	align-items: baseline;
+	padding: 3px 11px;
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	border-radius: 20px;
+	font-size: 12px;
+}
+
+.lynbro-io-pill__k {
+	color: #50575e;
+}
+
+.lynbro-io-pill__v {
+	font-weight: 600;
+	color: var(--lynbro-green-dark);
+}
+
+/* ---------- Dashboard: primary actions ---------- */
+.lynbro-io-actions {
+	margin: 8px 0 4px;
+	padding: 16px 18px;
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	border-radius: 8px;
+}
+
+.lynbro-io-actions .button-hero {
+	margin-right: 8px;
+}
+
+.lynbro-io-onboard {
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+	margin: 0 0 12px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.lynbro-io-onboard .dashicons {
+	color: var(--lynbro-green);
+}
+
+.lynbro-io-actions .lio-progress-wrap {
+	max-width: 600px;
+	margin-top: 14px;
+}
+
+.lynbro-io-actions .lio-progress-bar {
+	height: 16px;
+	background: #fff;
+	border: 1px solid var(--lynbro-line);
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.lynbro-io-actions .lio-progress-bar span {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: var(--lynbro-green);
+	transition: width 0.3s ease;
+}
+
+/* ---------- Dashboard: needs-attention cards ---------- */
+.lynbro-io-cards {
+	display: grid;
+	grid-template-columns: repeat( auto-fill, minmax( 300px, 1fr ) );
+	gap: 14px;
+	margin: 8px 0 4px;
+}
+
+.lynbro-io-card {
+	padding: 16px 18px;
+	background: #fff;
+	border: 1px solid var(--lynbro-line);
+	border-radius: 8px;
+}
+
+.lynbro-io-card--warn {
+	border-left: 4px solid var(--lynbro-accent);
+}
+
+.lynbro-io-card h3 {
+	margin: 0 0 6px;
+	font-size: 14px;
+}
+
+.lynbro-io-card p {
+	margin: 0 0 12px;
+	color: #50575e;
+	font-size: 13px;
+}
+
+/* ---------- Dashboard: optional AI card ---------- */
+.lynbro-io-aicta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 14px;
+	margin: 22px 0 8px;
+	padding: 18px 22px;
+	background: #fff;
+	border: 1px solid var(--lynbro-line);
+	border-radius: 10px;
+}
+
+.lynbro-io-aicta--on {
+	background: var(--lynbro-soft);
+	border-color: var(--lynbro-line);
+}
+
+.lynbro-io-aicta__body h2 {
+	margin: 0 0 4px;
+	font-size: 16px;
+	color: var(--lynbro-green-dark);
+}
+
+.lynbro-io-aicta__body p {
+	margin: 0;
+	max-width: 720px;
+	font-size: 13px;
+	color: #3c434a;
+}
+
+/* ---------- Dashboard: defaults reassurance ---------- */
+.lynbro-io-reassure {
+	margin: 18px 0 4px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.lynbro-io-reassure span {
+	color: var(--lynbro-green);
+	font-weight: 700;
+	margin-right: 4px;
+}
+
+/* ---------- Settings: Default badges ---------- */
+.lynbro-io-default-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	background: var(--lynbro-soft);
+	border: 1px solid var(--lynbro-line);
+	color: #50575e;
+	vertical-align: middle;
+}
+
+/* ---------- Images: filter views ---------- */
+.lynbro-io-views {
+	margin: 12px 0 4px;
+}
+
+.lynbro-io-images-bulk {
+	max-width: 600px;
+}
+
+/* AI: selected-image preview + result thumbnail */
+.lio-ai-selected{margin:8px 0 4px}
+.lio-ai-selected-row{display:flex;align-items:center;gap:12px;background:#f3f8f5;border:1px solid #e2ebe6;border-radius:8px;padding:10px 12px;max-width:560px}
+.lio-ai-thumb{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1px solid #e2ebe6;background:#fff;flex:0 0 auto}
+.lynbro-io-ai-out{margin-top:10px;max-width:640px}
+
+/* ---------- Images worklist ---------- */
+.lynbro-io-badge--warn{background:#fce8ea;color:#9b1124;border:1px solid #f1c4cb}
+.lynbro-io-worklist{margin:14px 0 8px}
+.lynbro-io-worklist-bulk{position:sticky;top:32px;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border:1px solid var(--lynbro-line);border-left:4px solid var(--lynbro-green);border-radius:6px;padding:10px 14px;margin:10px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.lynbro-io-worklist-bulk .lio-wl-count{margin-right:6px;font-size:13px}
+.lynbro-io-worklist-bulk .lio-wl-count strong{color:var(--lynbro-green-dark)}
+.lynbro-io-worklist-bulk .lio-wl-danger{color:var(--lynbro-accent);border-color:#e6b3bb}
+.lynbro-io-worklist-bulk .lio-wl-inturn{margin-left:auto;font-style:italic}
+.lynbro-io-worklist-progress{margin:8px 0 12px}
+.lynbro-io-worklist-progress .lio-progress-bar{height:14px;background:var(--lynbro-soft);border:1px solid var(--lynbro-line);border-radius:7px;overflow:hidden}
+.lynbro-io-worklist-progress .lio-wl-fill{display:block;height:100%;background:var(--lynbro-green);transition:width .2s ease}
+.lynbro-io-worklist-table td,.lynbro-io-worklist-table th{vertical-align:middle}
+.lynbro-io-worklist-table .lio-wl-thumb img{width:60px;height:60px;object-fit:cover;border-radius:6px;border:1px solid var(--lynbro-line);background:#fff}
+.lynbro-io-worklist-table .lio-wl-status .lynbro-io-badge{margin:0 4px 4px 0}
+.lynbro-io-worklist-table .lio-wl-ba-val{font-variant-numeric:tabular-nums;color:#646970}
+.lynbro-io-worklist-table .lio-wl-ba-changed{font-weight:600;color:var(--lynbro-green-dark);background:#eaf6f0;border-radius:4px;padding:2px 7px;display:inline-block;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle}
+.lynbro-io-worklist-table .lio-wl-actions{white-space:normal}
+.lynbro-io-worklist-table .lio-wl-actions .button{margin:0 4px 4px 0}
+.lynbro-io-worklist-table .lio-wl-msg{display:block;margin-top:2px}
+.lynbro-io-worklist-table .lio-wl-msg.lio-wl-err{color:var(--lynbro-accent)}
+.lynbro-io-worklist-table .lio-wl-spin{float:none;margin:0 2px;visibility:hidden}
+.lynbro-io-worklist-table .lio-wl-spin.is-active{visibility:visible}
+.lynbro-io-worklist-table tr.lio-wl-changed{animation:lioWlFlash 1.4s ease}
+@keyframes lioWlFlash{0%{background:#fff7cc}100%{background:transparent}}
+
+/* ---------- Accessibility: visible keyboard focus ---------- */
+.lynbro-io-worklist-table .lio-wl-cb:focus-visible,
+.lynbro-io-worklist-table .lio-wl-all:focus-visible{outline:2px solid var(--lynbro-green);outline-offset:2px}
+
+/* ---------- Success toast with Undo (worklist row) ---------- */
+.lio-wl-toast{display:inline-flex;align-items:center;gap:8px;margin-top:4px;padding:3px 10px;border-radius:14px;background:#eaf6f0;border:1px solid #bfe3d0;color:var(--lynbro-green-dark);font-size:12px;font-weight:600;animation:lioToastIn .2s ease}
+.lio-wl-toast .lio-wl-undo{cursor:pointer;background:none;border:none;color:var(--lynbro-accent);font-weight:700;text-decoration:underline;padding:0;font-size:12px}
+.lio-wl-toast.is-gone{opacity:0;transition:opacity .4s ease}
+@keyframes lioToastIn{from{transform:translateY(3px);opacity:0}to{transform:translateY(0);opacity:1}}
+
+/* ---------- Advanced disclosure (AI panel) ---------- */
+.lynbro-io-advanced{margin:8px 0 4px;max-width:560px}
+.lynbro-io-advanced>summary{cursor:pointer;font-weight:600;color:#50575e;padding:4px 0}
+.lynbro-io-advanced>summary:hover{color:var(--lynbro-green-dark)}
+.lynbro-io-advanced p{margin:8px 0}
+
+/* ---------- Clarifying note line ---------- */
+.lynbro-io-note{font-style:italic}
+
+/* ---------- Inline help tooltip ---------- */
+.lio-help{display:inline-block;margin-left:4px;width:16px;height:16px;line-height:15px;text-align:center;border-radius:50%;background:var(--lynbro-soft);border:1px solid var(--lynbro-line);color:#50575e;font-size:11px;font-weight:700;cursor:help;vertical-align:middle}
+.lio-help:hover,.lio-help:focus{background:var(--lynbro-green);color:#fff;border-color:var(--lynbro-green)}
+
+/* ---------- Action sublabels ---------- */
+.lynbro-io-sublabel{display:block;margin:2px 0 0;font-size:12px;color:#50575e}
+
+/* ---------- Dashboard: first-run onboarding checklist ---------- */
+.lynbro-io-onboard-card{margin:16px 0;padding:16px 20px;background:#fff;border:1px solid var(--lynbro-line);border-left:4px solid var(--lynbro-green);border-radius:8px;max-width:720px;position:relative}
+.lynbro-io-onboard-card h2{margin:0 0 4px;font-size:15px;display:flex;align-items:center;gap:6px}
+.lynbro-io-onboard-card h2 .dashicons{color:var(--lynbro-green)}
+.lynbro-io-onboard-card p.lio-onboard-intro{margin:0 0 12px;font-size:13px;color:#50575e}
+.lynbro-io-onboard-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.lynbro-io-onboard-steps li{display:flex;align-items:flex-start;gap:10px;font-size:13px}
+.lynbro-io-onboard-steps .lio-step-box{flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:2px solid var(--lynbro-line);text-align:center;line-height:18px;color:transparent;font-weight:700;font-size:13px}
+.lynbro-io-onboard-steps li.is-done .lio-step-box{background:var(--lynbro-green);border-color:var(--lynbro-green);color:#fff}
+.lynbro-io-onboard-steps li.is-done .lio-step-text{color:#646970;text-decoration:line-through}
+.lynbro-io-onboard-steps .lio-step-opt{font-size:11px;color:#787c82;font-style:italic}
+.lynbro-io-onboard-steps li a{margin-left:4px}
+.lynbro-io-onboard-dismiss{position:absolute;top:10px;right:12px;background:none;border:none;color:#787c82;cursor:pointer;font-size:16px;line-height:1;padding:2px 6px}
+.lynbro-io-onboard-dismiss:hover{color:var(--lynbro-accent)}
+
+/* ---------- Positive / empty states ---------- */
+.lynbro-io-positive{display:flex;align-items:center;gap:8px;margin:10px 0;padding:12px 16px;background:var(--lynbro-soft);border:1px solid var(--lynbro-line);border-left:4px solid var(--lynbro-green);border-radius:8px;font-size:13px;color:#3c434a;max-width:640px}

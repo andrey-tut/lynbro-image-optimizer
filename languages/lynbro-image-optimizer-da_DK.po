@@ -1,0 +1,2999 @@
+# Copyright (C) 2026 Lynbro
+# This file is distributed under the GPLv2 or later.
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Lynbro Image Optimizer 0.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lynbro-image-optimizer/\n"
+"POT-Creation-Date: 2026-06-04T10:57:57+00:00\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: Lynbro <support@lynbro.dk>\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: lynbro-image-optimizer\n"
+
+#: admin/about-tab.php:28
+msgid "About Lynbro Image Optimizer"
+msgstr "Om Lynbro Image Optimizer"
+
+#: admin/about-tab.php:30
+msgid ""
+"Lynbro Image Optimizer is a free, local image optimizer built by Lynbro. It "
+"compresses and converts your images entirely on your own server — no cloud, "
+"no external API, no credits and no monthly limits — and adds a unique where-"
+"used + display-size report so you can find the images that hurt your Core "
+"Web Vitals."
+msgstr ""
+"Lynbro Image Optimizer er en gratis, lokal billedoptimering udviklet af "
+"Lynbro. Den komprimerer og konverterer dine billeder helt på din egen server"
+" – ingen cloud, ingen ekstern API, ingen kreditter og ingen månedlige "
+"begrænsninger – og tilføjer en unik rapport over hvor de bruges + "
+"visningsstørrelse, så du kan finde de billeder, der skader dine Core Web "
+"Vitals."
+
+#: admin/about-tab.php:35
+msgid "Visit Lynbro"
+msgstr "Besøg Lynbro"
+
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr "Pluginnets hjemmeside"
+
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr "Få support"
+
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr "Skriv en anmeldelse"
+
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr "Version og opdateringer"
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr "Installeret version"
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr "Opdateringer"
+
+#: admin/about-tab.php:60
+msgid ""
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
+msgstr ""
+"Opdateringer leveres automatisk via WordPress.org – der er ingen "
+"brugerdefineret opdateringsfunktion, og den gratis version ringer aldrig "
+"hjem."
+
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr "Se ændringslog"
+
+#: admin/about-tab.php:70
+msgid ""
+"Thank you for using Lynbro. Every install and honest review helps a small "
+"studio keep building free, privacy-first plugins."
+msgstr ""
+"Tak, fordi du bruger Lynbro. Hver installation og ærlig anmeldelse hjælper "
+"et lille studie med fortsat at bygge gratis plugins med fokus på privatliv."
+
+#: admin/bulk.php:23 admin/settings.php:140 includes/feedback.php:35
+#: includes/tools.php:22 includes/tools.php:50 includes/tools.php:97
+msgid "You do not have permission to access this page."
+msgstr "Du har ikke tilladelse til at få adgang til denne side."
+
+#: admin/bulk.php:29 admin/settings.php:65 admin/settings.php:66
+msgid "Bulk Optimization"
+msgstr "Batchoptimering"
+
+#: admin/bulk.php:30
+msgid ""
+"Optimize your whole media library in the background, in small batches, with "
+"no per-image limits."
+msgstr ""
+"Optimer hele dit mediebibliotek i baggrunden, i små portioner, uden "
+"begrænsning pr. billede."
+
+#: admin/bulk.php:34
+msgid "Optimize all images"
+msgstr "Optimer alle billeder"
+
+#: admin/bulk.php:35
+msgid "Scan image usage"
+msgstr "Scan billedanvendelse"
+
+#. translators: 1: processed count, 2: total count.
+#: admin/bulk.php:44
+msgid "%1$d of %2$d processed."
+msgstr "%1$d af %2$d behandlet."
+
+#: admin/bulk.php:63
+msgid "Permission denied."
+msgstr "Adgang nægtet."
+
+#: admin/bulk.php:66
+msgid "Invalid request. Please reload the page."
+msgstr "Ugyldig anmodning. Genindlæs venligst siden."
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr "Send feedback"
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+"Har du en idé, et problem eller en forespørgsel? Send den direkte til "
+"udviklerne. Dette er helt valgfrit og sendes kun, når du klikker Send."
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr "Kategori"
+
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr "Besked"
+
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr "Fortæl os, hvad du synes, hvad der mangler, eller hvad der gik galt…"
+
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr "Din e-mail (valgfri)"
+
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr ""
+"Kun hvis du gerne vil have et svar. Lad feltet stå tomt for at sende "
+"anonymt."
+
+#. translators: %s: link to the portal privacy/terms page.
+#: admin/feedback-tab.php:68
+msgid ""
+"Your message, the plugin version and your site domain are sent to the Lynbro"
+" portal. See our %s."
+msgstr ""
+"Din besked, plugin-versionen og dit websites domæne sendes til Lynbro-"
+"portalen. Se vores %s."
+
+#: admin/feedback-tab.php:69
+msgid "Privacy Policy & Terms"
+msgstr "Privatlivspolitik og vilkår"
+
+#: admin/report.php:104
+msgid "Image"
+msgstr "Billede"
+
+#: admin/report.php:105
+msgid "Used in"
+msgstr "Brugt i"
+
+#: admin/report.php:106
+msgid "Where"
+msgstr "Hvor"
+
+#: admin/report.php:107
+msgid "File size (px)"
+msgstr "Filstørrelse (px)"
+
+#: admin/report.php:108
+msgid "Display size (px)"
+msgstr "Visningsstørrelse (px)"
+
+#: admin/report.php:109
+msgid "Oversize"
+msgstr "For stor"
+
+#: admin/report.php:151
+msgid "unknown"
+msgstr "ukendt"
+
+#: admin/report.php:199
+msgid "Featured image"
+msgstr "Fremhævet billede"
+
+#: admin/report.php:200
+msgid "Block editor"
+msgstr "Blokeditor"
+
+#: admin/report.php:201
+msgid "Post content"
+msgstr "Indlæggets indhold"
+
+#: admin/report.php:202
+msgid "Custom field"
+msgstr "Brugerdefineret felt"
+
+#: admin/report.php:203
+msgid "Widget"
+msgstr "Widget"
+
+#: admin/report.php:72
+msgid ""
+"See where each image is used and which images are far larger than the space "
+"they display in."
+msgstr ""
+"Se hvor hvert billede bruges, og hvilke billeder der er meget større end den"
+" plads, de vises i."
+
+#: admin/report.php:77
+msgid "Oversized"
+msgstr "For stort"
+
+#: admin/report.php:78 admin/report.php:204
+msgid "Possibly unused"
+msgstr "Måske ubrugt"
+
+#: admin/report.php:79
+msgid "All"
+msgstr "Alle"
+
+#: admin/report.php:97
+msgid "No results yet. Run a usage scan first."
+msgstr "Ingen resultater endnu. Kør først en brugsscanning."
+
+#: admin/report.php:98
+msgid "Scan now"
+msgstr "Scan nu"
+
+#: admin/settings.php:122
+msgid "Starting…"
+msgstr "Starter…"
+
+#: admin/settings.php:123
+msgid "Processing…"
+msgstr "Behandler…"
+
+#: admin/settings.php:124
+msgid "Finished."
+msgstr "Færdig."
+
+#: admin/settings.php:125
+msgid "Something went wrong. Please retry."
+msgstr "Noget gik galt. Prøv igen."
+
+#: admin/settings.php:148 includes/onboarding.php:28
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: admin/settings.php:149
+msgid "Statistics"
+msgstr "Statistik"
+
+#: admin/settings.php:150
+msgid "Reports"
+msgstr "Rapporter"
+
+#: admin/settings.php:151
+msgid "Tools"
+msgstr "Værktøjer"
+
+#: admin/settings.php:152
+msgid "Feedback"
+msgstr "Feedback"
+
+#: admin/settings.php:153
+msgid "About"
+msgstr "Om"
+
+#: admin/settings.php:154
+msgid "Our Modules"
+msgstr "Vores moduler"
+
+#: admin/settings.php:158 includes/lynbro-modules.php:50
+msgid "Lynbro Image Optimizer"
+msgstr "Lynbro Image Optimizer"
+
+#: admin/settings.php:161
+msgid ""
+"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
+"load and a where-used + display-size report. 100% local — no cloud, no API, "
+"no credits."
+msgstr ""
+"Lokal, kreditfri billedoptimering med WebP/AVIF, smart tilpasning af "
+"størrelse, lazy-load og en hvor-brugt + visningsstørrelse-rapport. 100% "
+"lokalt – ingen cloud, ingen API, ingen kreditter."
+
+#: admin/settings.php:182
+msgid ""
+"Neither the GD nor the Imagick PHP extension is available. Image processing "
+"is disabled until one is installed."
+msgstr ""
+"Hverken GD- eller Imagick-PHP-udvidelsen er tilgængelig. Billedbehandling er"
+" deaktiveret, indtil en af dem er installeret."
+
+#: admin/settings.php:186
+msgid "Compression"
+msgstr "Komprimering"
+
+#: admin/settings.php:189
+msgid "Compression level"
+msgstr "Komprimeringsniveau"
+
+#: admin/settings.php:194
+msgid "Lossless (largest, no quality loss)"
+msgstr "Tabsfri (størst, intet kvalitetstab)"
+
+#: admin/settings.php:195
+msgid "Glossy (recommended balance)"
+msgstr "Glossy (anbefalet balance)"
+
+#: admin/settings.php:196
+msgid "Lossy (smallest files)"
+msgstr "Tabsbaseret (mindste filer)"
+
+#: admin/settings.php:211
+msgid "JPEG quality"
+msgstr "JPEG-kvalitet"
+
+#: admin/settings.php:215
+msgid "Keep originals"
+msgstr "Behold originaler"
+
+#: admin/settings.php:217
+msgid "Back up untouched originals so you can restore them later."
+msgstr ""
+"Lav sikkerhedskopi af uændrede originaler, så du kan gendanne dem senere."
+
+#: admin/settings.php:221
+msgid "Next-gen formats (WebP / AVIF)"
+msgstr "Næste generations formater (WebP / AVIF)"
+
+#: admin/settings.php:224
+msgid "Generate WebP"
+msgstr "Generér WebP"
+
+#: admin/settings.php:226
+msgid "Create WebP versions alongside originals (free, no paywall)."
+msgstr ""
+"Opret WebP-versioner ved siden af originalerne (gratis, ingen betalingsmur)."
+
+#: admin/settings.php:227
+msgid "Your server cannot encode WebP."
+msgstr "Din server kan ikke kode WebP."
+
+#: admin/settings.php:231
+msgid "Generate AVIF"
+msgstr "Generér AVIF"
+
+#: admin/settings.php:233
+msgid "Create AVIF versions (only if your server supports it)."
+msgstr "Opret AVIF-versioner (kun hvis din server understøtter det)."
+
+#: admin/settings.php:234
+msgid "Your server cannot encode AVIF yet. WebP still works."
+msgstr "Din server kan endnu ikke kode AVIF. WebP virker stadig."
+
+#: admin/settings.php:238
+msgid "WebP quality"
+msgstr "WebP-kvalitet"
+
+#: admin/settings.php:242
+msgid "AVIF quality"
+msgstr "AVIF-kvalitet"
+
+#: admin/settings.php:246
+msgid "Serve next-gen"
+msgstr "Lever næste generation"
+
+#: admin/settings.php:248
+msgid ""
+"Deliver WebP/AVIF to supporting browsers via <picture> (safe, no .htaccess "
+"changes)."
+msgstr ""
+"Lever WebP/AVIF til browsere, der understøtter det, via <picture> (sikkert, "
+"uden ændringer i .htaccess)."
+
+#: admin/settings.php:252
+msgid "Smart resize & upload"
+msgstr "Smart tilpasning af størrelse og upload"
+
+#: admin/settings.php:255
+msgid "Resize large uploads"
+msgstr "Tilpas store uploads"
+
+#: admin/settings.php:257
+msgid "Cap new uploads to the dimensions below."
+msgstr "Begræns nye uploads til dimensionerne nedenfor."
+
+#: admin/settings.php:260
+msgid "Max width / height (px)"
+msgstr "Maks. bredde / højde (px)"
+
+#: admin/settings.php:267
+msgid "Auto-optimize on upload"
+msgstr "Automatisk optimering ved upload"
+
+#: admin/settings.php:269
+msgid "Optimize new images automatically when they are uploaded."
+msgstr "Optimer nye billeder automatisk, når de uploades."
+
+#: admin/settings.php:273
+msgid "Lazy-load"
+msgstr "Lazy-load"
+
+#: admin/settings.php:276
+msgid "Lazy-load images"
+msgstr "Lazy-load billeder"
+
+#: admin/settings.php:278
+msgid "Native lazy-load with guaranteed width/height (zero layout shift)."
+msgstr ""
+"Indbygget lazy-load med garanteret bredde/højde (ingen layoutforskydning)."
+
+#: admin/settings.php:281
+msgid "Placeholder"
+msgstr "Pladsholder"
+
+#: admin/settings.php:283
+msgid "Show a low-quality placeholder while images load."
+msgstr "Vis en pladsholder i lav kvalitet, mens billeder indlæses."
+
+#: admin/settings.php:287
+msgid "Usage report"
+msgstr "Brugsrapport"
+
+#: admin/settings.php:290
+msgid "Where-used scanner"
+msgstr "Scanner for brugersteder"
+
+#: admin/settings.php:292
+msgid "Track where each image is used and flag oversized ones."
+msgstr "Spor hvor hvert billede bruges, og marker billeder der er for store."
+
+#: admin/settings.php:295
+msgid "Oversize threshold (×)"
+msgstr "Tærskel for for stor størrelse (×)"
+
+#: admin/settings.php:297
+msgid ""
+"Flag images whose file is at least this many times larger than the display "
+"slot (retina-aware)."
+msgstr ""
+"Marker billeder, hvis fil er mindst så mange gange større end visningsfeltet"
+" (retina-venlig)."
+
+#: admin/settings.php:300
+msgid "Front-end sampler"
+msgstr "Front-end-prøveopsamler"
+
+#: admin/settings.php:302
+msgid ""
+"Refine display sizes using a tiny, admin-only, non-blocking front-end "
+"measurement (opt-in)."
+msgstr ""
+"Forfin visningsstørrelser ved hjælp af en lille, kun-admin, ikke-blokerende "
+"måling på front-end (valgfrit)."
+
+#: admin/settings.php:309
+msgid "Bulk optimize"
+msgstr "Masseoptimering"
+
+#: admin/settings.php:348
+msgid "On"
+msgstr "Til"
+
+#: admin/settings.php:349
+msgid "Off"
+msgstr "Fra"
+
+#: admin/settings.php:350 includes/tools.php:213
+msgid "Yes"
+msgstr "Ja"
+
+#: admin/settings.php:351 includes/tools.php:214
+msgid "No"
+msgstr "Nej"
+
+#: admin/settings.php:356
+msgid "Image optimization is active"
+msgstr "Billedoptimering er aktiv"
+
+#: admin/settings.php:357
+msgid ""
+"It works out of the box — entirely on your own server, with no cloud, no API"
+" and no credits."
+msgstr ""
+"Det virker direkte – helt på din egen server, uden cloud, API eller "
+"kreditter."
+
+#: admin/settings.php:361
+msgid "Engine"
+msgstr "Motor"
+
+#: admin/settings.php:365
+msgid "WebP"
+msgstr "WebP"
+
+#: admin/settings.php:369
+msgid "AVIF"
+msgstr "AVIF"
+
+#: admin/settings.php:373
+msgid "Auto-optimize"
+msgstr "Automatisk optimering"
+
+#: admin/settings.php:56 admin/settings.php:57
+msgid "Image Optimizer"
+msgstr "Billedoptimering"
+
+#: admin/statistics-tab.php:103
+msgid "Coverage"
+msgstr "Dækning"
+
+#: admin/statistics-tab.php:107
+msgid "Images in library"
+msgstr "Billeder i mediebiblioteket"
+
+#: admin/statistics-tab.php:111
+msgid "Optimized"
+msgstr "Optimeret"
+
+#: admin/statistics-tab.php:122
+msgid "Oversized images found"
+msgstr "Overdimensionerede billeder fundet"
+
+#: admin/statistics-tab.php:126
+msgid "View report"
+msgstr "Se rapport"
+
+#: admin/statistics-tab.php:131
+msgid "Possibly unused images"
+msgstr "Muligvis ubrugte billeder"
+
+#: admin/statistics-tab.php:56
+msgid ""
+"A private, local snapshot of what this plugin has done on your site. Every "
+"number is read from your own database — nothing is sent anywhere."
+msgstr ""
+"Et privat, lokalt øjebliksbillede af, hvad dette plugin har gjort på dit "
+"websted. Alle tal læses fra din egen database – intet sendes nogen steder."
+
+#: admin/statistics-tab.php:62
+msgid ""
+"No images have been optimized yet. Upload an image (with auto-optimize on) "
+"or run a bulk optimization to populate these numbers."
+msgstr ""
+"Ingen billeder er blevet optimeret endnu. Upload et billede (med automatisk "
+"optimering slået til), eller kør en masseoptimering for at udfylde disse "
+"tal."
+
+#: admin/statistics-tab.php:63
+msgid "Open Bulk Optimization"
+msgstr "Åbn masseoptimering"
+
+#: admin/statistics-tab.php:70
+msgid "Images optimized"
+msgstr "Billeder optimeret"
+
+#: admin/statistics-tab.php:71
+msgid "Space saved"
+msgstr "Plads sparet"
+
+#: admin/statistics-tab.php:72
+msgid "Average reduction"
+msgstr "Gennemsnitlig reduktion"
+
+#: admin/statistics-tab.php:73
+msgid "WebP files generated"
+msgstr "WebP-filer genereret"
+
+#: admin/statistics-tab.php:75
+msgid "AVIF files generated"
+msgstr "AVIF-filer genereret"
+
+#: admin/statistics-tab.php:80
+msgid "Before vs after"
+msgstr "Før vs. efter"
+
+#. translators: 1: original size, 2: optimized size.
+#: admin/statistics-tab.php:84
+msgid "Original %1$s, optimized %2$s."
+msgstr "Original %1$s, optimeret %2$s."
+
+#. translators: %s: total original size.
+#: admin/statistics-tab.php:94
+msgid "Original: %s"
+msgstr "Original: %s"
+
+#. translators: %s: total optimized size.
+#: admin/statistics-tab.php:98
+msgid "Optimized: %s"
+msgstr "Optimeret: %s"
+
+#: admin/tools-tab.php:27
+msgid "Import / export settings"
+msgstr "Importér / eksportér indstillinger"
+
+#: admin/tools-tab.php:28
+msgid ""
+"Move your configuration between sites. Export downloads a JSON file; import "
+"overwrites the current settings."
+msgstr ""
+"Flyt din konfiguration mellem sites. Eksport downloader en JSON-fil; import "
+"overskriver de aktuelle indstillinger."
+
+#: admin/tools-tab.php:31
+msgid "Export settings (JSON)"
+msgstr "Eksportér indstillinger (JSON)"
+
+#: admin/tools-tab.php:40
+msgid "Import settings"
+msgstr "Importér indstillinger"
+
+#: admin/tools-tab.php:45
+msgid "Maintenance"
+msgstr "Vedligeholdelse"
+
+#: admin/tools-tab.php:46
+msgid ""
+"These actions run in the background, in small batches. Your original images "
+"are never deleted."
+msgstr ""
+"Disse handlinger kører i baggrunden i små batcher. Dine originale billeder "
+"slettes aldrig."
+
+#: admin/tools-tab.php:50
+msgid "Restore all originals"
+msgstr "Gendan alle originaler"
+
+#: admin/tools-tab.php:56
+msgid "Restore originals"
+msgstr "Gendan originaler"
+
+#: admin/tools-tab.php:58
+msgid ""
+"Replaces optimized files with the backed-up originals (only available when "
+"“Keep originals” was on)."
+msgstr ""
+"Erstatter optimerede filer med de sikkerhedskopierede originaler (kun "
+"tilgængelig, når “Behold originaler” var slået til)."
+
+#: admin/tools-tab.php:62
+msgid "Regenerate WebP / AVIF"
+msgstr "Generér WebP / AVIF igen"
+
+#: admin/tools-tab.php:68
+msgid "Regenerate next-gen"
+msgstr "Generér næste generation igen"
+
+#: admin/tools-tab.php:70
+msgid ""
+"Re-runs optimization on every image with the current settings, rebuilding "
+"WebP/AVIF siblings."
+msgstr ""
+"Kører optimering igen på hvert billede med de aktuelle indstillinger og "
+"genskaber WebP/AVIF-søskende."
+
+#: admin/tools-tab.php:74
+msgid "Clear optimization data"
+msgstr "Ryd optimeringsdata"
+
+#: admin/tools-tab.php:77
+msgid ""
+"Clear all optimization records and the usage report cache? Your images and "
+"settings will not be changed."
+msgstr ""
+"Ryd alle optimeringsposter og cache for anvendelsesrapporten? Dine billeder "
+"og indstillinger ændres ikke."
+
+#: admin/tools-tab.php:81
+msgid "Clear data"
+msgstr "Ryd data"
+
+#: admin/tools-tab.php:83
+msgid ""
+"Forgets per-image optimization state and empties the where-used cache. Files"
+" on disk are left in place."
+msgstr ""
+"Glemmer optimeringsstatus pr. billede og tømmer cache for hvor-brugt. "
+"Filerne på disken bliver liggende."
+
+#: admin/tools-tab.php:90
+msgid "Diagnostics"
+msgstr "Diagnostik"
+
+#: includes/engine.php:201
+msgid "No image library found (GD or Imagick required)."
+msgstr "Intet billedbibliotek fundet (GD eller Imagick kræves)."
+
+#: includes/engine.php:204 includes/engine.php:205
+msgid "yes"
+msgstr "ja"
+
+#: includes/engine.php:204 includes/engine.php:205
+msgid "no"
+msgstr "nej"
+
+#. translators: 1: library name, 2: WebP support, 3: AVIF support.
+#: includes/engine.php:208
+msgid "Engine: %1$s · WebP: %2$s · AVIF: %3$s"
+msgstr "Motor: %1$s · WebP: %2$s · AVIF: %3$s"
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr "Tak! Din besked blev sendt."
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr "Indtast venligst en besked, før du sender."
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr "Beklager, beskeden kunne ikke sendes. Prøv igen senere."
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr "Feedback på dette plugin"
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr "Idé til en ny funktion eller plugin"
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr "Rapportér en fejl"
+
+#: includes/lynbro-modules.php:138
+msgid "More from Lynbro"
+msgstr "Mere fra Lynbro"
+
+#: includes/lynbro-modules.php:140
+msgid ""
+"A small, honest family of free WordPress plugins built to feel like siblings"
+" — same clean admin, same privacy-first defaults. Only the ones you want, "
+"nothing forced."
+msgstr ""
+"En lille, ærlig familie af gratis WordPress-plugins bygget til at føles som "
+"søskende – samme rene admin, samme privatlivs-først-standarder. Kun dem, du "
+"vil have, intet påtvunget."
+
+#: includes/lynbro-modules.php:162
+msgid "Installed"
+msgstr "Installeret"
+
+#: includes/lynbro-modules.php:164
+msgid "Free on WordPress.org"
+msgstr "Gratis på WordPress.org"
+
+#: includes/lynbro-modules.php:166
+msgid "Coming soon"
+msgstr "Kommer snart"
+
+#: includes/lynbro-modules.php:175
+msgid "Active on this site."
+msgstr "Aktiv på dette websted."
+
+#: includes/lynbro-modules.php:185
+msgid "Activate"
+msgstr "Aktivér"
+
+#: includes/lynbro-modules.php:196
+msgid "Install now"
+msgstr "Installer nu"
+
+#: includes/lynbro-modules.php:203
+msgid "View on WordPress.org"
+msgstr "Se på WordPress.org"
+
+#: includes/lynbro-modules.php:210
+msgid "Learn more"
+msgstr "Læs mere"
+
+#: includes/lynbro-modules.php:220
+msgid "See the whole Lynbro suite"
+msgstr "Se hele Lynbro-pakken"
+
+#: includes/lynbro-modules.php:44
+msgid "Lynbro Cookie Consent"
+msgstr "Lynbro Cookie Consent"
+
+#: includes/lynbro-modules.php:45
+msgid ""
+"Beautiful, genuinely multilingual GDPR / Consent Mode v2 cookie banner with "
+"an equal Reject button."
+msgstr ""
+"Smuk, ægte flersproget GDPR / Consent Mode v2-cookiebanner med en ligeværdig"
+" Afvis-knap."
+
+#: includes/lynbro-modules.php:51
+msgid ""
+"Credit-free local WebP/AVIF, smart resize, lazy-load and a where-used + "
+"display-size report."
+msgstr ""
+"Kreditfri lokal WebP/AVIF, smart tilpasning, lazy-load og en hvor-brugt- + "
+"visningsstørrelsesrapport."
+
+#: includes/lynbro-modules.php:56
+msgid "Lynbro Mailer (SMTP)"
+msgstr "Lynbro Mailer (SMTP)"
+
+#: includes/lynbro-modules.php:57
+msgid ""
+"Reliable WordPress email through your own SMTP, with logs and delivery "
+"tests."
+msgstr ""
+"Pålidelig WordPress-e-mail via din egen SMTP, med logfiler og "
+"leveringstests."
+
+#: includes/lynbro-modules.php:62
+msgid "Lynbro Forms"
+msgstr "Lynbro Forms"
+
+#: includes/lynbro-modules.php:63
+msgid ""
+"A modern form builder with conditional logic, file uploads and GDPR-friendly"
+" storage."
+msgstr ""
+"En moderne formularbygger med betinget logik, filupload og GDPR-venlig "
+"lagring."
+
+#: includes/lynbro-modules.php:68
+msgid "Lynbro SEO"
+msgstr "Lynbro SEO"
+
+#: includes/lynbro-modules.php:69
+msgid ""
+"Clean meta tags, schema, Open Graph and robots — with optional AI on your "
+"own OpenAI key."
+msgstr ""
+"Rene metatags, schema, Open Graph og robots – med valgfri AI på din egen "
+"OpenAI-nøgle."
+
+#: includes/lynbro-modules.php:74
+msgid "Lynbro Anti-Spam"
+msgstr "Lynbro Anti-Spam"
+
+#: includes/lynbro-modules.php:75
+msgid ""
+"Block form and comment spam with a honeypot and Cloudflare Turnstile — no "
+"puzzles for users."
+msgstr ""
+"Bloker spam i formularer og kommentarer med en honeypot og Cloudflare "
+"Turnstile – ingen gåder for brugerne."
+
+#: includes/onboarding.php:127
+msgid ""
+"Enjoying Lynbro Image Optimizer? A short, honest review helps other site "
+"owners find it. No pressure — only if you have a minute."
+msgstr ""
+"Nyder du Lynbro Image Optimizer? En kort, ærlig anmeldelse hjælper andre "
+"webstedsejere med at finde det. Intet pres – kun hvis du har et øjeblik."
+
+#: includes/onboarding.php:131
+msgid "Write a review"
+msgstr "Skriv en anmeldelse"
+
+#: includes/onboarding.php:134
+msgid "No thanks, don’t show this again"
+msgstr "Nej tak, vis ikke dette igen"
+
+#: includes/optimizer.php:107
+msgid "Unsupported format."
+msgstr "Ikke understøttet format."
+
+#: includes/optimizer.php:115
+msgid "Already optimized."
+msgstr "Allerede optimeret."
+
+#: includes/optimizer.php:124
+msgid "No image library available on this server."
+msgstr "Ingen billedbibliotek tilgængeligt på denne server."
+
+#: includes/optimizer.php:133
+msgid "Source file missing."
+msgstr "Kildefilen mangler."
+
+#. translators: 1: bytes saved (formatted), 2: WebP count, 3: AVIF count.
+#: includes/optimizer.php:195
+msgid "Optimized — saved %1$s (WebP: %2$d, AVIF: %3$d)."
+msgstr "Optimeret – gemte %1$s (WebP: %2$d, AVIF: %3$d)."
+
+#: includes/optimizer.php:98
+msgid "Not an image."
+msgstr "Ikke et billede."
+
+#: includes/scanner.php:66
+msgid "Not found in content (may be used in theme/CSS)."
+msgstr "Ikke fundet i indholdet (kan være brugt i tema/CSS)."
+
+#: includes/tools.php:166
+msgid "Settings imported successfully."
+msgstr "Indstillingerne blev importeret."
+
+#: includes/tools.php:167
+msgid "No file was uploaded."
+msgstr "Der blev ikke uploadet nogen fil."
+
+#: includes/tools.php:168
+msgid "Please upload a .json settings file."
+msgstr "Upload venligst en .json-indstillingsfil."
+
+#: includes/tools.php:169
+msgid "The file does not contain valid Lynbro Image Optimizer settings."
+msgstr "Filen indeholder ikke gyldige Lynbro Image Optimizer-indstillinger."
+
+#: includes/tools.php:179
+msgid "Restoring originals in the background. Open Bulk to watch progress."
+msgstr "Gendanner originaler i baggrunden. Åbn Bulk for at følge forløbet."
+
+#: includes/tools.php:180
+msgid "Regenerating WebP/AVIF in the background. Open Bulk to watch progress."
+msgstr "Genskaber WebP/AVIF i baggrunden. Åbn Bulk for at følge forløbet."
+
+#: includes/tools.php:181
+msgid "Optimization data cleared. Your images and settings were not changed."
+msgstr ""
+"Optimeringsdata ryddet. Dine billeder og indstillinger blev ikke ændret."
+
+#: includes/tools.php:217
+msgid "PHP version"
+msgstr "PHP-version"
+
+#: includes/tools.php:218
+msgid "Image engine"
+msgstr "Billedmotor"
+
+#: includes/tools.php:218
+msgid "None (GD/Imagick missing)"
+msgstr "Ingen (GD/Imagick mangler)"
+
+#: includes/tools.php:219
+msgid "WebP encoding"
+msgstr "WebP-kodning"
+
+#: includes/tools.php:220
+msgid "AVIF encoding"
+msgstr "AVIF-kodning"
+
+#: includes/tools.php:221
+msgid "Max upload size"
+msgstr "Maks. uploadstørrelse"
+
+#: includes/tools.php:222
+msgid "PHP memory limit"
+msgstr "PHP-hukommelsesgrænse"
+
+msgid "AI module (optional, your own OpenAI key)"
+msgstr "AI-modul (valgfrit, din egen OpenAI-nøgle)"
+
+msgid ""
+"This optional module uses YOUR OWN OpenAI API key — it is never routed "
+"through Lynbro. It runs only when you click an AI action and it spends money"
+" on your own OpenAI account. Two capabilities: generate accurate alt text "
+"and metadata grounded in the page context (with a \"does the image match its"
+" context?\" check), and generate or edit images from a reference."
+msgstr ""
+"Dette valgfrie modul bruger DIN EGEN OpenAI API-nøgle – det sendes aldrig "
+"via Lynbro. Det kører kun, når du klikker på en AI-handling, og det bruger "
+"penge på din egen OpenAI-konto. To funktioner: generér præcis alt-tekst og "
+"metadata baseret på sidens kontekst (med et \"matcher billedet dets "
+"kontekst?\"-tjek), og generér eller redigér billeder ud fra en reference."
+
+msgid "Enable AI module"
+msgstr "Aktivér AI-modul"
+
+msgid "Turn on AI metadata and image generation. Off by default."
+msgstr "Slå AI-metadata og billedgenerering til. Er slået fra som standard."
+
+msgid "OpenAI API key"
+msgstr "OpenAI API-nøgle"
+
+msgid ""
+"A key is saved (%s). Leave unchanged to keep it; type a new key to replace "
+"it."
+msgstr ""
+"En nøgle er gemt (%s). Lad den stå uændret for at beholde den; skriv en ny "
+"nøgle for at erstatte den."
+
+msgid ""
+"Paste your own OpenAI API key. It is stored on your server and never shown "
+"again or sent to Lynbro."
+msgstr ""
+"Indsæt din egen OpenAI API-nøgle. Den gemmes på din server og vises aldrig "
+"igen eller sendes til Lynbro."
+
+msgid "Use WordPress AI connector"
+msgstr "Brug WordPress AI-connector"
+
+msgid ""
+"If your WordPress provides a core AI connector key (WP 7.0+), prefer it over"
+" the key above."
+msgstr ""
+"Hvis din WordPress leverer en kerne-AI-connector-nøgle (WP 7.0+), så "
+"foretræk den frem for nøglen ovenfor."
+
+msgid "Text / vision model"
+msgstr "Tekst-/visionsmodel"
+
+msgid "Image model"
+msgstr "Billedmodel"
+
+msgid "Image size"
+msgstr "Billedstørrelse"
+
+msgid "Image quality"
+msgstr "Billedkvalitet"
+
+msgid "Cost estimate per metadata op (tokens)"
+msgstr "Estimeret pris pr. metadata-handling (tokens)"
+
+msgid ""
+"Used only to preview the estimated cost before a batch runs. The real charge"
+" is billed to your OpenAI account."
+msgstr ""
+"Bruges kun til at vise den estimerede pris, før en batch køres. Den faktiske"
+" betaling faktureres din OpenAI-konto."
+
+msgid "Test connection"
+msgstr "Test forbindelse"
+
+msgid "Save AI settings"
+msgstr "Gem AI-indstillinger"
+
+msgid "AI actions"
+msgstr "AI-handlinger"
+
+msgid ""
+"Enable the module and add your OpenAI key above to use AI actions. You can "
+"also start an action from the Reports tab or the Media library row actions."
+msgstr ""
+"Aktivér modulet og tilføj din OpenAI-nøgle ovenfor for at bruge AI-"
+"handlinger. Du kan også starte en handling fra fanen Rapporter eller "
+"rækkehandlingerne i Mediebiblioteket."
+
+msgid "Attachment ID"
+msgstr "Vedhæftnings-ID"
+
+msgid "Metadata + context audit"
+msgstr "Metadata + kontekstaudit"
+
+msgid ""
+"Generates alt text, title, caption, description and an SEO meta description "
+"grounded in the image and where it is used — then tells you whether the "
+"image actually fits its context."
+msgstr ""
+"Genererer alt-tekst, titel, billedtekst, beskrivelse og en SEO-"
+"metabeskrivelse baseret på billedet og hvor det bruges – og fortæller "
+"derefter, om billedet faktisk passer til sin kontekst."
+
+msgid "Generate metadata (AI)"
+msgstr "Generér metadata (AI)"
+
+msgid "Generate / edit image"
+msgstr "Generér / redigér billede"
+
+msgid "Generate from scratch"
+msgstr "Generér fra bunden"
+
+msgid "Variant from the image above"
+msgstr "Variant ud fra billedet ovenfor"
+
+msgid "Edit the image above"
+msgstr "Redigér billedet ovenfor"
+
+msgid ""
+"e.g. Make it brighter, replace the background with a Copenhagen harbour, or "
+"generate a hero about winter cycling."
+msgstr ""
+"f.eks. Gør det lysere, erstat baggrunden med en havn i København, eller "
+"generér en hero om vintercykling."
+
+msgid "Generate / edit image (AI)"
+msgstr "Generér / redigér billede (AI)"
+
+msgid ""
+"Mass scheduling across an entire library (auto-watch, scheduled re-runs) is "
+"a Pro extension. The free module runs on demand on your own key."
+msgstr ""
+"Masseplanlægning på tværs af et helt bibliotek (automatisk overvågning, "
+"planlagte genkørsler) er en Pro-udvidelse. Det gratis modul kører efter "
+"behov på din egen nøgle."
+
+msgid "AI alt/meta &amp; image"
+msgstr "AI alt/meta &amp; billede"
+
+msgid "Right-size all oversized"
+msgstr "Tilpas alle overdimensionerede billeder"
+
+msgid ""
+"Right-sizing resizes every image flagged oversized by the device scan to its"
+" optimal width. Originals are backed up first, so it is reversible."
+msgstr ""
+"Tilpasning ændrer størrelsen på alle billeder, der markeres som "
+"overdimensionerede af enhedsscanningen, til deres optimale bredde. "
+"Originalerne sikkerhedskopieres først, så det kan fortrydes."
+
+msgid "Missing image."
+msgstr "Manglende billede."
+
+msgid "Device sizes (responsive analysis)"
+msgstr "Enhedsstørrelser (responsiv analyse)"
+
+msgid ""
+"Measure how large each image really renders on desktop, tablet and mobile "
+"(accounting for screen pixel density), then ship exactly the size each "
+"device needs — no more, no less. The scan loads your own pages locally; "
+"nothing is sent anywhere."
+msgstr ""
+"Mål, hvor stort hvert billede faktisk vises på desktop, tablet og mobil (med"
+" hensyn til skærmens pixeltæthed), og lever derefter præcis den størrelse, "
+"hver enhed har brug for – hverken mere eller mindre. Scanningen indlæser "
+"dine egne sider lokalt; intet sendes nogen steder."
+
+msgid "Run device scan"
+msgstr "Kør enhedsscan"
+
+msgid "Refresh results"
+msgstr "Opdatér resultater"
+
+msgid ""
+"Click \"Run device scan\" to measure how your images render on each device. "
+"It can take a minute or two on large sites."
+msgstr ""
+"Klik på \"Kør enhedsscan\" for at måle, hvordan dine billeder vises på hver "
+"enhed. Det kan tage et minut eller to på store sites."
+
+msgid "No device measurements yet. Run a device scan to populate this report."
+msgstr ""
+"Ingen enhedsmålinger endnu. Kør en enhedsscan for at udfylde denne rapport."
+
+msgid "You ship"
+msgstr "Du leverer"
+
+msgid "Desktop needs"
+msgstr "Desktop-behov"
+
+msgid "Tablet needs"
+msgstr "Tablet-behov"
+
+msgid "Mobile needs"
+msgstr "Mobilbehov"
+
+msgid "Recommendation"
+msgstr "Anbefaling"
+
+msgid "Action"
+msgstr "Handling"
+
+msgid "Resize to %1$dpx → save ~%2$s"
+msgstr "Tilpas til %1$dpx → spar ca. %2$s"
+
+msgid "Resize to %dpx"
+msgstr "Tilpas til %dpx"
+
+msgid "Well sized"
+msgstr "Godt tilpasset"
+
+msgid "Resize to optimal"
+msgstr "Tilpas til optimal størrelse"
+
+msgid "Where used (static analysis)"
+msgstr "Hvor brugt (statisk analyse)"
+
+msgid "AI"
+msgstr "AI"
+
+msgid "Generate alt/meta (AI)"
+msgstr "Generér alt/meta (AI)"
+
+msgid "Edit/Generate image (AI)"
+msgstr "Redigér/Generér billede (AI)"
+
+msgid "Resizing…"
+msgstr "Tilpasser…"
+
+msgid "Done."
+msgstr "Færdig."
+
+msgid "Could not resize. Please retry."
+msgstr "Kunne ikke tilpasse størrelsen. Prøv igen."
+
+msgid "Starting device scan…"
+msgstr "Starter enhedsscanning…"
+
+msgid "Measuring “%1$s” (%2$s)…"
+msgstr "Måler “%1$s” (%2$s)…"
+
+msgid "Device scan finished."
+msgstr "Enhedsscanning afsluttet."
+
+msgid "Measured %1$d images — %2$d oversized, ~%3$s wasted."
+msgstr "Målte %1$d billeder – %2$d for store, ca. %3$s spildt."
+
+msgid "%d page(s) could not be measured (framing blocked)."
+msgstr "%d side(r) kunne ikke måles (indramning blokeret)."
+
+msgid "No pages to scan yet. Add some content or run the usage scan first."
+msgstr ""
+"Ingen sider at scanne endnu. Tilføj noget indhold, eller kør brugsscanningen"
+" først."
+
+msgid "The device scan could not start. Please retry."
+msgstr "Enhedsscanningen kunne ikke starte. Prøv igen."
+
+msgid "Enter an attachment ID first."
+msgstr "Angiv først et vedhæftnings-ID."
+
+msgid "Working…"
+msgstr "Arbejder…"
+
+msgid "Testing…"
+msgstr "Tester…"
+
+msgid "Connection OK."
+msgstr "Forbindelse OK."
+
+msgid "Apply selected"
+msgstr "Anvend valgte"
+
+msgid "Metadata applied."
+msgstr "Metadata anvendt."
+
+msgid "The image fits its context."
+msgstr "Billedet passer til sin kontekst."
+
+msgid "Warning: the image may NOT fit its context."
+msgstr "Advarsel: billedet passer muligvis IKKE til sin kontekst."
+
+msgid "Confidence"
+msgstr "Sikkerhed"
+
+msgid "Alt text"
+msgstr "Alt-tekst"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Caption"
+msgstr "Billedtekst"
+
+msgid "Description"
+msgstr "Beskrivelse"
+
+msgid "SEO meta"
+msgstr "SEO-meta"
+
+msgid "New image added to the media library."
+msgstr "Nyt billede tilføjet til mediebiblioteket."
+
+msgid "Open in media library"
+msgstr "Åbn i mediebiblioteket"
+
+msgid ""
+"This will run %1$d AI operation(s) on your own OpenAI key for an estimated "
+"$%2$s. Continue?"
+msgstr ""
+"Dette vil køre %1$d AI-handling(er) på din egen OpenAI-nøgle for et anslået "
+"beløb på $%2$s. Fortsætte?"
+
+msgid "Device-size analysis"
+msgstr "Analyse af enhedsstørrelse"
+
+msgid ""
+"The device scan loads your own pages in hidden frames at these viewport "
+"widths to measure how large each image really renders. Run it from the "
+"Reports tab."
+msgstr ""
+"Enhedsscanningen indlæser dine egne sider i skjulte rammer ved disse "
+"viewport-bredder for at måle, hvor stort hvert billede faktisk vises. Kør "
+"den fra fanen Rapporter."
+
+msgid "Desktop width (px)"
+msgstr "Desktopbredde (px)"
+
+msgid "Tablet width (px)"
+msgstr "Tabletbreddde (px)"
+
+msgid "Mobile width (px)"
+msgstr "Mobilbredde (px)"
+
+msgid "Max pages to scan"
+msgstr "Maks. sider at scanne"
+
+msgid ""
+"The scan visits your busiest pages first and stops at this cap, so it never "
+"hammers the site."
+msgstr ""
+"Scanningen besøger dine mest trafikerede sider først og stopper ved denne "
+"grænse, så den aldrig belaster sitet."
+
+msgid "Web-sufficient quality (right-sizing)"
+msgstr "Webtilstrækkelig kvalitet (tilpasning til størrelse)"
+
+msgid ""
+"Quality used when an image is right-sized to its optimal width. Sensible web"
+" defaults — lower means smaller files."
+msgstr ""
+"Kvalitet, der bruges, når et billede tilpasses til sin optimale bredde. "
+"Fornuftige standarder til web – lavere betyder mindre filer."
+
+msgid "Wasted by oversized images"
+msgstr "Spildt på grund af overdimensionerede billeder"
+
+msgid "Oversized for their device"
+msgstr "Overdimensionerede i forhold til deres enhed"
+
+msgid "Images measured on devices"
+msgstr "Billeder målt på enheder"
+
+msgid "Review and right-size them in Reports → Device sizes"
+msgstr "Gennemgå dem og tilpas størrelsen i Rapporter → Enhedsstørrelser"
+
+msgid ""
+"Estimate only. The actual charge is billed to your own OpenAI account and "
+"may differ."
+msgstr ""
+"Kun et estimat. Den faktiske betaling faktureres til din egen OpenAI-konto "
+"og kan afvige."
+
+msgid "You are not allowed to do this."
+msgstr "Du har ikke tilladelse til at gøre dette."
+
+msgid "Invalid security token. Please reload and try again."
+msgstr "Ugyldigt sikkerhedstoken. Genindlæs og prøv igen."
+
+msgid "The AI module is disabled. Enable it in the AI settings tab."
+msgstr "AI-modulet er deaktiveret. Aktivér det i fanen AI-indstillinger."
+
+msgid "The image could not be found."
+msgstr "Billedet blev ikke fundet."
+
+msgid ""
+"Look at the image AND the on-page context below. Produce metadata that is "
+"accurate to what the image actually shows and appropriate to its context. "
+"Then judge whether the image genuinely fits the context it is used in."
+msgstr ""
+"Se på billedet OG konteksten på siden nedenfor. Generér metadata, der er "
+"korrekt i forhold til, hvad billedet faktisk viser, og passende til "
+"konteksten. Vurder derefter, om billedet faktisk passer til den kontekst, "
+"det bruges i."
+
+msgid "The AI response could not be parsed."
+msgstr "AI-svaret kunne ikke fortolkes."
+
+msgid "No fields were selected to apply."
+msgstr "Ingen felter blev valgt til anvendelse."
+
+msgid "Metadata updated."
+msgstr "Metadata opdateret."
+
+msgid "Please describe what to generate or change."
+msgstr "Beskriv venligst, hvad der skal genereres eller ændres."
+
+msgid "The source image could not be found."
+msgstr "Kildebilledet blev ikke fundet."
+
+msgid "Connection successful. Your OpenAI key is working."
+msgstr "Forbindelsen lykkedes. Din OpenAI-nøgle virker."
+
+msgid "AI generated image"
+msgstr "AI-genereret billede"
+
+msgid "The image could not be read."
+msgstr "Billedet kunne ikke læses."
+
+msgid "The prompt is empty."
+msgstr "Prompten er tom."
+
+msgid ""
+"You are an accessibility and SEO assistant for a WordPress site. Analyse the"
+" image and its on-page context, then answer strictly as the requested JSON "
+"object, with no extra prose."
+msgstr ""
+"Du er en tilgængeligheds- og SEO-assistent til et WordPress-websted. "
+"Analysér billedet og konteksten på siden, og svar derefter udelukkende som "
+"det ønskede JSON-objekt, uden ekstra tekst."
+
+msgid "The model returned an empty response."
+msgstr "Modellen returnerede et tomt svar."
+
+msgid "The image is too large to analyse (over 20 MB)."
+msgstr "Billedet er for stort til at analysere (over 20 MB)."
+
+msgid "The source image could not be read."
+msgstr "Kildebilledet kunne ikke læses."
+
+msgid "The image data could not be decoded."
+msgstr "Billeddataene kunne ikke afkodes."
+
+msgid "Unexpected image host."
+msgstr "Uventet billedhost."
+
+msgid "The generated image was empty."
+msgstr "Det genererede billede var tomt."
+
+msgid "No image was returned by the API."
+msgstr "API'et returnerede intet billede."
+
+msgid "A file required for the request could not be read."
+msgstr "En fil, der er nødvendig for anmodningen, kunne ikke læses."
+
+msgid "Could not reach OpenAI: %s"
+msgstr "Kunne ikke oprette forbindelse til OpenAI: %s"
+
+msgid "OpenAI rate limit reached. Please wait a moment and try again."
+msgstr "OpenAI's rate limit er nået. Vent et øjeblik og prøv igen."
+
+msgid "OpenAI returned an error (HTTP %d)."
+msgstr "OpenAI returnerede en fejl (HTTP %d)."
+
+msgid "OpenAI returned a malformed response."
+msgstr "OpenAI returnerede et ugyldigt svar."
+
+msgid ""
+"No OpenAI API key is configured. Add your own key in the AI tab of Image "
+"Optimizer settings."
+msgstr ""
+"Der er ikke konfigureret nogen OpenAI API-nøgle. Tilføj din egen nøgle i AI-"
+"fanen i Image Optimizer-indstillingerne."
+
+msgid "Front page"
+msgstr "Forside"
+
+msgid "No measurement for this image yet."
+msgstr "Der er endnu ingen måling for dette billede."
+
+msgid "Already an appropriate size."
+msgstr "Allerede i en passende størrelse."
+
+msgid "No meaningful reduction available."
+msgstr "Ingen meningsfuld reduktion mulig."
+
+msgid "Could not open the image for resizing."
+msgstr "Kunne ikke åbne billedet til ændring af størrelse."
+
+msgid "Resizing failed."
+msgstr "Ændring af størrelse mislykkedes."
+
+msgid "Right-sized to %1$dpx — saved %2$s."
+msgstr "Tilpasset til %1$dpx – sparte %2$s."
+
+msgid "Image too large to process safely."
+msgstr "Billedet er for stort til at blive behandlet sikkert."
+
+msgid ""
+"The AI module runs on demand on your own OpenAI key, with no per-action or "
+"per-day limits. Each action shows an estimated cost and asks you to confirm "
+"before anything is spent."
+msgstr ""
+"AI-modulet kører efter behov på din egen OpenAI-nøgle uden grænser pr. "
+"handling eller pr. dag. Hver handling viser en estimeret pris og beder dig "
+"om at bekræfte, før der bruges noget."
+
+msgid ""
+"Enable the module and add your OpenAI key above to use AI actions. You can "
+"also start an action from the Images page or the Media library row actions."
+msgstr ""
+"Aktivér modulet, og tilføj din OpenAI-nøgle ovenfor for at bruge AI-"
+"handlinger. Du kan også starte en handling fra siden Billeder eller "
+"rækkehandlingerne i mediebiblioteket."
+
+msgid ""
+"Make every image small, fast and correctly sized — entirely on your own "
+"server."
+msgstr ""
+"Gør hvert billede lille, hurtigt og korrekt dimensioneret – helt på din egen"
+" server."
+
+msgid "Space saved (%s)"
+msgstr "Sparet plads (%s)"
+
+msgid "Oversized for device"
+msgstr "For stort til enheden"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "AI status"
+msgstr "AI-status"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Get to work"
+msgstr "Kom i gang"
+
+msgid ""
+"First time here? Start by optimizing your existing images, then run a device"
+" scan to find images that are larger than they need to be."
+msgstr ""
+"Første gang her? Start med at optimere dine eksisterende billeder, og kør "
+"derefter et enhedsscan for at finde billeder, der er større end nødvendigt."
+
+msgid "Needs attention"
+msgstr "Kræver opmærksomhed"
+
+msgid "%d image is larger than its display size"
+msgid_plural "%d images are larger than their display size"
+msgstr[0] "%d billede er større end den visningsstørrelse"
+msgstr[1] "%d billeder er større end deres visningsstørrelse"
+
+msgid ""
+"They ship more pixels than any device shows. Right-size them to cut page "
+"weight."
+msgstr ""
+"De leverer flere pixels, end nogen enhed viser. Tilpas dem, så sidens vægt "
+"bliver mindre."
+
+msgid "Review & right-size"
+msgstr "Gennemgå og tilpas størrelse"
+
+msgid "%d image has no alt text"
+msgid_plural "%d images have no alt text"
+msgstr[0] "%d billede mangler alt-tekst"
+msgstr[1] "%d billeder mangler alt-tekst"
+
+msgid ""
+"Alt text helps SEO and accessibility. Let AI write accurate, context-aware "
+"descriptions."
+msgstr ""
+"Alt-tekst hjælper SEO og tilgængelighed. Lad AI skrive præcise beskrivelser "
+"med kontekst."
+
+msgid "Generate with AI"
+msgstr "Generér med AI"
+
+msgid "Unlock AI"
+msgstr "Lås op for AI"
+
+msgid ""
+"Add your own OpenAI API key to auto-write alt text & descriptions and to "
+"generate or edit images. It is your own key — you pay only OpenAI, nothing "
+"goes through Lynbro."
+msgstr ""
+"Tilføj din egen OpenAI API-nøgle for automatisk at skrive alt-tekst og "
+"beskrivelser samt generere eller redigere billeder. Det er din egen nøgle – "
+"du betaler kun OpenAI, intet går gennem Lynbro."
+
+msgid "Add your API key →"
+msgstr "Tilføj din API-nøgle →"
+
+msgid "AI is active"
+msgstr "AI er aktiv"
+
+msgid "Open AI tools"
+msgstr "Åbn AI-værktøjer"
+
+msgid "Images missing alt text"
+msgstr "Billeder uden alt-tekst"
+
+msgid "Sensible defaults are active — it already works out of the box."
+msgstr ""
+"Fornuftige standardindstillinger er aktive – det virker allerede direkte ud "
+"af boksen."
+
+msgid "Fine-tune in Settings"
+msgstr "Finjustér i Indstillinger"
+
+msgid "Images"
+msgstr "Billeder"
+
+msgid ""
+"Your image worklist: see where each image is used, how big it really needs "
+"to be per device, and act on it."
+msgstr ""
+"Din billedarbejdsliste: se, hvor hvert billede bruges, hvor stort det reelt "
+"behøver at være pr. enhed, og gør noget ved det."
+
+msgid "Back to Dashboard"
+msgstr "Tilbage til kontrolpanelet"
+
+msgid "Missing alt"
+msgstr "Manglende alt-tekst"
+
+msgid ""
+"Alt text improves accessibility and SEO. With the AI module on, you can "
+"generate accurate, context-aware alt text in one click."
+msgstr ""
+"Alt-tekst forbedrer tilgængelighed og SEO. Med AI-modulet aktiveret kan du "
+"generere præcis alt-tekst med kontekst med ét klik."
+
+msgid ""
+"Turn on the AI module and add your OpenAI key to generate alt text "
+"automatically."
+msgstr ""
+"Slå AI-modulet til, og tilføj din OpenAI-nøgle for automatisk at generere "
+"alt-tekst."
+
+msgid "Every image has alt text. Nice work."
+msgstr "Alle billeder har alt-tekst. Godt gået."
+
+msgid "File name"
+msgstr "Filnavn"
+
+msgid "Add alt text"
+msgstr "Tilføj alt-tekst"
+
+msgid "Dashboard"
+msgstr "Kontrolpanel"
+
+msgid "Default: %s"
+msgstr "Standard: %s"
+
+msgid ""
+"Fine-tune how images are optimized. Sensible defaults are already active — "
+"you only need to change things if you want to."
+msgstr ""
+"Finjustér, hvordan billeder optimeres. Fornuftige standardindstillinger er "
+"allerede aktive – du behøver kun ændre dem, hvis du vil."
+
+msgid ""
+"How hard to compress. “Glossy” keeps images looking sharp while saving a lot"
+" of weight."
+msgstr ""
+"Hvor hårdt der skal komprimeres. “Glossy” holder billederne skarpe, mens det"
+" sparer en masse plads."
+
+msgid "Glossy"
+msgstr "Glossy"
+
+msgid ""
+"JPEG re-encode quality (1–100). Around 80 is visually lossless for the web."
+msgstr ""
+"JPEG-genkodningskvalitet (1–100). Omkring 80 er visuelt tabsfri til web."
+
+msgid ""
+"Needed for the “Restore originals” tool. Uses a little extra disk space."
+msgstr ""
+"Nødvendig for værktøjet “Gendan originaler”. Bruger lidt ekstra diskplads."
+
+msgid ""
+"WebP is 25–35% smaller than JPEG and supported by every modern browser."
+msgstr ""
+"WebP er 25–35 % mindre end JPEG og understøttes af alle moderne browsere."
+
+msgid "AVIF is even smaller than WebP but not every host can encode it."
+msgstr "AVIF er endnu mindre end WebP, men ikke alle servere kan kode det."
+
+msgid "WebP encode quality (1–100)."
+msgstr "WebP-kvalitet ved kodning (1–100)."
+
+msgid ""
+"AVIF encode quality (1–100). AVIF stays crisp at lower numbers than JPEG."
+msgstr ""
+"AVIF-kvalitet ved kodning (1–100). AVIF forbliver skarpt ved lavere tal end "
+"JPEG."
+
+msgid "Older browsers automatically keep the original — nothing breaks."
+msgstr "Ældre browsere beholder automatisk originalen – intet går i stykker."
+
+msgid "Stops 6000px phone photos from being stored at full size."
+msgstr "Forhindrer, at telefonfotos på 6000 px gemmes i fuld størrelse."
+
+msgid "Upload cap in pixels."
+msgstr "Upload-grænse i pixels."
+
+msgid "Set it and forget it — every new image is optimized on the way in."
+msgstr ""
+"Sæt det op én gang og glem det – hvert nyt billede optimeres under upload."
+
+msgid "Defers off-screen images so pages feel faster."
+msgstr "Udskyder billeder uden for skærmen, så sider føles hurtigere."
+
+msgid "A soft blur-up effect while the full image arrives."
+msgstr "En blid slør-op-effekt, mens det fulde billede indlæses."
+
+msgid "Powers the Images work table and the “possibly unused” filter."
+msgstr "Driver Images-arbejdstabellen og filteret “muligvis ubrugt”."
+
+msgid "Only runs for logged-in admins; never affects real visitors."
+msgstr ""
+"Kører kun for administratorer, der er logget ind; påvirker aldrig rigtige "
+"besøgende."
+
+msgid ""
+"The device scan loads your own pages in hidden frames at these viewport "
+"widths to measure how large each image really renders. Run it from the "
+"Images page."
+msgstr ""
+"Enhedsscanningen indlæser dine egne sider i skjulte rammer ved disse "
+"visningsbredder for at måle, hvor stort hvert billede faktisk vises. Kør den"
+" fra Images-siden."
+
+msgid "Import/export your settings, run maintenance and check diagnostics."
+msgstr ""
+"Importér/eksportér dine indstillinger, kør vedligeholdelse og tjek "
+"diagnostik."
+
+msgid "AI tools"
+msgstr "AI-værktøjer"
+
+msgid ""
+"Optional AI — your own OpenAI key. Write accurate alt text and metadata, and"
+" generate or edit images."
+msgstr ""
+"Valgfri AI – din egen OpenAI-nøgle. Skriv præcis alt-tekst og metadata, og "
+"generér eller redigér billeder."
+
+msgid ""
+"More free, privacy-first plugins from Lynbro — designed to work together."
+msgstr ""
+"Flere gratis, privatlivsvenlige plugins fra Lynbro – designet til at fungere"
+" sammen."
+
+msgid "Remove the saved key (clears it from this site)."
+msgstr "Fjern den gemte nøgle (sletter den fra dette websted)."
+
+msgid ""
+"Pick one image, then run an AI action on it below. Each action works on this"
+" single image — to process many at once, use the Images page."
+msgstr ""
+"Vælg ét billede, og kør derefter en AI-handling på det nedenfor. Hver "
+"handling virker på dette ene billede – for at behandle flere på én gang, "
+"skal du bruge siden Billeder."
+
+msgid "Select image…"
+msgstr "Vælg billede…"
+
+msgid "No image selected yet — click “Select image”."
+msgstr "Intet billede er valgt endnu – klik på “Vælg billede”."
+
+msgid "Select an image first."
+msgstr "Vælg først et billede."
+
+msgid "Change image"
+msgstr "Skift billede"
+
+msgid "Choose an image to work on"
+msgstr "Vælg et billede at arbejde med"
+
+msgid "Use this image"
+msgstr "Brug dette billede"
+
+msgid "Analyzing this image with AI… this can take a few seconds."
+msgstr "Analyserer dette billede med AI… dette kan tage et par sekunder."
+
+msgid "Generating with AI… this can take a few seconds."
+msgstr "Genererer med AI… dette kan tage et par sekunder."
+
+msgid "Working on this image:"
+msgstr "Arbejder på dette billede:"
+
+msgid "AI analysis of:"
+msgstr "AI-analyse af:"
+
+msgid ""
+"Your image worklist: pick one, several or all, then process them in turn — "
+"see what you work on, before → after of every change, and roll back any "
+"time."
+msgstr ""
+"Din billed-arbejdsliste: vælg én, flere eller alle, og behandl dem derefter "
+"én ad gangen – se, hvad du arbejder på, før → efter for hver ændring, og rul"
+" tilbage når som helst."
+
+msgid "Worklist"
+msgstr "Arbejdsliste"
+
+msgid ""
+"Tick the images you want to work on, then choose a bulk action. Each runs "
+"one image at a time, in turn, so you can watch the before → after of every "
+"change. Every action can be rolled back."
+msgstr ""
+"Markér de billeder, du vil arbejde på, og vælg derefter en massehandling. "
+"Hver kører ét billede ad gangen, så du kan se før → efter for hver ændring. "
+"Alle handlinger kan rulles tilbage."
+
+msgid "selected"
+msgstr "valgte"
+
+msgid "Optimize selected"
+msgstr "Optimer valgte"
+
+msgid "Right-size oversized"
+msgstr "Tilpas oversize til korrekt størrelse"
+
+msgid "Processed one image at a time, in turn."
+msgstr "Behandles ét billede ad gangen, i rækkefølge."
+
+msgid ""
+"No oversized images found. Run a device scan below to measure your images."
+msgstr ""
+"Ingen oversize-billeder fundet. Kør en enhedsscanning nedenfor for at måle "
+"dine billeder."
+
+msgid "No possibly-unused images found. Run a usage scan below."
+msgstr ""
+"Ingen muligvis ubrugte billeder fundet. Kør en brugsscanning nedenfor."
+
+msgid "No images in the media library yet."
+msgstr "Der er endnu ingen billeder i mediebiblioteket."
+
+msgid ""
+"Tip: turn on the AI module to generate accurate alt text and metadata in "
+"bulk."
+msgstr ""
+"Tip: slå AI-modulet til for at generere præcis alt-tekst og metadata i bulk."
+
+msgid "Select all images in this view"
+msgstr "Vælg alle billeder i denne visning"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Before → After"
+msgstr "Før → Efter"
+
+msgid "Actions"
+msgstr "Handlinger"
+
+msgid "Select %s"
+msgstr "Vælg %s"
+
+msgid "Used in %d place"
+msgid_plural "Used in %d places"
+msgstr[0] "Brugt på %d sted"
+msgstr[1] "Brugt på %d steder"
+
+msgid "Not found in content"
+msgstr "Ikke fundet i indhold"
+
+msgid "Not optimized"
+msgstr "Ikke optimeret"
+
+msgid "Oversized → %dpx"
+msgstr "Oversize → %dpx"
+
+msgid "Has alt"
+msgstr "Har alt-tekst"
+
+msgid "No alt"
+msgstr "Ingen alt-tekst"
+
+msgid "Optimize"
+msgstr "Optimer"
+
+msgid "Right-size"
+msgstr "Tilpas størrelse"
+
+msgid "AI alt/meta"
+msgstr "AI alt/meta"
+
+msgid "Restore"
+msgstr "Gendan"
+
+msgid "Revert alt"
+msgstr "Fortryd alt-tekst"
+
+msgid "Processing %1$d / %2$d: %3$s…"
+msgstr "Behandler %1$d / %2$d: %3$s…"
+
+msgid "Finished — %d image(s) processed."
+msgstr "Færdig – %d billede(r) behandlet."
+
+msgid "Select at least one image first."
+msgstr "Vælg mindst ét billede først."
+
+msgid "None of the selected images are oversized. Run a device scan first."
+msgstr "Ingen af de valgte billeder er oversize. Kør først en enhedsscanning."
+
+msgid "None of the selected images have a backed-up original to restore."
+msgstr ""
+"Ingen af de valgte billeder har en sikkerhedskopieret original at gendanne."
+
+msgid "(no alt)"
+msgstr "(ingen alt-tekst)"
+
+msgid "Alt/metadata applied."
+msgstr "Alt-tekst/metadata anvendt."
+
+msgid ""
+"Restore the original file for %d selected image(s)? This rolls back "
+"optimization and resizing."
+msgstr ""
+"Gendan originalfilen for %d valgte billede(r)? Dette fortryder optimering og"
+" ændring af størrelse."
+
+msgid ""
+"Restore the original file for this image? This rolls back optimization and "
+"resizing."
+msgstr ""
+"Gendan originalfilen for dette billede? Dette fortryder optimering og "
+"ændring af størrelse."
+
+msgid "Revert this image’s alt text to what it was before the AI change?"
+msgstr ""
+"Vil du fortryde dette billedes alt-tekst tilbage til, hvad den var før AI-"
+"ændringen?"
+
+msgid ""
+"This will run %1$d AI operation(s) on your own OpenAI key for an estimated "
+"$%2$s. Each image is processed in turn. Continue?"
+msgstr ""
+"Dette kører %1$d AI-handling(er) med din egen OpenAI-nøgle til en estimeret "
+"pris på $%2$s. Hvert billede behandles én ad gangen. Vil du fortsætte?"
+
+msgid "This will run %d AI operation(s) on your own OpenAI key. Continue?"
+msgstr ""
+"Dette kører %d AI-handling(er) med din egen OpenAI-nøgle. Vil du fortsætte?"
+
+msgid "You are not allowed to edit this image."
+msgstr "Du har ikke tilladelse til at redigere dette billede."
+
+msgid "%1$s → %2$s (−%3$d%%)"
+msgstr "%1$s → %2$s (−%3$d%%)"
+
+msgid "%1$dpx → %2$dpx"
+msgstr "%1$dpx → %2$dpx"
+
+msgid "No backed-up original to restore for this image."
+msgstr ""
+"Der er ingen sikkerhedskopieret original at gendanne for dette billede."
+
+msgid "The original could not be restored."
+msgstr "Originalen kunne ikke gendannes."
+
+msgid "Original restored."
+msgstr "Originalen er gendannet."
+
+msgid "There is no previous alt text to revert to."
+msgstr "Der er ingen tidligere alt-tekst at vende tilbage til."
+
+msgid "Alt text reverted."
+msgstr "Alt-teksten er rullet tilbage."
+
+msgid "%1$s → %2$s"
+msgstr "%1$s → %2$s"
+
+msgid "recommended"
+msgstr "anbefalet"
+
+msgid ""
+"Used for alt text, metadata and the “matches context” check. The default is "
+"optimal for most sites."
+msgstr ""
+"Bruges til alt-tekst, metadata og “matcher kontekst”-tjekket. "
+"Standardindstillingen er optimal for de fleste websteder."
+
+msgid ""
+"Used for image generation and editing. The default is optimal for most "
+"sites."
+msgstr ""
+"Bruges til billedgenerering og redigering. Standardindstillingen er optimal "
+"for de fleste websteder."
+
+msgid "Advanced"
+msgstr "Avanceret"
+
+msgid ""
+"Power-user shortcut: type a media library ID instead of picking. The visual "
+"picker above is the easy way."
+msgstr ""
+"Power-user-genvej: skriv et mediebibliotek-ID i stedet for at vælge. Det "
+"visuelle valg ovenfor er den nemme måde."
+
+msgid "Dismiss the getting-started checklist"
+msgstr "Afvis tjeklisten til at komme i gang"
+
+msgid "Dismiss"
+msgstr "Afvis"
+
+msgid "Get started in 3 steps"
+msgstr "Kom i gang i 3 trin"
+
+msgid "This quick checklist disappears once the first two steps are done."
+msgstr ""
+"Denne hurtige tjekliste forsvinder, når de to første trin er gennemført."
+
+msgid "Run a device scan"
+msgstr "Kør et enhedsscan"
+
+msgid "Open"
+msgstr "Åbn"
+
+msgid "Add your OpenAI key for AI alt text"
+msgstr "Tilføj din OpenAI-nøgle til AI-alt-tekst"
+
+msgid "(optional)"
+msgstr "(valgfrit)"
+
+msgid ""
+"Device scan: loads your own pages at phone, tablet and desktop widths to "
+"measure how large each image really renders, so you can ship exactly the "
+"right size."
+msgstr ""
+"Enhedsscan: indlæser dine egne sider i mobil-, tablet- og desktop-bredder "
+"for at måle, hvor stort hvert billede faktisk vises, så du kan levere præcis"
+" den rigtige størrelse."
+
+msgid ""
+"Run device scan: see how big your images really are on phones, tablets and "
+"desktops."
+msgstr ""
+"Kør enhedsscan: se, hvor store dine billeder faktisk er på telefoner, "
+"tablets og computere."
+
+msgid ""
+"Alt text helps SEO and accessibility. Let AI write accurate, context-aware "
+"descriptions. (Counts the media-library alt text.)"
+msgstr ""
+"Alt-tekst hjælper SEO og tilgængelighed. Lad AI skrive præcise, "
+"kontekstsensitive beskrivelser. (Tæller alt-teksten i mediebiblioteket.)"
+
+msgid "Generate alt/meta (AI): accurate alt text for SEO and accessibility."
+msgstr "Generér alt/meta (AI): præcis alt-tekst til SEO og tilgængelighed."
+
+msgid ""
+"Right-size: shrink an image to the size visitors actually see, so pages load"
+" faster without any visible quality loss."
+msgstr ""
+"Tilpas størrelse: gør et billede mindre til den størrelse, besøgende faktisk"
+" ser, så sider indlæses hurtigere uden synligt kvalitetstab."
+
+msgid ""
+"Run a device scan to see how big your images really are on each device."
+msgstr ""
+"Kør en enhedsscan for at se, hvor store dine billeder faktisk er på hver "
+"enhed."
+
+msgid "All your images are already the right size for every device."
+msgstr "Alle dine billeder har allerede den rigtige størrelse til hver enhed."
+
+msgid ""
+"Counts the canonical media-library alt text (the \"Alternative Text\" field "
+"on each image). The same definition is used on the Dashboard, this filter "
+"and the \"No alt\" badge."
+msgstr ""
+"Tæller den kanoniske alt-tekst i mediebiblioteket (feltet \"Alternativ "
+"tekst\" på hvert billede). Den samme definition bruges på Dashboardet, dette"
+" filter og mærket \"Ingen alt-tekst\"."
+
+msgid "All images have alt text."
+msgstr "Alle billeder har alt-tekst."
+
+msgid ""
+"All your images are already the right size. Run a device scan below to keep "
+"this accurate as you add content."
+msgstr ""
+"Alle dine billeder har allerede den rigtige størrelse. Kør en enhedsscan "
+"nedenfor for at holde dette korrekt, efterhånden som du tilføjer indhold."
+
+msgid ""
+"No possibly-unused images found - every image is used somewhere. Run a usage"
+" scan below to refresh this."
+msgstr ""
+"Ingen muligvis ubrugte billeder fundet - hvert billede bruges et eller andet"
+" sted. Kør en brugsscan nedenfor for at opdatere dette."
+
+msgid ""
+"Where-used: lists every place an image appears — content, featured image, "
+"page builders (Elementor, Divi, WPBakery) and custom fields — so you can "
+"spot images that are not used anywhere."
+msgstr ""
+"Hvor brugt: viser hvert sted et billede vises – indhold, fremhævet billede, "
+"sidebyggere (Elementor, Divi, WPBakery) og brugerdefinerede felter – så du "
+"kan finde billeder, der ikke bruges nogen steder."
+
+msgid ""
+"See where each image is used and which images are far larger than the space "
+"they display in. Page-builder and custom-field usage is included, so "
+"“possibly unused” stays accurate."
+msgstr ""
+"Se, hvor hvert billede bruges, og hvilke billeder der er meget større end "
+"det område, de vises i. Brug i sidebyggere og brugerdefinerede felter er "
+"inkluderet, så \"muligvis ubrugte\" forbliver korrekt."
+
+msgid "Custom field (ACF/meta)"
+msgstr "Brugerdefineret felt (ACF/meta)"
+
+msgid "Elementor"
+msgstr "Elementor"
+
+msgid "Divi Builder"
+msgstr "Divi Builder"
+
+msgid "WPBakery"
+msgstr "WPBakery"
+
+msgid "Undo"
+msgstr "Fortryd"
+
+msgid "Resized"
+msgstr "Skaleret"
+
+msgid "Alt text applied"
+msgstr "Alt-tekst anvendt"
+
+msgid "Original restored"
+msgstr "Original gendannet"
+
+msgid "Alt text reverted"
+msgstr "Alt-tekst tilbagerullet"
+
+msgid "−%s saved"
+msgstr "−%s gemt"
+
+msgid "Already optimal"
+msgstr "Allerede optimal"
+
+msgid "Resized to %dpx"
+msgstr "Skaleret til %dpx"
+
+msgid "Get your API key →"
+msgstr "Få din API-nøgle →"
+
+msgid "How to get an OpenAI API key (step by step)"
+msgstr "Sådan får du en OpenAI API-nøgle (trin for trin)"
+
+msgid ""
+"Open <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">platform.openai.com/api-keys</a> and sign in (or create a free "
+"account)."
+msgstr ""
+"Åbn <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">platform.openai.com/api-keys</a> og log ind (eller opret en "
+"gratis konto)."
+
+msgid ""
+"Add a payment method under <a href=\"%s\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">Billing</a> — a few dollars is plenty; you only pay for what "
+"you use."
+msgstr ""
+"Tilføj en betalingsmetode under <a href=\"%s\" target=\"_blank\" "
+"rel=\"noopener noreferrer\">Billing</a> – et par dollars er rigeligt; du "
+"betaler kun for det, du bruger."
+
+msgid ""
+"Click “Create new secret key”, name it (e.g. WordPress) and copy the key (it"
+" starts with sk-…)."
+msgstr ""
+"Klik på “Create new secret key”, giv den et navn (f.eks. WordPress), og "
+"kopiér nøglen (den starter med sk-…)."
+
+msgid "Paste it above, click “Save AI settings”, then “Test connection”."
+msgstr ""
+"Indsæt den ovenfor, klik “Gem AI-indstillinger”, og derefter “Test "
+"forbindelse”."
+
+msgid "Estimated cost"
+msgstr "Anslået pris"
+
+msgid "Estimate for"
+msgstr "Estimat for"
+
+msgid "images"
+msgstr "billeder"
+
+msgid "Check your OpenAI usage & billing →"
+msgstr "Tjek dit OpenAI-forbrug og din fakturering →"
+
+msgid ""
+"About $%1$s total for %2$d image(s) (~$%3$s each) on your own OpenAI key. "
+"Continue?"
+msgstr ""
+"I alt ca. $%1$s for %2$d billede(r) (~$%3$s hver) på din egen OpenAI-nøgle. "
+"Fortsæt?"
+
+msgid ""
+"Typical cost on your own key: alt text ≈ $%1$s per image (~%2$s tokens); "
+"image generation ≈ $%3$s per image. A preview is always shown before "
+"anything is spent."
+msgstr ""
+"Typisk pris på din egen nøgle: alt-tekst ≈ $%1$s pr. billede (~%2$s tokens);"
+" billedgenerering ≈ $%3$s pr. billede. Der vises altid en forhåndsvisning, "
+"før der bruges noget."
+
+msgid "≈ $%1$s for alt text · ≈ $%2$s if generating images"
+msgstr "≈ $%1$s for alt-tekst · ≈ $%2$s hvis der genereres billeder"
+
+msgid "Our plugins"
+msgstr "Vores plugins"
+
+msgid "Insufficient permissions."
+msgstr "Utilstrækkelige tilladelser."
+
+msgid "Lynbro plugins"
+msgstr "Lynbro plugins"
+
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Generøse, privatlivsfokuserede WordPress-plugins – udviklet i Danmark. "
+"Gratis kerner, ingen credits, dine data forbliver på dit site."
+
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Resten af pakken. Det, der allerede er på dette site, er markeret; intet "
+"installeres uden dit samtykke."
+
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+msgid "About Lynbro"
+msgstr "Om Lynbro"
+
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro udvikler ægte gratis, privatlivsfokuserede WordPress-plugins med "
+"generøse gratis kerner – ingen credits, ingen betalingsmure på det "
+"væsentlige, dine data på dit eget site. Udviklet i Danmark."
+
+msgid "Suggest a feature or report a bug"
+msgstr "Foreslå en funktion eller rapportér en fejl"
+
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Feedback åbner vores offentlige roadmap på plugins.lynbro.dk i en ny fane – "
+"intet sendes fra dit site."
+
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Delte Lynbro-komponenter v%1$s, leveret af %2$s (nyeste af %3$d versioner på"
+" dette site)."
+
+msgid "Is %s doing its job?"
+msgstr "Gør %s sit arbejde?"
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Du har brugt det i et par uger nu. Hvis det virker for dig, hjælper en kort "
+"anmeldelse på WordPress.org andre med at finde det – ærlige anmeldelser er "
+"velkomne, også de kritiske."
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Du har brugt det i et par uger nu. Fortæl os på vores offentlige roadmap, om"
+" det virker for dig – eller om noget mangler. Det er sådan, vi beslutter, "
+"hvad vi bygger næste gang."
+
+msgid "(opens in a new tab)"
+msgstr "(åbner i en ny fane)"
+
+msgid "Share feedback"
+msgstr "Giv feedback"
+
+msgid "Maybe later"
+msgstr "Måske senere"
+
+msgid "Don't ask again"
+msgstr "Spørg ikke igen"
+
+msgid "Something not working? Ask for help"
+msgstr "Virker noget ikke? Få hjælp"
+
+msgid "WooCommerce is active"
+msgstr "WooCommerce er aktivt"
+
+msgid "a form plugin is active"
+msgstr "et formular-plugin er aktivt"
+
+msgid "the site is set up for Denmark"
+msgstr "webstedet er sat op til Danmark"
+
+msgid "comments are open"
+msgstr "kommentarer er åbne"
+
+msgid "tracking tags are active"
+msgstr "sporingstags er aktive"
+
+msgid "visitors can create accounts"
+msgstr "besøgende kan oprette konti"
+
+msgid "Suggested because %l."
+msgstr "Foreslået, fordi %l."
+
+msgid "Suggested for this site"
+msgstr "Forslag til dette websted"
+
+msgid "Hide suggestions"
+msgstr "Skjul forslag"
+
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Andre Lynbro-plugins, der passer til det, webstedet bruger. Intet "
+"installeres, medmindre du klikker."
+
+msgid "All Lynbro plugins"
+msgstr "Alle Lynbro-plugins"
+
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Udvalgt ud fra det, webstedet allerede bruger – læst her på webstedet, intet"
+" sendes nogen steder hen."
+
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportér dette plugins indstillinger som en JSON-backup, eller nulstil til "
+"standard. 100% lokalt – intet forlader dit site."
+
+msgid "Reset all settings to defaults?"
+msgstr "Nulstil alle indstillinger til standard?"
+
+msgid "Reset to defaults"
+msgstr "Nulstil til standard"
+
+msgid "https://plugins.lynbro.dk/lynbro-image-optimizer"
+msgstr "https://plugins.lynbro.dk/lynbro-image-optimizer"
+
+msgid ""
+"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
+"load and a unique where-used + display-size report. 100% local, no API, no "
+"credits."
+msgstr ""
+"Lokal, credit-fri billedoptimering med WebP/AVIF, smart resize, lazy-load og"
+" unik hvor-brugt + visningsstørrelse-rapport. 100% lokalt, ingen API, ingen "
+"credits."
+
+msgid "Lynbro"
+msgstr "Lynbro"
+
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverter til WebP og AVIF, tilpas store billeder og lazy-load dem – alt på "
+"din egen server."
+
+msgid "AI Studio"
+msgstr "AI Studio"
+
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Skriv og illustrér indlæg med AI på din egen OpenAI-nøgle – til kostpris, "
+"uden mellemliggende credits."
+
+msgid "Analytics"
+msgstr "Analyser"
+
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Selvhostet, cookiefri analyse med funnels. Besøgsdata forlader aldrig din "
+"database."
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel og mere uden kode – hvert tag "
+"venter på samtykke."
+
+msgid "Forms"
+msgstr "Formularer"
+
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formularer med gratis og ubegrænset gemte indsendelser, server-side betinget"
+" logik og signerede webhooks."
+
+msgid "Verify"
+msgstr "Verificér"
+
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Fang fejlindtastede e-maildomæner og forkerte telefonnumre, og bekræft dem "
+"med en engangskode via e-mail eller SMS."
+
+msgid "Cache"
+msgstr "Cache"
+
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pålidelig tømning af nginx FastCGI-cache og Redis objekt-cache, hvor hver "
+"tømning verificeres mod selve cachen."
+
+msgid "Translate"
+msgstr "Oversæt"
+
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Kør dit site på flere sprog med maskinoversættelse på din egen OpenAI-nøgle "
+"– intet målt, intet solgt pr. ord."
+
+msgid "Shield"
+msgstr "Skjold"
+
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Sikkerheds-headere, HTTPS med HSTS, en lille firewall mod injektionsforsøg "
+"og de hærdningsindstillinger, alle sites har brug for."
+
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spamkontrol der kører på din egen server. Ingen konto, intet abonnement, "
+"hver blokering forklares – og en tilbageholdt besked går aldrig tabt."
+
+msgid "Login Guard"
+msgstr "Loginbeskyttelse"
+
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Flyt wp-login.php, begræns mislykkede logins og tilføj app-baseret to-faktor"
+" – med tre måder at komme ind igen."
+
+msgid "Cookie Consent"
+msgstr "Cookie-samtykke"
+
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Et GDPR- og ePrivacy-banner med Consent Mode v2, en lige så fremtrædende "
+"Afvis-knap og 35 sprog."
+
+msgid "Activity Log"
+msgstr "Aktivitetslog"
+
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Hvem gjorde hvad, hvornår og hvorfra – gemt på din egen server, søgbart, "
+"eksportérbart og slettet efter din tidsplan."
+
+msgid "Data Retention"
+msgstr "Databeholdning"
+
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Find hvor persondata faktisk ligger i din database, og slet det efter en "
+"tidsplan – med prøvekørsel før hver sletning."
+
+msgid "Accessibility"
+msgstr "Tilgængelighed"
+
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Scan alle sider for WCAG 2.2 AA og ret det, der kan rettes sikkert. Ingen "
+"overlay, ingen sideloft."
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Letvægts-SEO med gratis LocalBusiness-schema, sitemaps og sociale kort. "
+"Intet sender data hjem."
+
+msgid "SMTP Mailer"
+msgstr "SMTP-mailer"
+
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress-e-mails via din egen SMTP-server – med e-mail-log, gensend, "
+"backupforbindelse og fejlalarmer."
+
+msgid "Social Feed"
+msgstr "Socialt feed"
+
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Et Instagram-feed på dit site uden en Meta-token gemt i WordPress."
+
+msgid "Reviews Cache"
+msgstr "Anmeldelses-cache"
+
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Vis dine Google-anmeldelser uden at lægge en API-nøgle i WordPress."
+
+msgid "Links"
+msgstr "Links"
+
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Find døde links og håndter viderestillinger på din egen server, med årsagen "
+"til hver afgørelse."
+
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofuldførelse"
+
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dansk adresse-autofuldførelse og validering til WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable og EDD."
+
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Slå danske køretøjer (DMR) og virksomheder (CVR) op via nummerplade, "
+"stelnummer eller CVR-nummer."
+
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dansk B2B-checkout til WooCommerce: CVR-virksomhedsautoudfyldning, CVR/EU-"
+"moms (VIES) validering og et EAN/GLN-felt."
+
+msgid "Danish Shipping"
+msgstr "Dansk Forsendelse"
+
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Gratis valg af afhentningssted for PostNord og GLS Danmark ved WooCommerce-"
+"checkout samt rene forsendelsesmetoder."
+
+msgid "API Auth"
+msgstr "API-godkendelse"
+
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens til REST API, som du faktisk kan tilbagekalde, med scopes og"
+" log over afvisninger."
+
+msgid "AI tools (optional)"
+msgstr "AI-værktøjer (valgfrit)"
+
+msgid "Add your API key"
+msgstr "Tilføj din API-nøgle"
+
+msgid "Booking"
+msgstr "Booking"
+
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Booking af tider for én virksomhed på din egen server: ydelser, "
+"medarbejdere, tidsplaner, påmindelser og nem overførsel fra Amelia."
+
+msgid "Contact Buttons"
+msgstr "Kontaktknapper"
+
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon og livechat i én hurtig knap – chatscripts "
+"indlæses kun, når en besøgende beder om det."
+
+msgid "Site Check"
+msgstr "Webtjek"
+
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Et gratis webtjek for dine besøgende: HTTPS, headere, cookies før samtykke, "
+"tilgængelighed, SPF/DKIM/DMARC – rapport på skærmen."
+
+msgid "Newsletter"
+msgstr "Nyhedsbrev"
+
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Nyhedsbreve på egen server med sikker udsendelse: samtykkeregistrering, en "
+"test efter den seneste redigering og godkendelse ved at indtaste det præcise"
+" antal modtagere."
+
+msgid "No saved original, so it was not compressed again."
+msgstr "Der er ikke gemt en original, så billedet blev ikke komprimeret igen."
+
+msgid ""
+"%d image has no saved original, so it was left as it is (compressing it "
+"again would lose quality)."
+msgid_plural ""
+"%d images have no saved original, so they were left as they are (compressing"
+" them again would lose quality)."
+msgstr[0] ""
+"%d billede har ingen gemt original, så det blev efterladt uændret (en ny "
+"komprimering ville forringe kvaliteten)."
+msgstr[1] ""
+"%d billeder har ingen gemt original, så de blev efterladt uændrede (en ny "
+"komprimering ville forringe kvaliteten)."
+
+msgid "Optimized: %1$d of %2$d JPEG/PNG images"
+msgstr "Optimeret: %1$d af %2$d JPEG/PNG-billeder"
+
+msgid "Saved: %s"
+msgstr "Gemt: %s"
+
+msgid ""
+"A background job from the admin is running; the commands here work beside it"
+" on the same images."
+msgstr ""
+"Et baggrundsjob fra administrationen kører; kommandoerne her kører "
+"sideløbende med det på de samme billeder."
+
+msgid "Optimizing"
+msgstr "Optimerer"
+
+msgid "Image %1$d: %2$s"
+msgstr "Billede %1$d: %2$s"
+
+msgid "%1$d optimized, %2$d skipped, %3$d errors, %4$s saved."
+msgstr "%1$d optimeret, %2$d sprunget over, %3$d fejl, %4$s gemt."
+
+msgid "Restore the original of %d images?"
+msgstr "Gendan originalen af %d billeder?"
+
+msgid "Restoring"
+msgstr "Gendanner"
+
+msgid "%1$d restored, %2$d without a saved original."
+msgstr "%1$d gendannet, %2$d uden en gemt original."
+
+msgid "Give one or more attachment IDs, or --all."
+msgstr "Angiv et eller flere vedhæftnings-ID'er eller --all."
+
+msgid "Saved originals"
+msgstr "Gemte originaler"
+
+msgid "WebP/AVIF copies"
+msgstr "WebP-/AVIF-kopier"
+
+msgid "When the plugin is deleted"
+msgstr "Når pluginet slettes"
+
+msgid "Keep the saved originals"
+msgstr "Behold de gemte originaler"
+
+msgid ""
+"Off: deleting the plugin also deletes the folder uploads/lynbro-io-"
+"originals, and your site keeps the optimized images. On: that folder stays, "
+"so you can still copy an original back by hand. To get every original back "
+"first, use Tools → Restore all originals."
+msgstr ""
+"Fra: Når pluginet slettes, slettes mappen uploads/lynbro-io-originals også, "
+"og dit website beholder de optimerede billeder. Til: Mappen bevares, så du "
+"stadig kan kopiere en original tilbage manuelt. Hvis du vil gendanne alle "
+"originaler først, skal du bruge Værktøjer → Gendan alle originaler."
+
+msgid "Media offload plugin"
+msgstr "Plugin til medieaflastning"
+
+msgid ""
+"%s is active. Compression works as usual, but the WebP and AVIF copies are "
+"written next to the files on this server and served only while those local "
+"files exist. If %s removes local copies after upload, keep that option off "
+"or switch off \"Serve next-gen\" under Settings, so no page points at a "
+"missing file."
+msgstr ""
+"%s er aktivt. Komprimeringen fungerer som normalt, men WebP- og AVIF-"
+"kopierne gemmes ved siden af filerne på denne server og vises kun, så længe "
+"de lokale filer findes. Hvis %s fjerner lokale kopier efter upload, skal du "
+"lade denne indstilling være slået fra eller slå \"Vis næste generations "
+"formater\" fra under Indstillinger, så ingen side henviser til en manglende "
+"fil."
+
+msgid ""
+"%d image was skipped because the server stopped twice while working on it "
+"(usually its memory limit). The rest went on; \"Re-optimize all\" tries it "
+"again."
+msgid_plural ""
+"%d images were skipped because the server stopped twice while working on "
+"them (usually its memory limit). The rest went on; \"Re-optimize all\" tries"
+" them again."
+msgstr[0] ""
+"%d billede blev sprunget over, fordi serveren stoppede to gange under "
+"behandlingen (typisk på grund af hukommelsesgrænsen). Resten blev behandlet;"
+" \"Optimer alle igen\" prøver igen."
+msgstr[1] ""
+"%d billeder blev sprunget over, fordi serveren stoppede to gange under "
+"behandlingen (typisk på grund af hukommelsesgrænsen). Resten blev behandlet;"
+" \"Optimer alle igen\" prøver igen."
+
+msgid ""
+"%1$s is active. Compression works as usual, but the WebP and AVIF copies are"
+" written next to the files on this server and served only while those local "
+"files exist. If %1$s removes local copies after upload, keep that option off"
+" or switch off \"Serve next-gen\" under Settings, so no page points at a "
+"missing file."
+msgstr ""
+"%1$s er aktiv. Komprimeringen fungerer som normalt, men WebP- og AVIF-"
+"kopierne gemmes ved siden af filerne på denne server og vises kun, så længe "
+"de lokale filer findes. Hvis %1$s fjerner lokale kopier efter upload, skal "
+"du lade denne indstilling være slået fra eller slå \"Vis næste generations "
+"formater\" fra under Indstillinger, så ingen side henviser til en manglende "
+"fil."
+
+msgid "Square"
+msgstr "Kvadratisk"
+
+msgid "Landscape"
+msgstr "Liggende"
+
+msgid "Portrait"
+msgstr "Stående"
+
+msgid "Let the provider decide"
+msgstr "Lad udbyderen bestemme"
+
+msgid "AI module (optional)"
+msgstr "AI-modul (valgfrit)"
+
+msgid ""
+"This optional module uses the AI provider you connect in WordPress itself "
+"(Settings → Connectors) — OpenAI, Google, Anthropic or any provider plugin. "
+"The plugin stores no API key and never routes anything through Lynbro. It "
+"runs only when you click an AI action, and your provider bills you for it. "
+"Two capabilities: accurate alt text and metadata grounded in the page "
+"context (with a \"does the image match its context?\" check), and generating"
+" or editing images from a reference."
+msgstr ""
+"Dette valgfrie modul bruger den AI-udbyder, du tilslutter i selve WordPress "
+"(Indstillinger → Connectors): OpenAI, Google, Anthropic eller et andet "
+"udbyder-plugin. Pluginet gemmer ingen API-nøgle og sender aldrig noget "
+"gennem Lynbro. Det kører kun, når du klikker på en AI-handling, og din "
+"udbyder fakturerer dig for brugen. To funktioner: præcis alternativ tekst og"
+" metadata baseret på sidens kontekst (med et tjek af, om billedet passer til"
+" konteksten) samt generering eller redigering af billeder ud fra et "
+"referencebillede."
+
+msgid "AI provider"
+msgstr "AI-udbyder"
+
+msgid ""
+"The AI tools need WordPress 7.0 or newer, where you connect an AI provider "
+"once under Settings → Connectors. Everything else in this plugin works on "
+"your current WordPress."
+msgstr ""
+"AI-værktøjerne kræver WordPress 7.0 eller nyere, hvor du tilslutter en AI-"
+"udbyder én gang under Indstillinger → Connectors. Alt andet i dette plugin "
+"fungerer med din nuværende WordPress-version."
+
+msgid ""
+"Connect a provider under Settings → Connectors and paste its API key there. "
+"For alt text it needs a model that can read images; for image generation, "
+"one that can create images (OpenAI and Google can do both)."
+msgstr ""
+"Tilslut en udbyder under Indstillinger → Connectors, og indsæt dens API-"
+"nøgle dér. Til alternativ tekst skal udbyderen have en model, der kan læse "
+"billeder; til billedgenerering skal den have en model, der kan oprette "
+"billeder (OpenAI og Google kan begge dele)."
+
+msgid "Open Settings → Connectors"
+msgstr "Åbn Indstillinger → Connectors"
+
+msgid "Check connection"
+msgstr "Kontrollér forbindelsen"
+
+msgid "Image shape"
+msgstr "Billedformat"
+
+msgid "Used when generating or editing images."
+msgstr "Bruges ved generering eller redigering af billeder."
+
+msgid ""
+"Used only to preview the estimated cost before a batch runs. The real charge"
+" is billed by your AI provider."
+msgstr ""
+"Bruges kun til at forhåndsvise de anslåede omkostninger, før en batch køres."
+" Den faktiske betaling opkræves af din AI-udbyder."
+
+msgid ""
+"Enable the module and connect an AI provider under Settings → Connectors to "
+"use AI actions. You can also start an action from the Images page or the "
+"Media library row actions."
+msgstr ""
+"Aktivér modulet, og tilslut en AI-udbyder under Indstillinger → Connectors "
+"for at bruge AI-handlinger. Du kan også starte en handling fra siden "
+"Billeder eller via rækkehandlingerne i mediebiblioteket."
+
+msgid ""
+"The AI module runs on demand through your connected AI provider, with no "
+"per-action or per-day limits. Each action shows an estimated cost and asks "
+"you to confirm before anything is spent."
+msgstr ""
+"AI-modulet kører efter behov via din tilsluttede AI-udbyder uden grænser pr."
+" handling eller pr. dag. Hver handling viser en anslået pris og beder dig "
+"bekræfte, før der bruges penge."
+
+msgid "Turn on AI alt text"
+msgstr "Aktivér AI-genereret alternativ tekst"
+
+msgid ""
+"Use the AI provider you connected in WordPress (Settings → Connectors) to "
+"write alt text & descriptions and to generate or edit images. You pay only "
+"your provider, nothing goes through Lynbro."
+msgstr ""
+"Brug den AI-udbyder, du har tilsluttet i WordPress (Indstillinger → "
+"Connectors), til at skrive alternativ tekst og beskrivelser samt generere "
+"eller redigere billeder. Du betaler kun din udbyder; intet går gennem "
+"Lynbro."
+
+msgid "Set up AI tools"
+msgstr "Konfigurer AI-værktøjer"
+
+msgid ""
+"This will run %1$d AI operation(s) through your AI provider for an estimated"
+" $%2$s. Each image is processed in turn. Continue?"
+msgstr ""
+"Dette kører %1$d AI-handling(er) via din AI-udbyder til en anslået pris på "
+"$%2$s. Billederne behandles ét ad gangen. Vil du fortsætte?"
+
+msgid "This will run %d AI operation(s) through your AI provider. Continue?"
+msgstr "Dette kører %d AI-handling(er) via din AI-udbyder. Vil du fortsætte?"
+
+msgid "Checking…"
+msgstr "Kontrollerer…"
+
+msgid ""
+"About $%1$s total for %2$d image(s) (~$%3$s each) through your AI provider. "
+"Continue?"
+msgstr ""
+"Cirka $%1$s i alt for %2$d billede(r) (~$%3$s pr. billede) via din AI-"
+"udbyder. Vil du fortsætte?"
+
+msgid ""
+"Optional AI through the provider you connected in WordPress. Write accurate "
+"alt text and metadata, and generate or edit images."
+msgstr ""
+"Valgfri AI via den udbyder, du har tilsluttet i WordPress. Skriv præcis "
+"alternativ tekst og metadata, og generér eller redigér billeder."
+
+msgid ""
+"Estimate only. The actual charge is billed by the AI provider you connected "
+"and may differ."
+msgstr ""
+"Kun et estimat. Den faktiske betaling opkræves af den AI-udbyder, du har "
+"tilsluttet, og kan afvige."
+
+msgid "Connected. Your AI provider can write alt text and generate images."
+msgstr ""
+"Tilsluttet. Din AI-udbyder kan skrive alternativ tekst og generere billeder."
+
+msgid ""
+"Connected. Your AI provider can write alt text, but cannot generate images."
+msgstr ""
+"Tilsluttet. Din AI-udbyder kan skrive alternativ tekst, men ikke generere "
+"billeder."
+
+msgid ""
+"Connected. Your AI provider can generate images, but cannot write alt text."
+msgstr ""
+"Tilsluttet. Din AI-udbyder kan generere billeder, men ikke skrive alternativ"
+" tekst."
+
+msgid ""
+"None of the AI providers connected under Settings → Connectors can read "
+"images. Connect a provider with a vision model (for example OpenAI or "
+"Google) and try again."
+msgstr ""
+"Ingen af de AI-udbydere, der er tilsluttet under Indstillinger → Connectors,"
+" kan læse billeder. Tilslut en udbyder med en synsmodel (f.eks. OpenAI eller"
+" Google), og prøv igen."
+
+msgid ""
+"None of the AI providers connected under Settings → Connectors can generate "
+"images. Connect a provider with an image model (for example OpenAI or "
+"Google) and try again."
+msgstr ""
+"Ingen af de AI-udbydere, der er tilsluttet under Indstillinger → Connectors,"
+" kan generere billeder. Tilslut en udbyder med en billedmodel (f.eks. OpenAI"
+" eller Google), og prøv igen."
+
+msgid "No image was returned by the AI provider."
+msgstr "AI-udbyderen returnerede ikke noget billede."
+
+msgid ""
+"No AI provider is connected yet. Open Settings → Connectors, connect a "
+"provider (for example OpenAI or Google) and try again."
+msgstr ""
+"Der er endnu ikke tilsluttet nogen AI-udbyder. Åbn Indstillinger → "
+"Connectors, tilslut en udbyder (f.eks. OpenAI eller Google), og prøv igen."
+
+msgid ""
+"The AI provider is rate-limiting requests. Wait a minute and try again."
+msgstr ""
+"AI-udbyderen begrænser antallet af forespørgsler. Vent et minut, og prøv "
+"igen."
+
+msgid "AI is switched off on this site."
+msgstr "AI er slået fra på dette websted."
+
+msgid ""
+"The AI tools need WordPress 7.0 or newer, which lets you connect an AI "
+"provider under Settings → Connectors. Image optimization works without it."
+msgstr ""
+"AI-værktøjerne kræver WordPress 7.0 eller nyere, som gør det muligt at "
+"tilslutte en AI-udbyder under Indstillinger → Connectors. Billedoptimering "
+"fungerer uden det."
+
+msgid ""
+"Typical cost with your AI provider: alt text ≈ $%1$s per image (~%2$s "
+"tokens); image generation ≈ $%3$s per image. A preview is always shown "
+"before anything is spent."
+msgstr ""
+"Typisk pris hos din AI-udbyder: alt-tekst ≈ $%1$s pr. billede (~%2$s "
+"tokens); billedgenerering ≈ $%3$s pr. billede. Der vises altid en "
+"forhåndsvisning, før der bruges penge."
+
+msgid ""
+"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
+"load and a unique where-used + display-size report. Images are optimized on "
+"your own server, with no credits."
+msgstr ""
+"Lokal billedoptimering uden kreditter med WebP/AVIF, intelligent "
+"størrelsestilpasning, lazy loading og en unik rapport over, hvor billeder "
+"bruges, og deres visningsstørrelser. Billeder optimeres på din egen server "
+"uden kreditter."
+
+msgid ""
+"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
+"load and a unique where-used + display-size report. Images are optimized on "
+"your own server."
+msgstr ""
+"Lokal billedoptimering uden kreditter med WebP/AVIF, intelligent "
+"størrelsestilpasning, lazy loading og en unik rapport over brug og "
+"visningsstørrelse. Billeder optimeres på din egen server."
+
+msgid "The file is damaged or not a real image, so it was left as it is."
+msgstr ""
+"Filen er beskadiget eller ikke et gyldigt billede, så den blev ikke ændret."

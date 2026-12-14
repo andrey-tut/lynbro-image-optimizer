@@ -1,0 +1,2540 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-image-optimizer 0.8.1 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-image-optimizer 0.8.1\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-07 04:22+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: admin/about-tab.php:28
+msgid "About Lynbro Image Optimizer"
+msgstr ""
+
+#: admin/about-tab.php:30
+msgid ""
+"Lynbro Image Optimizer is a free, local image optimizer built by Lynbro. It "
+"compresses and converts your images entirely on your own server — no cloud, "
+"no external API, no credits and no monthly limits — and adds a unique where-"
+"used + display-size report so you can find the images that hurt your Core "
+"Web Vitals."
+msgstr ""
+
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr ""
+
+#: admin/about-tab.php:38
+msgid "Plugin home page"
+msgstr ""
+
+#: admin/about-tab.php:41
+msgid "Get support"
+msgstr ""
+
+#: admin/about-tab.php:44
+msgid "Leave a review"
+msgstr ""
+
+#: admin/about-tab.php:48
+msgid "Version & updates"
+msgstr ""
+
+#: admin/about-tab.php:51
+msgid "Installed version"
+msgstr ""
+
+#: admin/about-tab.php:57
+msgid "Updates"
+msgstr ""
+
+#: admin/about-tab.php:60
+msgid ""
+"Updates are delivered automatically through WordPress.org — there is no "
+"custom updater and the free version never phones home."
+msgstr ""
+
+#: admin/about-tab.php:62
+msgid "View changelog"
+msgstr ""
+
+#: admin/about-tab.php:70
+msgid ""
+"Thank you for using Lynbro. Every install and honest review helps a small "
+"studio keep building free, privacy-first plugins."
+msgstr ""
+
+#: admin/ai-tab.php:26
+msgid "Square"
+msgstr ""
+
+#: admin/ai-tab.php:27
+msgid "Landscape"
+msgstr ""
+
+#: admin/ai-tab.php:28
+msgid "Portrait"
+msgstr ""
+
+#: admin/ai-tab.php:29
+msgid "Let the provider decide"
+msgstr ""
+
+#: admin/ai-tab.php:34
+msgid "AI module (optional)"
+msgstr ""
+
+#: admin/ai-tab.php:36
+msgid ""
+"This optional module uses the AI provider you connect in WordPress itself "
+"(Settings → Connectors) — OpenAI, Google, Anthropic or any provider plugin. "
+"The plugin stores no API key and never routes anything through Lynbro. It "
+"runs only when you click an AI action, and your provider bills you for it. "
+"Two capabilities: accurate alt text and metadata grounded in the page "
+"context (with a \"does the image match its context?\" check), and generating "
+"or editing images from a reference."
+msgstr ""
+
+#: admin/ai-tab.php:45
+msgid "Enable AI module"
+msgstr ""
+
+#: admin/ai-tab.php:49
+msgid "Turn on AI metadata and image generation. Off by default."
+msgstr ""
+
+#: admin/ai-tab.php:54
+msgid "AI provider"
+msgstr ""
+
+#: admin/ai-tab.php:57
+msgid ""
+"The AI tools need WordPress 7.0 or newer, where you connect an AI provider "
+"once under Settings → Connectors. Everything else in this plugin works on "
+"your current WordPress."
+msgstr ""
+
+#: admin/ai-tab.php:59
+msgid ""
+"Connect a provider under Settings → Connectors and paste its API key there. "
+"For alt text it needs a model that can read images; for image generation, "
+"one that can create images (OpenAI and Google can do both)."
+msgstr ""
+
+#: admin/ai-tab.php:61
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: admin/ai-tab.php:64
+msgid "Check connection"
+msgstr ""
+
+#: admin/ai-tab.php:71
+msgid "Image shape"
+msgstr ""
+
+#: admin/ai-tab.php:78
+msgid "Used when generating or editing images."
+msgstr ""
+
+#: admin/ai-tab.php:82
+msgid "Cost estimate per metadata op (tokens)"
+msgstr ""
+
+#: admin/ai-tab.php:85
+msgid ""
+"Used only to preview the estimated cost before a batch runs. The real charge "
+"is billed by your AI provider."
+msgstr ""
+
+#: admin/ai-tab.php:89
+msgid "Estimated cost"
+msgstr ""
+
+#: admin/ai-tab.php:93
+msgid "Estimate for"
+msgstr ""
+
+#: admin/ai-tab.php:94
+msgid "images"
+msgstr ""
+
+#: admin/ai-tab.php:101
+msgid "Save AI settings"
+msgstr ""
+
+#: admin/ai-tab.php:106
+msgid "AI actions"
+msgstr ""
+
+#: admin/ai-tab.php:109
+msgid ""
+"Enable the module and connect an AI provider under Settings → Connectors to "
+"use AI actions. You can also start an action from the Images page or the "
+"Media library row actions."
+msgstr ""
+
+#: admin/ai-tab.php:113
+msgid ""
+"Pick one image, then run an AI action on it below. Each action works on this "
+"single image — to process many at once, use the Images page."
+msgstr ""
+
+#: admin/ai-tab.php:115 admin/settings.php:324
+msgid "Select image…"
+msgstr ""
+
+#: admin/ai-tab.php:118 admin/settings.php:328
+msgid "No image selected yet — click “Select image”."
+msgstr ""
+
+#: admin/ai-tab.php:122
+msgid "Advanced"
+msgstr ""
+
+#: admin/ai-tab.php:124
+msgid "Attachment ID"
+msgstr ""
+
+#: admin/ai-tab.php:126
+msgid ""
+"Power-user shortcut: type a media library ID instead of picking. The visual "
+"picker above is the easy way."
+msgstr ""
+
+#: admin/ai-tab.php:130
+msgid "Metadata + context audit"
+msgstr ""
+
+#: admin/ai-tab.php:131
+msgid ""
+"Generates alt text, title, caption, description and an SEO meta description "
+"grounded in the image and where it is used — then tells you whether the "
+"image actually fits its context."
+msgstr ""
+
+#: admin/ai-tab.php:132
+msgid "Generate metadata (AI)"
+msgstr ""
+
+#: admin/ai-tab.php:135
+msgid "Generate / edit image"
+msgstr ""
+
+#: admin/ai-tab.php:137
+msgid "Generate from scratch"
+msgstr ""
+
+#: admin/ai-tab.php:138
+msgid "Variant from the image above"
+msgstr ""
+
+#: admin/ai-tab.php:139
+msgid "Edit the image above"
+msgstr ""
+
+#: admin/ai-tab.php:142
+msgid ""
+"e.g. Make it brighter, replace the background with a Copenhagen harbour, or "
+"generate a hero about winter cycling."
+msgstr ""
+
+#: admin/ai-tab.php:144
+msgid "Generate / edit image (AI)"
+msgstr ""
+
+#: admin/ai-tab.php:147
+msgid ""
+"The AI module runs on demand through your connected AI provider, with no per-"
+"action or per-day limits. Each action shows an estimated cost and asks you "
+"to confirm before anything is spent."
+msgstr ""
+
+#: admin/ai-tab.php:177
+msgid "AI alt/meta &amp; image"
+msgstr ""
+
+#: admin/bulk.php:23 admin/dashboard.php:40 admin/images-page.php:28
+#: admin/settings.php:406 admin/settings.php:698 admin/settings.php:715
+#: admin/settings.php:731 includes/feedback.php:35 includes/tools.php:22
+#: includes/tools.php:50 includes/tools.php:99
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: admin/bulk.php:29
+msgid "Bulk Optimization"
+msgstr ""
+
+#: admin/bulk.php:30
+msgid ""
+"Optimize your whole media library in the background, in small batches, with "
+"no per-image limits."
+msgstr ""
+
+#: admin/bulk.php:34 admin/dashboard.php:108 admin/dashboard.php:173
+msgid "Optimize all images"
+msgstr ""
+
+#: admin/bulk.php:35
+msgid "Scan image usage"
+msgstr ""
+
+#: admin/bulk.php:36 admin/device-tab.php:74
+msgid "Right-size all oversized"
+msgstr ""
+
+#: admin/bulk.php:38
+msgid ""
+"Right-sizing resizes every image flagged oversized by the device scan to its "
+"optimal width. Originals are backed up first, so it is reversible."
+msgstr ""
+
+#: admin/bulk.php:46
+#, php-format
+msgid "%1$d of %2$d processed."
+msgstr ""
+
+#: admin/bulk.php:65
+msgid "Permission denied."
+msgstr ""
+
+#: admin/bulk.php:68
+msgid "Invalid request. Please reload the page."
+msgstr ""
+
+#: admin/bulk.php:128
+msgid "Missing image."
+msgstr ""
+
+#: admin/dashboard.php:75 admin/settings.php:104 admin/settings.php:105
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr ""
+
+#: admin/dashboard.php:83
+msgid ""
+"Make every image small, fast and correctly sized — entirely on your own "
+"server."
+msgstr ""
+
+#: admin/dashboard.php:102
+msgid "Dismiss the getting-started checklist"
+msgstr ""
+
+#: admin/dashboard.php:102
+msgid "Dismiss"
+msgstr ""
+
+#: admin/dashboard.php:103
+msgid "Get started in 3 steps"
+msgstr ""
+
+#: admin/dashboard.php:104
+msgid "This quick checklist disappears once the first two steps are done."
+msgstr ""
+
+#: admin/dashboard.php:113
+msgid "Run a device scan"
+msgstr ""
+
+#: admin/dashboard.php:114 admin/dashboard.php:122
+msgid "Open"
+msgstr ""
+
+#: admin/dashboard.php:120
+msgid "Turn on AI alt text"
+msgstr ""
+
+#: admin/dashboard.php:121
+msgid "(optional)"
+msgstr ""
+
+#: admin/dashboard.php:133
+msgid "Images optimized"
+msgstr ""
+
+#: admin/dashboard.php:140
+#, php-format
+msgid "Space saved (%s)"
+msgstr ""
+
+#: admin/dashboard.php:146
+msgid "Oversized for device"
+msgstr ""
+
+#: admin/dashboard.php:149 includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr ""
+
+#: admin/dashboard.php:149 admin/dashboard.php:159 admin/settings.php:433
+#: admin/settings.php:659
+msgid "Off"
+msgstr ""
+
+#: admin/dashboard.php:150
+msgid "AI status"
+msgstr ""
+
+#: admin/dashboard.php:156 admin/settings.php:671
+msgid "Engine"
+msgstr ""
+
+#: admin/dashboard.php:156 includes/tools.php:225
+msgid "None"
+msgstr ""
+
+#: admin/dashboard.php:157 admin/settings.php:675
+msgid "WebP"
+msgstr ""
+
+#: admin/dashboard.php:157 admin/dashboard.php:158 admin/settings.php:660
+#: includes/tools.php:215
+msgid "Yes"
+msgstr ""
+
+#: admin/dashboard.php:157 admin/dashboard.php:158 admin/settings.php:661
+#: includes/tools.php:216
+msgid "No"
+msgstr ""
+
+#: admin/dashboard.php:158 admin/settings.php:679
+msgid "AVIF"
+msgstr ""
+
+#: admin/dashboard.php:159 admin/settings.php:683
+msgid "Auto-optimize"
+msgstr ""
+
+#: admin/dashboard.php:159 admin/settings.php:433 admin/settings.php:658
+msgid "On"
+msgstr ""
+
+#: admin/dashboard.php:161
+msgid "Saved originals"
+msgstr ""
+
+#: admin/dashboard.php:164
+msgid "WebP/AVIF copies"
+msgstr ""
+
+#: admin/dashboard.php:171
+msgid "Get to work"
+msgstr ""
+
+#: admin/dashboard.php:174 admin/device-tab.php:72
+msgid "Run device scan"
+msgstr ""
+
+#: admin/dashboard.php:175 admin/device-tab.php:64
+msgid ""
+"Device scan: loads your own pages at phone, tablet and desktop widths to "
+"measure how large each image really renders, so you can ship exactly the "
+"right size."
+msgstr ""
+
+#: admin/dashboard.php:177
+msgid ""
+"Run device scan: see how big your images really are on phones, tablets and "
+"desktops."
+msgstr ""
+
+#: admin/dashboard.php:186
+msgid "Needs attention"
+msgstr ""
+
+#: admin/dashboard.php:195
+#, php-format
+msgid "%d image is larger than its display size"
+msgid_plural "%d images are larger than their display size"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/dashboard.php:201
+msgid ""
+"They ship more pixels than any device shows. Right-size them to cut page "
+"weight."
+msgstr ""
+
+#: admin/dashboard.php:202
+msgid "Review & right-size"
+msgstr ""
+
+#: admin/dashboard.php:213
+#, php-format
+msgid "%d image has no alt text"
+msgid_plural "%d images have no alt text"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/dashboard.php:219
+msgid ""
+"Alt text helps SEO and accessibility. Let AI write accurate, context-aware "
+"descriptions. (Counts the media-library alt text.)"
+msgstr ""
+
+#: admin/dashboard.php:220
+msgid "Generate with AI"
+msgstr ""
+
+#: admin/dashboard.php:230
+msgid "AI tools (optional)"
+msgstr ""
+
+#: admin/dashboard.php:231
+msgid ""
+"Use the AI provider you connected in WordPress (Settings → Connectors) to "
+"write alt text & descriptions and to generate or edit images. You pay only "
+"your provider, nothing goes through Lynbro."
+msgstr ""
+
+#: admin/dashboard.php:232
+msgid "Generate alt/meta (AI): accurate alt text for SEO and accessibility."
+msgstr ""
+
+#: admin/dashboard.php:234
+msgid "Set up AI tools"
+msgstr ""
+
+#: admin/dashboard.php:239
+msgid "AI is active"
+msgstr ""
+
+#: admin/dashboard.php:241 admin/images-page.php:270
+msgid "Open AI tools"
+msgstr ""
+
+#: admin/dashboard.php:242
+msgid "Images missing alt text"
+msgstr ""
+
+#: admin/dashboard.php:251
+msgid "Sensible defaults are active — it already works out of the box."
+msgstr ""
+
+#: admin/dashboard.php:252
+msgid "Fine-tune in Settings"
+msgstr ""
+
+#: admin/device-tab.php:63
+msgid "Device sizes (responsive analysis)"
+msgstr ""
+
+#: admin/device-tab.php:65
+msgid ""
+"Right-size: shrink an image to the size visitors actually see, so pages load "
+"faster without any visible quality loss."
+msgstr ""
+
+#: admin/device-tab.php:68
+msgid ""
+"Measure how large each image really renders on desktop, tablet and mobile "
+"(accounting for screen pixel density), then ship exactly the size each "
+"device needs — no more, no less. The scan loads your own pages locally; "
+"nothing is sent anywhere."
+msgstr ""
+
+#: admin/device-tab.php:77
+msgid "Refresh results"
+msgstr ""
+
+#: admin/device-tab.php:84
+msgid ""
+"Click \"Run device scan\" to measure how your images render on each device. "
+"It can take a minute or two on large sites."
+msgstr ""
+
+#: admin/device-tab.php:89
+msgid "Run a device scan to see how big your images really are on each device."
+msgstr ""
+
+#: admin/device-tab.php:92
+msgid "All your images are already the right size for every device."
+msgstr ""
+
+#: admin/device-tab.php:97 admin/images-page.php:280 admin/report.php:107
+msgid "Image"
+msgstr ""
+
+#: admin/device-tab.php:98
+msgid "You ship"
+msgstr ""
+
+#: admin/device-tab.php:99
+msgid "Desktop needs"
+msgstr ""
+
+#: admin/device-tab.php:100
+msgid "Tablet needs"
+msgstr ""
+
+#: admin/device-tab.php:101
+msgid "Mobile needs"
+msgstr ""
+
+#: admin/device-tab.php:102
+msgid "Recommendation"
+msgstr ""
+
+#: admin/device-tab.php:103
+msgid "Action"
+msgstr ""
+
+#: admin/device-tab.php:132
+#, php-format
+msgid "Resize to %1$dpx → save ~%2$s"
+msgstr ""
+
+#: admin/device-tab.php:139
+#, php-format
+msgid "Resize to %dpx"
+msgstr ""
+
+#: admin/device-tab.php:141
+msgid "Well sized"
+msgstr ""
+
+#: admin/device-tab.php:146
+msgid "Resize to optimal"
+msgstr ""
+
+#: admin/feedback-tab.php:26 admin/feedback-tab.php:74
+msgid "Send feedback"
+msgstr ""
+
+#: admin/feedback-tab.php:28
+msgid ""
+"Have an idea, a problem or a request? Send it straight to the developers. "
+"This is entirely optional and only sent when you click Send."
+msgstr ""
+
+#: admin/feedback-tab.php:37
+msgid "Category"
+msgstr ""
+
+#: admin/feedback-tab.php:47
+msgid "Message"
+msgstr ""
+
+#: admin/feedback-tab.php:51
+msgid "Tell us what you think, what is missing, or what went wrong…"
+msgstr ""
+
+#: admin/feedback-tab.php:55
+msgid "Your email (optional)"
+msgstr ""
+
+#: admin/feedback-tab.php:59
+msgid "Only if you would like a reply. Leave empty to send anonymously."
+msgstr ""
+
+#: admin/feedback-tab.php:68
+#, php-format
+msgid ""
+"Your message, the plugin version and your site domain are sent to the Lynbro "
+"portal. See our %s."
+msgstr ""
+
+#: admin/feedback-tab.php:69
+msgid "Privacy Policy & Terms"
+msgstr ""
+
+#: admin/images-page.php:50 admin/settings.php:112
+msgid "Images"
+msgstr ""
+
+#: admin/images-page.php:51
+msgid ""
+"Your image worklist: pick one, several or all, then process them in turn — "
+"see what you work on, before → after of every change, and roll back any time."
+msgstr ""
+
+#: admin/images-page.php:55 admin/settings.php:445 admin/settings.php:703
+#: admin/settings.php:719 admin/settings.php:735
+msgid "Back to Dashboard"
+msgstr ""
+
+#: admin/images-page.php:70 admin/report.php:82
+msgid "All"
+msgstr ""
+
+#: admin/images-page.php:71 admin/report.php:80
+msgid "Oversized"
+msgstr ""
+
+#: admin/images-page.php:72
+msgid "Missing alt"
+msgstr ""
+
+#: admin/images-page.php:73 admin/report.php:81 admin/report.php:224
+msgid "Possibly unused"
+msgstr ""
+
+#: admin/images-page.php:228
+msgid "Worklist"
+msgstr ""
+
+#: admin/images-page.php:231
+msgid ""
+"Counts the canonical media-library alt text (the \"Alternative Text\" field "
+"on each image). The same definition is used on the Dashboard, this filter "
+"and the \"No alt\" badge."
+msgstr ""
+
+#: admin/images-page.php:235
+msgid ""
+"Tick the images you want to work on, then choose a bulk action. Each runs "
+"one image at a time, in turn, so you can watch the before → after of every "
+"change. Every action can be rolled back."
+msgstr ""
+
+#: admin/images-page.php:240
+msgid "selected"
+msgstr ""
+
+#: admin/images-page.php:241
+msgid "Optimize selected"
+msgstr ""
+
+#: admin/images-page.php:242
+msgid "Right-size oversized"
+msgstr ""
+
+#: admin/images-page.php:244 admin/report.php:173
+msgid "Generate alt/meta (AI)"
+msgstr ""
+
+#: admin/images-page.php:246 admin/tools-tab.php:56
+msgid "Restore originals"
+msgstr ""
+
+#: admin/images-page.php:247
+msgid "Processed one image at a time, in turn."
+msgstr ""
+
+#: admin/images-page.php:258
+msgid "All images have alt text."
+msgstr ""
+
+#: admin/images-page.php:260
+msgid ""
+"All your images are already the right size. Run a device scan below to keep "
+"this accurate as you add content."
+msgstr ""
+
+#: admin/images-page.php:262
+msgid ""
+"No possibly-unused images found - every image is used somewhere. Run a usage "
+"scan below to refresh this."
+msgstr ""
+
+#: admin/images-page.php:264
+msgid "No images in the media library yet."
+msgstr ""
+
+#: admin/images-page.php:269
+msgid ""
+"Tip: turn on the AI module to generate accurate alt text and metadata in "
+"bulk."
+msgstr ""
+
+#: admin/images-page.php:278
+msgid "Select all images in this view"
+msgstr ""
+
+#: admin/images-page.php:281
+msgid "File"
+msgstr ""
+
+#: admin/images-page.php:282
+msgid "Status"
+msgstr ""
+
+#: admin/images-page.php:283
+msgid "Before → After"
+msgstr ""
+
+#: admin/images-page.php:284
+msgid "Actions"
+msgstr ""
+
+#: admin/images-page.php:345
+#, php-format
+msgid "Select %s"
+msgstr ""
+
+#: admin/images-page.php:363
+#, php-format
+msgid "Used in %d place"
+msgid_plural "Used in %d places"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/images-page.php:368
+msgid "Not found in content"
+msgstr ""
+
+#: admin/images-page.php:375 admin/settings.php:245
+msgid "Optimized"
+msgstr ""
+
+#: admin/images-page.php:377
+msgid "Not optimized"
+msgstr ""
+
+#: admin/images-page.php:385
+#, php-format
+msgid "Oversized → %dpx"
+msgstr ""
+
+#: admin/images-page.php:393 admin/settings.php:242
+msgid "Has alt"
+msgstr ""
+
+#: admin/images-page.php:395 admin/settings.php:241
+msgid "No alt"
+msgstr ""
+
+#: admin/images-page.php:400
+msgid "Optimize"
+msgstr ""
+
+#: admin/images-page.php:402
+msgid "Right-size"
+msgstr ""
+
+#: admin/images-page.php:405
+msgid "AI alt/meta"
+msgstr ""
+
+#: admin/images-page.php:407
+msgid "Restore"
+msgstr ""
+
+#: admin/images-page.php:408
+msgid "Revert alt"
+msgstr ""
+
+#: admin/report.php:72
+msgid "Where used (static analysis)"
+msgstr ""
+
+#: admin/report.php:73
+msgid ""
+"Where-used: lists every place an image appears — content, featured image, "
+"page builders (Elementor, Divi, WPBakery) and custom fields — so you can "
+"spot images that are not used anywhere."
+msgstr ""
+
+#: admin/report.php:75
+msgid ""
+"See where each image is used and which images are far larger than the space "
+"they display in. Page-builder and custom-field usage is included, so "
+"“possibly unused” stays accurate."
+msgstr ""
+
+#: admin/report.php:100
+msgid "No results yet. Run a usage scan first."
+msgstr ""
+
+#: admin/report.php:101
+msgid "Scan now"
+msgstr ""
+
+#: admin/report.php:108
+msgid "Used in"
+msgstr ""
+
+#: admin/report.php:109
+msgid "Where"
+msgstr ""
+
+#: admin/report.php:110
+msgid "File size (px)"
+msgstr ""
+
+#: admin/report.php:111
+msgid "Display size (px)"
+msgstr ""
+
+#: admin/report.php:112
+msgid "Oversize"
+msgstr ""
+
+#: admin/report.php:114 admin/settings.php:113
+msgid "AI"
+msgstr ""
+
+#: admin/report.php:157
+msgid "unknown"
+msgstr ""
+
+#: admin/report.php:175
+msgid "Edit/Generate image (AI)"
+msgstr ""
+
+#: admin/report.php:215
+msgid "Featured image"
+msgstr ""
+
+#: admin/report.php:216
+msgid "Block editor"
+msgstr ""
+
+#: admin/report.php:217
+msgid "Post content"
+msgstr ""
+
+#: admin/report.php:218
+msgid "Custom field"
+msgstr ""
+
+#: admin/report.php:219
+msgid "Custom field (ACF/meta)"
+msgstr ""
+
+#: admin/report.php:220
+msgid "Elementor"
+msgstr ""
+
+#: admin/report.php:221
+msgid "Divi Builder"
+msgstr ""
+
+#: admin/report.php:222
+msgid "WPBakery"
+msgstr ""
+
+#: admin/report.php:223
+msgid "Widget"
+msgstr ""
+
+#: admin/settings.php:114 admin/settings.php:439 includes/onboarding.php:31
+msgid "Settings"
+msgstr ""
+
+#: admin/settings.php:115 admin/settings.php:702
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr ""
+
+#: admin/settings.php:116 admin/settings.php:734
+msgid "About"
+msgstr ""
+
+#: admin/settings.php:173
+msgid "Starting…"
+msgstr ""
+
+#: admin/settings.php:174
+msgid "Processing…"
+msgstr ""
+
+#: admin/settings.php:175
+msgid "Finished."
+msgstr ""
+
+#: admin/settings.php:176 admin/settings.php:236 admin/settings.php:336
+msgid "Something went wrong. Please retry."
+msgstr ""
+
+#: admin/settings.php:199
+msgid "Resizing…"
+msgstr ""
+
+#: admin/settings.php:200
+msgid "Done."
+msgstr ""
+
+#: admin/settings.php:201
+msgid "Could not resize. Please retry."
+msgstr ""
+
+#: admin/settings.php:233
+#, php-format
+msgid "Processing %1$d / %2$d: %3$s…"
+msgstr ""
+
+#: admin/settings.php:235
+#, php-format
+msgid "Finished — %d image(s) processed."
+msgstr ""
+
+#: admin/settings.php:237
+msgid "Select at least one image first."
+msgstr ""
+
+#: admin/settings.php:238
+msgid "None of the selected images are oversized. Run a device scan first."
+msgstr ""
+
+#: admin/settings.php:239
+msgid "None of the selected images have a backed-up original to restore."
+msgstr ""
+
+#: admin/settings.php:240 includes/worklist-rest.php:277
+#: includes/worklist-rest.php:287
+msgid "(no alt)"
+msgstr ""
+
+#: admin/settings.php:243
+msgid "Alt/metadata applied."
+msgstr ""
+
+#: admin/settings.php:244
+msgid "Undo"
+msgstr ""
+
+#: admin/settings.php:246 includes/worklist-rest.php:205
+msgid "Resized"
+msgstr ""
+
+#: admin/settings.php:247
+msgid "Alt text applied"
+msgstr ""
+
+#: admin/settings.php:248
+msgid "Original restored"
+msgstr ""
+
+#: admin/settings.php:249
+msgid "Alt text reverted"
+msgstr ""
+
+#: admin/settings.php:251
+#, php-format
+msgid ""
+"Restore the original file for %d selected image(s)? This rolls back "
+"optimization and resizing."
+msgstr ""
+
+#: admin/settings.php:252
+msgid ""
+"Restore the original file for this image? This rolls back optimization and "
+"resizing."
+msgstr ""
+
+#: admin/settings.php:253
+msgid "Revert this image’s alt text to what it was before the AI change?"
+msgstr ""
+
+#: admin/settings.php:255
+#, php-format
+msgid ""
+"This will run %1$d AI operation(s) through your AI provider for an estimated "
+"$%2$s. Each image is processed in turn. Continue?"
+msgstr ""
+
+#: admin/settings.php:257
+#, php-format
+msgid "This will run %d AI operation(s) through your AI provider. Continue?"
+msgstr ""
+
+#: admin/settings.php:279
+msgid "Starting device scan…"
+msgstr ""
+
+#: admin/settings.php:281
+#, php-format
+msgid "Measuring “%1$s” (%2$s)…"
+msgstr ""
+
+#: admin/settings.php:282
+msgid "Device scan finished."
+msgstr ""
+
+#: admin/settings.php:284
+#, php-format
+msgid "Measured %1$d images — %2$d oversized, ~%3$s wasted."
+msgstr ""
+
+#: admin/settings.php:286
+#, php-format
+msgid "%d page(s) could not be measured (framing blocked)."
+msgstr ""
+
+#: admin/settings.php:287
+msgid "No pages to scan yet. Add some content or run the usage scan first."
+msgstr ""
+
+#: admin/settings.php:288
+msgid "The device scan could not start. Please retry."
+msgstr ""
+
+#: admin/settings.php:323
+msgid "Select an image first."
+msgstr ""
+
+#: admin/settings.php:325
+msgid "Change image"
+msgstr ""
+
+#: admin/settings.php:326
+msgid "Choose an image to work on"
+msgstr ""
+
+#: admin/settings.php:327
+msgid "Use this image"
+msgstr ""
+
+#: admin/settings.php:329
+msgid "Analyzing this image with AI… this can take a few seconds."
+msgstr ""
+
+#: admin/settings.php:330
+msgid "Generating with AI… this can take a few seconds."
+msgstr ""
+
+#: admin/settings.php:331
+msgid "Working on this image:"
+msgstr ""
+
+#: admin/settings.php:332
+msgid "AI analysis of:"
+msgstr ""
+
+#: admin/settings.php:333
+msgid "Working…"
+msgstr ""
+
+#: admin/settings.php:334
+msgid "Checking…"
+msgstr ""
+
+#: admin/settings.php:335
+msgid "Connection OK."
+msgstr ""
+
+#: admin/settings.php:337
+msgid "Apply selected"
+msgstr ""
+
+#: admin/settings.php:338
+msgid "Metadata applied."
+msgstr ""
+
+#: admin/settings.php:339
+msgid "The image fits its context."
+msgstr ""
+
+#: admin/settings.php:340
+msgid "Warning: the image may NOT fit its context."
+msgstr ""
+
+#: admin/settings.php:341
+msgid "Confidence"
+msgstr ""
+
+#: admin/settings.php:342
+msgid "Alt text"
+msgstr ""
+
+#: admin/settings.php:343
+msgid "Title"
+msgstr ""
+
+#: admin/settings.php:344
+msgid "Caption"
+msgstr ""
+
+#: admin/settings.php:345
+msgid "Description"
+msgstr ""
+
+#: admin/settings.php:346
+msgid "SEO meta"
+msgstr ""
+
+#: admin/settings.php:347
+msgid "New image added to the media library."
+msgstr ""
+
+#: admin/settings.php:348
+msgid "Open in media library"
+msgstr ""
+
+#: admin/settings.php:350
+#, php-format
+msgid ""
+"About $%1$s total for %2$d image(s) (~$%3$s each) through your AI provider. "
+"Continue?"
+msgstr ""
+
+#: admin/settings.php:352
+#, php-format
+msgid ""
+"Typical cost with your AI provider: alt text ≈ $%1$s per image (~%2$s "
+"tokens); image generation ≈ $%3$s per image. A preview is always shown "
+"before anything is spent."
+msgstr ""
+
+#: admin/settings.php:354
+#, php-format
+msgid "≈ $%1$s for alt text · ≈ $%2$s if generating images"
+msgstr ""
+
+#: admin/settings.php:426
+#, php-format
+msgid "Default: %s"
+msgstr ""
+
+#: admin/settings.php:440
+msgid ""
+"Fine-tune how images are optimized. Sensible defaults are already active — "
+"you only need to change things if you want to."
+msgstr ""
+
+#: admin/settings.php:454
+msgid ""
+"Neither the GD nor the Imagick PHP extension is available. Image processing "
+"is disabled until one is installed."
+msgstr ""
+
+#: admin/settings.php:458
+msgid "Compression"
+msgstr ""
+
+#: admin/settings.php:461
+msgid "Compression level"
+msgstr ""
+
+#: admin/settings.php:466
+msgid "Lossless (largest, no quality loss)"
+msgstr ""
+
+#: admin/settings.php:467
+msgid "Glossy (recommended balance)"
+msgstr ""
+
+#: admin/settings.php:468
+msgid "Lossy (smallest files)"
+msgstr ""
+
+#: admin/settings.php:480
+msgid ""
+"How hard to compress. “Glossy” keeps images looking sharp while saving a lot "
+"of weight."
+msgstr ""
+
+#: admin/settings.php:480
+msgid "Glossy"
+msgstr ""
+
+#: admin/settings.php:484 admin/settings.php:625
+msgid "JPEG quality"
+msgstr ""
+
+#: admin/settings.php:486
+msgid ""
+"JPEG re-encode quality (1–100). Around 80 is visually lossless for the web."
+msgstr ""
+
+#: admin/settings.php:489
+msgid "Keep originals"
+msgstr ""
+
+#: admin/settings.php:491
+msgid "Back up untouched originals so you can restore them later."
+msgstr ""
+
+#: admin/settings.php:492
+msgid ""
+"Needed for the “Restore originals” tool. Uses a little extra disk space."
+msgstr ""
+
+#: admin/settings.php:495
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: admin/settings.php:497
+msgid "Keep the saved originals"
+msgstr ""
+
+#: admin/settings.php:498
+msgid ""
+"Off: deleting the plugin also deletes the folder uploads/lynbro-io-"
+"originals, and your site keeps the optimized images. On: that folder stays, "
+"so you can still copy an original back by hand. To get every original back "
+"first, use Tools → Restore all originals."
+msgstr ""
+
+#: admin/settings.php:502
+msgid "Next-gen formats (WebP / AVIF)"
+msgstr ""
+
+#: admin/settings.php:505
+msgid "Generate WebP"
+msgstr ""
+
+#: admin/settings.php:507
+msgid "Create WebP versions alongside originals (free, no paywall)."
+msgstr ""
+
+#: admin/settings.php:508
+msgid "WebP is 25–35% smaller than JPEG and supported by every modern browser."
+msgstr ""
+
+#: admin/settings.php:509
+msgid "Your server cannot encode WebP."
+msgstr ""
+
+#: admin/settings.php:513
+msgid "Generate AVIF"
+msgstr ""
+
+#: admin/settings.php:515
+msgid "Create AVIF versions (only if your server supports it)."
+msgstr ""
+
+#: admin/settings.php:516
+msgid "AVIF is even smaller than WebP but not every host can encode it."
+msgstr ""
+
+#: admin/settings.php:517
+msgid "Your server cannot encode AVIF yet. WebP still works."
+msgstr ""
+
+#: admin/settings.php:521 admin/settings.php:629
+msgid "WebP quality"
+msgstr ""
+
+#: admin/settings.php:523
+msgid "WebP encode quality (1–100)."
+msgstr ""
+
+#: admin/settings.php:526 admin/settings.php:633
+msgid "AVIF quality"
+msgstr ""
+
+#: admin/settings.php:528
+msgid ""
+"AVIF encode quality (1–100). AVIF stays crisp at lower numbers than JPEG."
+msgstr ""
+
+#: admin/settings.php:531
+msgid "Serve next-gen"
+msgstr ""
+
+#: admin/settings.php:533
+msgid ""
+"Deliver WebP/AVIF to supporting browsers via <picture> (safe, no .htaccess "
+"changes)."
+msgstr ""
+
+#: admin/settings.php:534
+msgid "Older browsers automatically keep the original — nothing breaks."
+msgstr ""
+
+#: admin/settings.php:538
+msgid "Smart resize & upload"
+msgstr ""
+
+#: admin/settings.php:541
+msgid "Resize large uploads"
+msgstr ""
+
+#: admin/settings.php:543
+msgid "Cap new uploads to the dimensions below."
+msgstr ""
+
+#: admin/settings.php:544
+msgid "Stops 6000px phone photos from being stored at full size."
+msgstr ""
+
+#: admin/settings.php:547
+msgid "Max width / height (px)"
+msgstr ""
+
+#: admin/settings.php:551
+msgid "Upload cap in pixels."
+msgstr ""
+
+#: admin/settings.php:555
+msgid "Auto-optimize on upload"
+msgstr ""
+
+#: admin/settings.php:557
+msgid "Optimize new images automatically when they are uploaded."
+msgstr ""
+
+#: admin/settings.php:558
+msgid "Set it and forget it — every new image is optimized on the way in."
+msgstr ""
+
+#: admin/settings.php:562
+msgid "Lazy-load"
+msgstr ""
+
+#: admin/settings.php:565
+msgid "Lazy-load images"
+msgstr ""
+
+#: admin/settings.php:567
+msgid "Native lazy-load with guaranteed width/height (zero layout shift)."
+msgstr ""
+
+#: admin/settings.php:568
+msgid "Defers off-screen images so pages feel faster."
+msgstr ""
+
+#: admin/settings.php:571
+msgid "Placeholder"
+msgstr ""
+
+#: admin/settings.php:573
+msgid "Show a low-quality placeholder while images load."
+msgstr ""
+
+#: admin/settings.php:574
+msgid "A soft blur-up effect while the full image arrives."
+msgstr ""
+
+#: admin/settings.php:578
+msgid "Usage report"
+msgstr ""
+
+#: admin/settings.php:581
+msgid "Where-used scanner"
+msgstr ""
+
+#: admin/settings.php:583
+msgid "Track where each image is used and flag oversized ones."
+msgstr ""
+
+#: admin/settings.php:584
+msgid "Powers the Images work table and the “possibly unused” filter."
+msgstr ""
+
+#: admin/settings.php:587
+msgid "Oversize threshold (×)"
+msgstr ""
+
+#: admin/settings.php:589
+msgid ""
+"Flag images whose file is at least this many times larger than the display "
+"slot (retina-aware)."
+msgstr ""
+
+#: admin/settings.php:592
+msgid "Front-end sampler"
+msgstr ""
+
+#: admin/settings.php:594
+msgid ""
+"Refine display sizes using a tiny, admin-only, non-blocking front-end "
+"measurement (opt-in)."
+msgstr ""
+
+#: admin/settings.php:595
+msgid "Only runs for logged-in admins; never affects real visitors."
+msgstr ""
+
+#: admin/settings.php:599
+msgid "Device-size analysis"
+msgstr ""
+
+#: admin/settings.php:600
+msgid ""
+"The device scan loads your own pages in hidden frames at these viewport "
+"widths to measure how large each image really renders. Run it from the "
+"Images page."
+msgstr ""
+
+#: admin/settings.php:603
+msgid "Desktop width (px)"
+msgstr ""
+
+#: admin/settings.php:607
+msgid "Tablet width (px)"
+msgstr ""
+
+#: admin/settings.php:611
+msgid "Mobile width (px)"
+msgstr ""
+
+#: admin/settings.php:615
+msgid "Max pages to scan"
+msgstr ""
+
+#: admin/settings.php:617
+msgid ""
+"The scan visits your busiest pages first and stops at this cap, so it never "
+"hammers the site."
+msgstr ""
+
+#: admin/settings.php:621
+msgid "Web-sufficient quality (right-sizing)"
+msgstr ""
+
+#: admin/settings.php:622
+msgid ""
+"Quality used when an image is right-sized to its optimal width. Sensible web "
+"defaults — lower means smaller files."
+msgstr ""
+
+#: admin/settings.php:666
+msgid "Image optimization is active"
+msgstr ""
+
+#: admin/settings.php:667
+msgid ""
+"It works out of the box — entirely on your own server, with no cloud, no API "
+"and no credits."
+msgstr ""
+
+#: admin/settings.php:702
+msgid "Import/export your settings, run maintenance and check diagnostics."
+msgstr ""
+
+#: admin/settings.php:718
+msgid "AI tools"
+msgstr ""
+
+#: admin/settings.php:718
+msgid ""
+"Optional AI through the provider you connected in WordPress. Write accurate "
+"alt text and metadata, and generate or edit images."
+msgstr ""
+
+#: admin/tools-tab.php:27
+msgid "Import / export settings"
+msgstr ""
+
+#: admin/tools-tab.php:28
+msgid ""
+"Move your configuration between sites. Export downloads a JSON file; import "
+"overwrites the current settings."
+msgstr ""
+
+#: admin/tools-tab.php:31 includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr ""
+
+#: admin/tools-tab.php:40
+msgid "Import settings"
+msgstr ""
+
+#: admin/tools-tab.php:45
+msgid "Maintenance"
+msgstr ""
+
+#: admin/tools-tab.php:46
+msgid ""
+"These actions run in the background, in small batches. Your original images "
+"are never deleted."
+msgstr ""
+
+#: admin/tools-tab.php:50
+msgid "Restore all originals"
+msgstr ""
+
+#: admin/tools-tab.php:58
+msgid ""
+"Replaces optimized files with the backed-up originals (only available when "
+"“Keep originals” was on)."
+msgstr ""
+
+#: admin/tools-tab.php:62
+msgid "Regenerate WebP / AVIF"
+msgstr ""
+
+#: admin/tools-tab.php:68
+msgid "Regenerate next-gen"
+msgstr ""
+
+#: admin/tools-tab.php:70
+msgid ""
+"Re-runs optimization on every image with the current settings, rebuilding "
+"WebP/AVIF siblings."
+msgstr ""
+
+#: admin/tools-tab.php:74
+msgid "Clear optimization data"
+msgstr ""
+
+#: admin/tools-tab.php:77
+msgid ""
+"Clear all optimization records and the usage report cache? Your images and "
+"settings will not be changed."
+msgstr ""
+
+#: admin/tools-tab.php:81
+msgid "Clear data"
+msgstr ""
+
+#: admin/tools-tab.php:83
+msgid ""
+"Forgets per-image optimization state and empties the where-used cache. Files "
+"on disk are left in place."
+msgstr ""
+
+#: admin/tools-tab.php:90
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/ai-options.php:164
+msgid ""
+"Estimate only. The actual charge is billed by the AI provider you connected "
+"and may differ."
+msgstr ""
+
+#: includes/ai-rest.php:181 includes/worklist-rest.php:103
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/ai-rest.php:190 includes/worklist-rest.php:107
+msgid "Invalid security token. Please reload and try again."
+msgstr ""
+
+#: includes/ai-rest.php:200
+msgid "The AI module is disabled. Enable it in the AI settings tab."
+msgstr ""
+
+#: includes/ai-rest.php:224 includes/ai-rest.php:328
+#: includes/worklist-rest.php:121
+msgid "The image could not be found."
+msgstr ""
+
+#: includes/ai-rest.php:259
+msgid ""
+"Look at the image AND the on-page context below. Produce metadata that is "
+"accurate to what the image actually shows and appropriate to its context. "
+"Then judge whether the image genuinely fits the context it is used in."
+msgstr ""
+
+#: includes/ai-rest.php:294 includes/ai-rest.php:299
+msgid "The AI response could not be parsed."
+msgstr ""
+
+#: includes/ai-rest.php:373
+msgid "No fields were selected to apply."
+msgstr ""
+
+#: includes/ai-rest.php:380
+msgid "Metadata updated."
+msgstr ""
+
+#: includes/ai-rest.php:407
+msgid "Please describe what to generate or change."
+msgstr ""
+
+#: includes/ai-rest.php:426
+msgid "The source image could not be found."
+msgstr ""
+
+#: includes/ai-rest.php:488
+msgid "Connected. Your AI provider can write alt text and generate images."
+msgstr ""
+
+#: includes/ai-rest.php:490
+msgid ""
+"Connected. Your AI provider can write alt text, but cannot generate images."
+msgstr ""
+
+#: includes/ai-rest.php:492
+msgid ""
+"Connected. Your AI provider can generate images, but cannot write alt text."
+msgstr ""
+
+#: includes/ai-rest.php:529
+msgid "AI generated image"
+msgstr ""
+
+#: includes/class-lynbro-ai.php:105 includes/class-lynbro-ai.php:156
+#: includes/class-lynbro-ai.php:182
+msgid "The prompt is empty."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:109
+msgid ""
+"You are an accessibility and SEO assistant for a WordPress site. Analyse the "
+"image and its on-page context, then answer strictly as the requested JSON "
+"object, with no extra prose."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:123
+msgid ""
+"None of the AI providers connected under Settings → Connectors can read "
+"images. Connect a provider with a vision model (for example OpenAI or "
+"Google) and try again."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:134
+msgid "The model returned an empty response."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:224
+msgid ""
+"None of the AI providers connected under Settings → Connectors can generate "
+"images. Connect a provider with an image model (for example OpenAI or "
+"Google) and try again."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:244 includes/class-lynbro-ai.php:258
+msgid "No image was returned by the AI provider."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:251
+msgid "The image data could not be decoded."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:267
+msgid "The generated image was empty."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:291
+msgid ""
+"No AI provider is connected yet. Open Settings → Connectors, connect a "
+"provider (for example OpenAI or Google) and try again."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:313 includes/class-lynbro-ai.php:317
+msgid "The image could not be read."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:320
+msgid "The image is too large to analyse (over 20 MB)."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:358
+msgid "The AI provider is rate-limiting requests. Wait a minute and try again."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:361 includes/class-lynbro-ai.php:379
+msgid "AI is switched off on this site."
+msgstr ""
+
+#: includes/class-lynbro-ai.php:375
+msgid ""
+"The AI tools need WordPress 7.0 or newer, which lets you connect an AI "
+"provider under Settings → Connectors. Image optimization works without it."
+msgstr ""
+
+#: includes/cli.php:52
+#, php-format
+msgid "Optimized: %1$d of %2$d JPEG/PNG images"
+msgstr ""
+
+#: includes/cli.php:54
+#, php-format
+msgid "Saved: %s"
+msgstr ""
+
+#: includes/cli.php:57
+msgid ""
+"A background job from the admin is running; the commands here work beside it "
+"on the same images."
+msgstr ""
+
+#: includes/cli.php:92
+msgid "Optimizing"
+msgstr ""
+
+#: includes/cli.php:100
+#, php-format
+msgid "Image %1$d: %2$s"
+msgstr ""
+
+#: includes/cli.php:110
+#, php-format
+msgid "%1$d optimized, %2$d skipped, %3$d errors, %4$s saved."
+msgstr ""
+
+#: includes/cli.php:140
+#, php-format
+msgid "Restore the original of %d images?"
+msgstr ""
+
+#: includes/cli.php:144
+msgid "Restoring"
+msgstr ""
+
+#: includes/cli.php:158
+#, php-format
+msgid "%1$d restored, %2$d without a saved original."
+msgstr ""
+
+#: includes/cli.php:187
+msgid "Give one or more attachment IDs, or --all."
+msgstr ""
+
+#: includes/device-scan.php:148
+msgid "Front page"
+msgstr ""
+
+#: includes/device-scan.php:595
+msgid "No measurement for this image yet."
+msgstr ""
+
+#: includes/device-scan.php:602
+msgid "Already an appropriate size."
+msgstr ""
+
+#: includes/device-scan.php:611 includes/optimizer.php:107
+msgid "Unsupported format."
+msgstr ""
+
+#: includes/device-scan.php:620 includes/optimizer.php:133
+msgid "Source file missing."
+msgstr ""
+
+#: includes/device-scan.php:629 includes/optimizer.php:124
+msgid "No image library available on this server."
+msgstr ""
+
+#: includes/device-scan.php:654
+msgid "No meaningful reduction available."
+msgstr ""
+
+#: includes/device-scan.php:663
+msgid "Could not open the image for resizing."
+msgstr ""
+
+#: includes/device-scan.php:691
+msgid "Resizing failed."
+msgstr ""
+
+#: includes/device-scan.php:727
+#, php-format
+msgid "Right-sized to %1$dpx — saved %2$s."
+msgstr ""
+
+#: includes/engine.php:251
+msgid "No image library found (GD or Imagick required)."
+msgstr ""
+
+#: includes/engine.php:254 includes/engine.php:255
+msgid "yes"
+msgstr ""
+
+#: includes/engine.php:254 includes/engine.php:255
+msgid "no"
+msgstr ""
+
+#: includes/engine.php:258
+#, php-format
+msgid "Engine: %1$s · WebP: %2$s · AVIF: %3$s"
+msgstr ""
+
+#: includes/feedback.php:22
+msgid "Feedback on this plugin"
+msgstr ""
+
+#: includes/feedback.php:23
+msgid "Idea for a new feature or plugin"
+msgstr ""
+
+#: includes/feedback.php:24
+msgid "Report a bug"
+msgstr ""
+
+#: includes/feedback.php:124
+msgid "Thank you! Your message was sent."
+msgstr ""
+
+#: includes/feedback.php:125
+msgid "Please enter a message before sending."
+msgstr ""
+
+#: includes/feedback.php:126
+msgid "Sorry, the message could not be sent. Please try again later."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr ""
+
+#: includes/optimizer.php:98
+msgid "Not an image."
+msgstr ""
+
+#: includes/optimizer.php:115
+msgid "Already optimized."
+msgstr ""
+
+#: includes/optimizer.php:167
+msgid "Image too large to process safely."
+msgstr ""
+
+#: includes/optimizer.php:181
+msgid "The file is damaged or not a real image, so it was left as it is."
+msgstr ""
+
+#: includes/optimizer.php:197
+msgid "No saved original, so it was not compressed again."
+msgstr ""
+
+#: includes/optimizer.php:272
+#, php-format
+msgid "Optimized — saved %1$s (WebP: %2$d, AVIF: %3$d)."
+msgstr ""
+
+#: includes/queue.php:326
+#, php-format
+msgid ""
+"%d image has no saved original, so it was left as it is (compressing it "
+"again would lose quality)."
+msgid_plural ""
+"%d images have no saved original, so they were left as they are (compressing "
+"them again would lose quality)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/queue.php:350
+#, php-format
+msgid ""
+"%d image was skipped because the server stopped twice while working on it "
+"(usually its memory limit). The rest went on; \"Re-optimize all\" tries it "
+"again."
+msgid_plural ""
+"%d images were skipped because the server stopped twice while working on "
+"them (usually its memory limit). The rest went on; \"Re-optimize all\" tries "
+"them again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/scanner.php:72
+msgid "Not found in content (may be used in theme/CSS)."
+msgstr ""
+
+#: includes/tools.php:168
+msgid "Settings imported successfully."
+msgstr ""
+
+#: includes/tools.php:169
+msgid "No file was uploaded."
+msgstr ""
+
+#: includes/tools.php:170
+msgid "Please upload a .json settings file."
+msgstr ""
+
+#: includes/tools.php:171
+msgid "The file does not contain valid Lynbro Image Optimizer settings."
+msgstr ""
+
+#: includes/tools.php:181
+msgid "Restoring originals in the background. Open Bulk to watch progress."
+msgstr ""
+
+#: includes/tools.php:182
+msgid "Regenerating WebP/AVIF in the background. Open Bulk to watch progress."
+msgstr ""
+
+#: includes/tools.php:183
+msgid "Optimization data cleared. Your images and settings were not changed."
+msgstr ""
+
+#: includes/tools.php:219
+msgid "PHP version"
+msgstr ""
+
+#: includes/tools.php:220
+msgid "Image engine"
+msgstr ""
+
+#: includes/tools.php:220
+msgid "None (GD/Imagick missing)"
+msgstr ""
+
+#: includes/tools.php:221
+msgid "WebP encoding"
+msgstr ""
+
+#: includes/tools.php:222
+msgid "AVIF encoding"
+msgstr ""
+
+#: includes/tools.php:223
+msgid "Max upload size"
+msgstr ""
+
+#: includes/tools.php:224
+msgid "PHP memory limit"
+msgstr ""
+
+#: includes/tools.php:225
+msgid "Media offload plugin"
+msgstr ""
+
+#: includes/tools.php:273
+#, php-format
+msgid ""
+"%1$s is active. Compression works as usual, but the WebP and AVIF copies are "
+"written next to the files on this server and served only while those local "
+"files exist. If %1$s removes local copies after upload, keep that option off "
+"or switch off \"Serve next-gen\" under Settings, so no page points at a "
+"missing file."
+msgstr ""
+
+#: includes/worklist-rest.php:124
+msgid "You are not allowed to edit this image."
+msgstr ""
+
+#: includes/worklist-rest.php:163
+#, php-format
+msgid "%1$s → %2$s (−%3$d%%)"
+msgstr ""
+
+#: includes/worklist-rest.php:165
+#, php-format
+msgid "−%s saved"
+msgstr ""
+
+#: includes/worklist-rest.php:165
+msgid "Already optimal"
+msgstr ""
+
+#: includes/worklist-rest.php:194 includes/worklist-rest.php:239
+#, php-format
+msgid "%1$dpx → %2$dpx"
+msgstr ""
+
+#: includes/worklist-rest.php:205
+#, php-format
+msgid "Resized to %dpx"
+msgstr ""
+
+#: includes/worklist-rest.php:225
+msgid "No backed-up original to restore for this image."
+msgstr ""
+
+#: includes/worklist-rest.php:231
+msgid "The original could not be restored."
+msgstr ""
+
+#: includes/worklist-rest.php:247
+msgid "Original restored."
+msgstr ""
+
+#: includes/worklist-rest.php:268
+msgid "There is no previous alt text to revert to."
+msgstr ""
+
+#: includes/worklist-rest.php:285
+msgid "Alt text reverted."
+msgstr ""
+
+#: includes/worklist-rest.php:287
+#, php-format
+msgid "%1$s → %2$s"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: lynbro-image-optimizer.php
+msgid "Lynbro Image Optimizer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: lynbro-image-optimizer.php
+msgid "https://plugins.lynbro.dk/lynbro-image-optimizer"
+msgstr ""
+
+#. Description of the plugin
+#: lynbro-image-optimizer.php
+msgid "Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-load and a unique where-used + display-size report. Images are optimized on your own server."
+msgstr ""
+
+#. Author of the plugin
+#: lynbro-image-optimizer.php
+msgid "Lynbro"
+msgstr ""
+
+#. Author URI of the plugin
+#: lynbro-image-optimizer.php
+msgid "https://lynbro.dk"
+msgstr ""
