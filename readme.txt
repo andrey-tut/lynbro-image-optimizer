@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, lazy load, alt text
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.8.1
+Stable tag: 0.8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -133,6 +133,10 @@ When generating metadata, the AI also judges whether the image genuinely fits th
 6. The "Missing alt" worklist — every image without alt text in one list, ready for the AI tools or a manual fix.
 
 == Changelog ==
+
+= 0.8.2 =
+* Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
+* On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
 
 = 0.8.1 =
 * Security: the AI alt-text and image-edit actions check that you may edit that particular image, and image edits accept only image attachments. The page context sent with an alt-text request leaves out posts you cannot read (private posts of other users).

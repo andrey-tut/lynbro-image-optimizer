@@ -8,7 +8,7 @@
       "icon": "🖼️",
       "tagline": "Convert to WebP and AVIF, right-size oversized images and lazy-load them — all on your own server.",
       "menu_position": 10,
-      "wporg": false
+      "wporg": true
     },
     {
       "slug": "lynbro-ai-studio",

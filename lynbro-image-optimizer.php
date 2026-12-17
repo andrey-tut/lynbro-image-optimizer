@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Image Optimizer
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-image-optimizer
  * Description:       Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-load and a unique where-used + display-size report. Images are optimized on your own server.
- * Version:           0.8.1
+ * Version:           0.8.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_IMAGE_OPTIMIZER_VERSION', '0.8.1' );
+define( 'LYNBRO_IMAGE_OPTIMIZER_VERSION', '0.8.2' );
 define( 'LYNBRO_IMAGE_OPTIMIZER_FILE', __FILE__ );
 define( 'LYNBRO_IMAGE_OPTIMIZER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_IMAGE_OPTIMIZER_URL', plugin_dir_url( __FILE__ ) );
