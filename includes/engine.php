@@ -145,6 +145,7 @@ function lynbro_image_optimizer_recompress( $path, $mime, $quality ) {
 		return false;
 	}
 
+	lynbro_image_optimizer_apply_rotation( $editor );
 	if ( 'image/jpeg' === $mime ) {
 		$editor->set_quality( max( 1, min( 100, (int) $quality ) ) );
 	}
@@ -162,6 +163,21 @@ function lynbro_image_optimizer_recompress( $path, $mime, $quality ) {
 	}
 
 	return lynbro_image_optimizer_keep_if_smaller( $saved['path'], $path );
+}
+
+/**
+ * Turn the pixels the way the EXIF orientation says before a file is re-encoded.
+ *
+ * WordPress does this for new uploads since 5.3; older photos still rely on the
+ * EXIF tag, which GD drops when it saves, so they would end up lying on their side.
+ *
+ * @param WP_Image_Editor $editor Editor with the image loaded.
+ * @return void
+ */
+function lynbro_image_optimizer_apply_rotation( $editor ) {
+	if ( method_exists( $editor, 'maybe_exif_rotate' ) ) {
+		$editor->maybe_exif_rotate();
+	}
 }
 
 /**
@@ -221,6 +237,7 @@ function lynbro_image_optimizer_generate_nextgen( $source, $format, $quality ) {
 	if ( is_wp_error( $editor ) ) {
 		return false;
 	}
+	lynbro_image_optimizer_apply_rotation( $editor );
 	$editor->set_quality( $quality );
 
 	$mime  = 'webp' === $format ? 'image/webp' : 'image/avif';

@@ -36,7 +36,7 @@ msgstr ""
 "використовуються зображення та якого розміру вони відображаються, щоб ви "
 "могли знайти зображення, які погіршують показники Core Web Vitals."
 
-#: admin/about-tab.php:35
+#: admin/about-tab.php:35 includes/lynbro-core/lynbro-core.php:856
 msgid "Visit Lynbro"
 msgstr "Відвідати Lynbro"
 
@@ -85,12 +85,14 @@ msgstr ""
 " допомагають невеликій студії й надалі створювати безплатні плагіни, у яких "
 "конфіденційність — на першому місці."
 
-#: admin/bulk.php:23 admin/settings.php:140 includes/feedback.php:35
-#: includes/tools.php:22 includes/tools.php:50 includes/tools.php:97
+#: admin/bulk.php:23 admin/dashboard.php:40 admin/images-page.php:28
+#: admin/settings.php:406 admin/settings.php:692 admin/settings.php:709
+#: admin/settings.php:725 includes/feedback.php:35 includes/tools.php:22
+#: includes/tools.php:50 includes/tools.php:99
 msgid "You do not have permission to access this page."
 msgstr "У вас немає дозволу на доступ до цієї сторінки."
 
-#: admin/bulk.php:29 admin/settings.php:65 admin/settings.php:66
+#: admin/bulk.php:29
 msgid "Bulk Optimization"
 msgstr "Масова оптимізація"
 
@@ -102,7 +104,7 @@ msgstr ""
 "Оптимізуйте всю бібліотеку медіа у фоновому режимі, невеликими пакетами, без"
 " обмежень для окремих зображень."
 
-#: admin/bulk.php:34
+#: admin/bulk.php:34 admin/dashboard.php:108 admin/dashboard.php:173
 msgid "Optimize all images"
 msgstr "Оптимізувати всі зображення"
 
@@ -110,16 +112,16 @@ msgstr "Оптимізувати всі зображення"
 msgid "Scan image usage"
 msgstr "Перевірити, де використовуються зображення"
 
-#. translators: 1: processed count, 2: total count.
-#: admin/bulk.php:44
+#: admin/bulk.php:46
+#, php-format
 msgid "%1$d of %2$d processed."
 msgstr "Оброблено %1$d із %2$d."
 
-#: admin/bulk.php:63
+#: admin/bulk.php:65
 msgid "Permission denied."
 msgstr "Доступ заборонено."
 
-#: admin/bulk.php:66
+#: admin/bulk.php:68
 msgid "Invalid request. Please reload the page."
 msgstr "Невірний запит. Перезавантажте сторінку."
 
@@ -158,8 +160,8 @@ msgstr ""
 "Лише якщо ви хочете отримати відповідь. Залиште поле порожнім, щоб надіслати"
 " повідомлення анонімно."
 
-#. translators: %s: link to the portal privacy/terms page.
 #: admin/feedback-tab.php:68
+#, php-format
 msgid ""
 "Your message, the plugin version and your site domain are sent to the Lynbro"
 " portal. See our %s."
@@ -171,141 +173,109 @@ msgstr ""
 msgid "Privacy Policy & Terms"
 msgstr "Політика конфіденційності та умови використання"
 
-#: admin/report.php:104
+#: admin/device-tab.php:97 admin/images-page.php:280 admin/report.php:107
 msgid "Image"
 msgstr "Зображення"
 
-#: admin/report.php:105
+#: admin/report.php:108
 msgid "Used in"
 msgstr "Використовується в"
 
-#: admin/report.php:106
+#: admin/report.php:109
 msgid "Where"
 msgstr "Де"
 
-#: admin/report.php:107
+#: admin/report.php:110
 msgid "File size (px)"
 msgstr "Розміри файлу (px)"
 
-#: admin/report.php:108
+#: admin/report.php:111
 msgid "Display size (px)"
 msgstr "Розмір відображення (px)"
 
-#: admin/report.php:109
+#: admin/report.php:112
 msgid "Oversize"
 msgstr "Завелике"
 
-#: admin/report.php:151
+#: admin/report.php:157
 msgid "unknown"
 msgstr "невідомо"
 
-#: admin/report.php:199
+#: admin/report.php:215
 msgid "Featured image"
 msgstr "Головне зображення"
 
-#: admin/report.php:200
+#: admin/report.php:216
 msgid "Block editor"
 msgstr "Редактор блоків"
 
-#: admin/report.php:201
+#: admin/report.php:217
 msgid "Post content"
 msgstr "Вміст запису"
 
-#: admin/report.php:202
+#: admin/report.php:218
 msgid "Custom field"
 msgstr "Власне поле"
 
-#: admin/report.php:203
+#: admin/report.php:223
 msgid "Widget"
 msgstr "Віджет"
 
-#: admin/report.php:72
-msgid ""
-"See where each image is used and which images are far larger than the space "
-"they display in."
-msgstr ""
-"Перегляньте, де використовується кожне зображення, а також які зображення "
-"значно більші за область, у якій вони відображаються."
-
-#: admin/report.php:77
+#: admin/images-page.php:71 admin/report.php:80
 msgid "Oversized"
 msgstr "Завелике"
 
-#: admin/report.php:78 admin/report.php:204
+#: admin/images-page.php:73 admin/report.php:81 admin/report.php:224
 msgid "Possibly unused"
 msgstr "Можливо, не використовується"
 
-#: admin/report.php:79
+#: admin/images-page.php:70 admin/report.php:82
 msgid "All"
 msgstr "Усі"
 
-#: admin/report.php:97
+#: admin/report.php:100
 msgid "No results yet. Run a usage scan first."
 msgstr "Результатів ще немає. Спершу проскануйте використання зображень."
 
-#: admin/report.php:98
+#: admin/report.php:101
 msgid "Scan now"
 msgstr "Сканувати зараз"
 
-#: admin/settings.php:122
+#: admin/settings.php:173
 msgid "Starting…"
 msgstr "Запуск…"
 
-#: admin/settings.php:123
+#: admin/settings.php:174
 msgid "Processing…"
 msgstr "Обробка…"
 
-#: admin/settings.php:124
+#: admin/settings.php:175
 msgid "Finished."
 msgstr "Готово."
 
-#: admin/settings.php:125
+#: admin/settings.php:176 admin/settings.php:236 admin/settings.php:336
 msgid "Something went wrong. Please retry."
 msgstr "Щось пішло не так. Спробуйте ще раз."
 
-#: admin/settings.php:148 includes/onboarding.php:28
+#: admin/settings.php:114 admin/settings.php:439 includes/onboarding.php:31
 msgid "Settings"
 msgstr "Налаштування"
 
-#: admin/settings.php:149
-msgid "Statistics"
-msgstr "Статистика"
-
-#: admin/settings.php:150
-msgid "Reports"
-msgstr "Звіти"
-
-#: admin/settings.php:151
+#: admin/settings.php:115 admin/settings.php:696
+#: includes/lynbro-core/lynbro-core.php:1642
 msgid "Tools"
 msgstr "Інструменти"
 
-#: admin/settings.php:152
-msgid "Feedback"
-msgstr "Відгук"
-
-#: admin/settings.php:153
+#: admin/settings.php:116 admin/settings.php:728
 msgid "About"
 msgstr "Про програму"
 
-#: admin/settings.php:154
-msgid "Our Modules"
-msgstr "Наші модулі"
-
-#: admin/settings.php:158 includes/lynbro-modules.php:50
+#. Plugin Name of the plugin
+#: lynbro-image-optimizer.php
 msgid "Lynbro Image Optimizer"
 msgstr "Lynbro Image Optimizer"
 
-#: admin/settings.php:161
-msgid ""
-"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
-"load and a where-used + display-size report. 100% local — no cloud, no API, "
-"no credits."
-msgstr ""
-"Локальна оптимізація зображень без кредитів: WebP/AVIF, розумна зміна "
-"розміру, відкладене завантаження та звіт про використання й розміри "
-"відображення. 100% локально — без хмари, API та кредитів."
-
-#: admin/settings.php:182
+#: admin/settings.php:454
 msgid ""
 "Neither the GD nor the Imagick PHP extension is available. Image processing "
 "is disabled until one is installed."
@@ -313,83 +283,83 @@ msgstr ""
 "Розширення PHP GD та Imagick недоступні. Обробку зображень вимкнено, доки не"
 " буде встановлено одне з них."
 
-#: admin/settings.php:186
+#: admin/settings.php:458
 msgid "Compression"
 msgstr "Стиснення"
 
-#: admin/settings.php:189
+#: admin/settings.php:461
 msgid "Compression level"
 msgstr "Рівень стиснення"
 
-#: admin/settings.php:194
+#: admin/settings.php:466
 msgid "Lossless (largest, no quality loss)"
 msgstr "Без втрат (найбільші файли, якість не втрачається)"
 
-#: admin/settings.php:195
+#: admin/settings.php:467
 msgid "Glossy (recommended balance)"
 msgstr "Збалансоване (рекомендовано)"
 
-#: admin/settings.php:196
+#: admin/settings.php:468
 msgid "Lossy (smallest files)"
 msgstr "З втратами (найменші файли)"
 
-#: admin/settings.php:211
+#: admin/settings.php:484 admin/settings.php:619
 msgid "JPEG quality"
 msgstr "Якість JPEG"
 
-#: admin/settings.php:215
+#: admin/settings.php:489
 msgid "Keep originals"
 msgstr "Зберігати першоджерела"
 
-#: admin/settings.php:217
+#: admin/settings.php:491
 msgid "Back up untouched originals so you can restore them later."
 msgstr ""
 "Робіть резервні копії незмінених першоджерел, щоб згодом відновити їх."
 
-#: admin/settings.php:221
+#: admin/settings.php:502
 msgid "Next-gen formats (WebP / AVIF)"
 msgstr "Формати нового покоління (WebP / AVIF)"
 
-#: admin/settings.php:224
+#: admin/settings.php:505
 msgid "Generate WebP"
 msgstr "Створювати WebP"
 
-#: admin/settings.php:226
+#: admin/settings.php:507
 msgid "Create WebP versions alongside originals (free, no paywall)."
 msgstr ""
 "Створювати версії WebP поруч із першоджерелами (безкоштовно, без платних "
 "обмежень)."
 
-#: admin/settings.php:227
+#: admin/settings.php:509
 msgid "Your server cannot encode WebP."
 msgstr "Ваш сервер не може створювати файли WebP."
 
-#: admin/settings.php:231
+#: admin/settings.php:513
 msgid "Generate AVIF"
 msgstr "Створювати AVIF"
 
-#: admin/settings.php:233
+#: admin/settings.php:515
 msgid "Create AVIF versions (only if your server supports it)."
 msgstr "Створювати версії AVIF (лише якщо ваш сервер це підтримує)."
 
-#: admin/settings.php:234
+#: admin/settings.php:517
 msgid "Your server cannot encode AVIF yet. WebP still works."
 msgstr ""
 "Ваш сервер поки не може створювати файли AVIF. Формат WebP і далі доступний."
 
-#: admin/settings.php:238
+#: admin/settings.php:521 admin/settings.php:623
 msgid "WebP quality"
 msgstr "Якість WebP"
 
-#: admin/settings.php:242
+#: admin/settings.php:526 admin/settings.php:627
 msgid "AVIF quality"
 msgstr "Якість AVIF"
 
-#: admin/settings.php:246
+#: admin/settings.php:531
 msgid "Serve next-gen"
 msgstr "Видавати формати нового покоління"
 
-#: admin/settings.php:248
+#: admin/settings.php:533
 msgid ""
 "Deliver WebP/AVIF to supporting browsers via <picture> (safe, no .htaccess "
 "changes)."
@@ -397,71 +367,63 @@ msgstr ""
 "Надавати браузерам, які підтримують ці формати, зображення WebP/AVIF через "
 "<picture> (безпечно, без змін .htaccess)."
 
-#: admin/settings.php:252
+#: admin/settings.php:538
 msgid "Smart resize & upload"
 msgstr "Розумне змінення розміру та завантаження"
 
-#: admin/settings.php:255
+#: admin/settings.php:541
 msgid "Resize large uploads"
 msgstr "Змінювати розмір великих зображень під час завантаження"
 
-#: admin/settings.php:257
+#: admin/settings.php:543
 msgid "Cap new uploads to the dimensions below."
 msgstr "Обмежувати розміри нових зображень значеннями нижче."
 
-#: admin/settings.php:260
+#: admin/settings.php:547
 msgid "Max width / height (px)"
 msgstr "Макс. ширина / висота (px)"
 
-#: admin/settings.php:267
+#: admin/settings.php:555
 msgid "Auto-optimize on upload"
 msgstr "Автооптимізація під час завантаження"
 
-#: admin/settings.php:269
+#: admin/settings.php:557
 msgid "Optimize new images automatically when they are uploaded."
 msgstr "Автоматично оптимізувати нові зображення під час завантаження."
 
-#: admin/settings.php:273
+#: admin/settings.php:562
 msgid "Lazy-load"
 msgstr "Відкладене завантаження"
 
-#: admin/settings.php:276
+#: admin/settings.php:565
 msgid "Lazy-load images"
 msgstr "Відкладене завантаження зображень"
 
-#: admin/settings.php:278
+#: admin/settings.php:567
 msgid "Native lazy-load with guaranteed width/height (zero layout shift)."
 msgstr ""
 "Нативне відкладене завантаження із гарантованими значеннями ширини й висоти "
 "(без зсуву компонування)."
 
-#: admin/settings.php:281
-msgid "Placeholder"
-msgstr "Заповнювач"
-
-#: admin/settings.php:283
-msgid "Show a low-quality placeholder while images load."
-msgstr "Показувати низькоякісний заповнювач, поки завантажуються зображення."
-
-#: admin/settings.php:287
+#: admin/settings.php:572
 msgid "Usage report"
 msgstr "Звіт про використання"
 
-#: admin/settings.php:290
+#: admin/settings.php:575
 msgid "Where-used scanner"
 msgstr "Сканер використання зображень"
 
-#: admin/settings.php:292
+#: admin/settings.php:577
 msgid "Track where each image is used and flag oversized ones."
 msgstr ""
 "Відстежувати, де використовується кожне зображення, і позначати зображення "
 "завеликого розміру."
 
-#: admin/settings.php:295
+#: admin/settings.php:581
 msgid "Oversize threshold (×)"
 msgstr "Поріг перевищення розміру (×)"
 
-#: admin/settings.php:297
+#: admin/settings.php:583
 msgid ""
 "Flag images whose file is at least this many times larger than the display "
 "slot (retina-aware)."
@@ -469,11 +431,11 @@ msgstr ""
 "Позначати зображення, файли яких щонайменше у стільки разів більші за "
 "область відображення (з урахуванням Retina)."
 
-#: admin/settings.php:300
+#: admin/settings.php:586
 msgid "Front-end sampler"
 msgstr "Вимірювання на сайті"
 
-#: admin/settings.php:302
+#: admin/settings.php:588
 msgid ""
 "Refine display sizes using a tiny, admin-only, non-blocking front-end "
 "measurement (opt-in)."
@@ -481,31 +443,30 @@ msgstr ""
 "Уточнювати розміри відображення за допомогою легкого вимірювання на сайті, "
 "доступного лише адміністраторам і такого, що не блокує роботу (за бажанням)."
 
-#: admin/settings.php:309
-msgid "Bulk optimize"
-msgstr "Масова оптимізація"
-
-#: admin/settings.php:348
+#: admin/dashboard.php:159 admin/settings.php:433 admin/settings.php:652
 msgid "On"
 msgstr "Увімкнено"
 
-#: admin/settings.php:349
+#: admin/dashboard.php:149 admin/dashboard.php:159 admin/settings.php:433
+#: admin/settings.php:653
 msgid "Off"
 msgstr "Вимкнено"
 
-#: admin/settings.php:350 includes/tools.php:213
+#: admin/dashboard.php:157 admin/dashboard.php:158 admin/settings.php:654
+#: includes/tools.php:215
 msgid "Yes"
 msgstr "Так"
 
-#: admin/settings.php:351 includes/tools.php:214
+#: admin/dashboard.php:157 admin/dashboard.php:158 admin/settings.php:655
+#: includes/tools.php:216
 msgid "No"
 msgstr "Ні"
 
-#: admin/settings.php:356
+#: admin/settings.php:660
 msgid "Image optimization is active"
 msgstr "Оптимізацію зображень увімкнено"
 
-#: admin/settings.php:357
+#: admin/settings.php:661
 msgid ""
 "It works out of the box — entirely on your own server, with no cloud, no API"
 " and no credits."
@@ -513,109 +474,34 @@ msgstr ""
 "Це працює одразу після встановлення — повністю на вашому сервері, без "
 "хмарних сервісів, API та кредитів."
 
-#: admin/settings.php:361
+#: admin/dashboard.php:156 admin/settings.php:665
 msgid "Engine"
 msgstr "Рушій"
 
-#: admin/settings.php:365
+#: admin/dashboard.php:157 admin/settings.php:669
 msgid "WebP"
 msgstr "WebP"
 
-#: admin/settings.php:369
+#: admin/dashboard.php:158 admin/settings.php:673
 msgid "AVIF"
 msgstr "AVIF"
 
-#: admin/settings.php:373
+#: admin/dashboard.php:159 admin/settings.php:677
 msgid "Auto-optimize"
 msgstr "Автооптимізація"
 
-#: admin/settings.php:56 admin/settings.php:57
+#: admin/dashboard.php:75 admin/settings.php:104 admin/settings.php:105
+#: includes/lynbro-core/lynbro-core.php:467
 msgid "Image Optimizer"
 msgstr "Оптимізатор зображень"
 
-#: admin/statistics-tab.php:103
-msgid "Coverage"
-msgstr "Покриття"
-
-#: admin/statistics-tab.php:107
-msgid "Images in library"
-msgstr "Зображення в медіатеці"
-
-#: admin/statistics-tab.php:111
+#: admin/images-page.php:375 admin/settings.php:245
 msgid "Optimized"
 msgstr "Оптимізовано"
 
-#: admin/statistics-tab.php:122
-msgid "Oversized images found"
-msgstr "Знайдено завеликі зображення"
-
-#: admin/statistics-tab.php:126
-msgid "View report"
-msgstr "Переглянути звіт"
-
-#: admin/statistics-tab.php:131
-msgid "Possibly unused images"
-msgstr "Ймовірно невикористані зображення"
-
-#: admin/statistics-tab.php:56
-msgid ""
-"A private, local snapshot of what this plugin has done on your site. Every "
-"number is read from your own database — nothing is sent anywhere."
-msgstr ""
-"Локальний приватний звіт про те, що цей плагін зробив на вашому сайті. Усі "
-"дані отримано з вашої бази даних — нічого нікуди не надсилається."
-
-#: admin/statistics-tab.php:62
-msgid ""
-"No images have been optimized yet. Upload an image (with auto-optimize on) "
-"or run a bulk optimization to populate these numbers."
-msgstr ""
-"Ще не оптимізовано жодного зображення. Завантажте зображення (з увімкненою "
-"автооптимізацією) або запустіть масову оптимізацію, щоб тут з’явилися ці "
-"дані."
-
-#: admin/statistics-tab.php:63
-msgid "Open Bulk Optimization"
-msgstr "Відкрити масову оптимізацію"
-
-#: admin/statistics-tab.php:70
+#: admin/dashboard.php:133
 msgid "Images optimized"
 msgstr "Кількість оптимізованих зображень"
-
-#: admin/statistics-tab.php:71
-msgid "Space saved"
-msgstr "Заощаджено місця"
-
-#: admin/statistics-tab.php:72
-msgid "Average reduction"
-msgstr "Середнє зменшення"
-
-#: admin/statistics-tab.php:73
-msgid "WebP files generated"
-msgstr "Створено файлів WebP"
-
-#: admin/statistics-tab.php:75
-msgid "AVIF files generated"
-msgstr "Створено файлів AVIF"
-
-#: admin/statistics-tab.php:80
-msgid "Before vs after"
-msgstr "До і після"
-
-#. translators: 1: original size, 2: optimized size.
-#: admin/statistics-tab.php:84
-msgid "Original %1$s, optimized %2$s."
-msgstr "Першоджерело: %1$s, після оптимізації: %2$s."
-
-#. translators: %s: total original size.
-#: admin/statistics-tab.php:94
-msgid "Original: %s"
-msgstr "Першоджерело: %s"
-
-#. translators: %s: total optimized size.
-#: admin/statistics-tab.php:98
-msgid "Optimized: %s"
-msgstr "Після оптимізації: %s"
 
 #: admin/tools-tab.php:27
 msgid "Import / export settings"
@@ -629,7 +515,7 @@ msgstr ""
 "Переносьте конфігурацію між сайтами. Експорт дає змогу завантажити JSON-"
 "файл; імпорт замінює поточні налаштування."
 
-#: admin/tools-tab.php:31
+#: admin/tools-tab.php:31 includes/lynbro-core/lynbro-core.php:1649
 msgid "Export settings (JSON)"
 msgstr "Експортувати налаштування (JSON)"
 
@@ -653,7 +539,7 @@ msgstr ""
 msgid "Restore all originals"
 msgstr "Відновити всі першоджерела"
 
-#: admin/tools-tab.php:56
+#: admin/images-page.php:246 admin/tools-tab.php:56
 msgid "Restore originals"
 msgstr "Відновити першоджерела"
 
@@ -709,20 +595,20 @@ msgstr ""
 msgid "Diagnostics"
 msgstr "Діагностика"
 
-#: includes/engine.php:201
+#: includes/engine.php:268
 msgid "No image library found (GD or Imagick required)."
 msgstr "Не знайдено бібліотеку зображень (потрібен GD або Imagick)."
 
-#: includes/engine.php:204 includes/engine.php:205
+#: includes/engine.php:271 includes/engine.php:272
 msgid "yes"
 msgstr "так"
 
-#: includes/engine.php:204 includes/engine.php:205
+#: includes/engine.php:271 includes/engine.php:272
 msgid "no"
 msgstr "ні"
 
-#. translators: 1: library name, 2: WebP support, 3: AVIF support.
-#: includes/engine.php:208
+#: includes/engine.php:275
+#, php-format
 msgid "Engine: %1$s · WebP: %2$s · AVIF: %3$s"
 msgstr "Рушій: %1$s · WebP: %2$s · AVIF: %3$s"
 
@@ -751,144 +637,42 @@ msgstr "Ідея для нової функції або плагіна"
 msgid "Report a bug"
 msgstr "Повідомити про помилку"
 
-#: includes/lynbro-modules.php:138
+#: includes/lynbro-core/lynbro-core.php:799
 msgid "More from Lynbro"
 msgstr "Більше від Lynbro"
 
-#: includes/lynbro-modules.php:140
-msgid ""
-"A small, honest family of free WordPress plugins built to feel like siblings"
-" — same clean admin, same privacy-first defaults. Only the ones you want, "
-"nothing forced."
-msgstr ""
-"Невелика дружня добірка безплатних плагінів WordPress, створених у спільному"
-" стилі: однаково охайний інтерфейс адміністратора й початкові налаштування, "
-"що передусім дбають про приватність. Лише потрібні вам плагіни — нічого не "
-"нав’язуємо."
-
-#: includes/lynbro-modules.php:162
+#: includes/lynbro-core/lynbro-core.php:826
 msgid "Installed"
 msgstr "Встановлено"
 
-#: includes/lynbro-modules.php:164
-msgid "Free on WordPress.org"
-msgstr "Безкоштовно на WordPress.org"
-
-#: includes/lynbro-modules.php:166
+#: includes/lynbro-core/lynbro-core.php:830
 msgid "Coming soon"
 msgstr "Незабаром"
 
-#: includes/lynbro-modules.php:175
-msgid "Active on this site."
-msgstr "Діє на цьому сайті."
-
-#: includes/lynbro-modules.php:185
+#: includes/lynbro-core/lynbro-core.php:837
 msgid "Activate"
 msgstr "Активувати"
 
-#: includes/lynbro-modules.php:196
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
 msgid "Install now"
 msgstr "Встановити зараз"
 
-#: includes/lynbro-modules.php:203
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
 msgid "View on WordPress.org"
 msgstr "Переглянути на WordPress.org"
 
-#: includes/lynbro-modules.php:210
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "Learn more"
 msgstr "Дізнатися більше"
 
-#: includes/lynbro-modules.php:220
-msgid "See the whole Lynbro suite"
-msgstr "Переглянути весь набір Lynbro"
-
-#: includes/lynbro-modules.php:44
-msgid "Lynbro Cookie Consent"
-msgstr "Lynbro Cookie Consent"
-
-#: includes/lynbro-modules.php:45
-msgid ""
-"Beautiful, genuinely multilingual GDPR / Consent Mode v2 cookie banner with "
-"an equal Reject button."
-msgstr ""
-"Привабливий, справді багатомовний банер згоди на використання файлів cookie "
-"для GDPR / Consent Mode v2, у якому кнопка «Відхилити» така сама помітна, як"
-" кнопка згоди."
-
-#: includes/lynbro-modules.php:51
-msgid ""
-"Credit-free local WebP/AVIF, smart resize, lazy-load and a where-used + "
-"display-size report."
-msgstr ""
-"Локальне перетворення зображень у WebP/AVIF без використання кредитів, "
-"розумне масштабування, відкладене завантаження та звіт про місця "
-"використання й розміри відображення."
-
-#: includes/lynbro-modules.php:56
-msgid "Lynbro Mailer (SMTP)"
-msgstr "Lynbro Mailer (SMTP)"
-
-#: includes/lynbro-modules.php:57
-msgid ""
-"Reliable WordPress email through your own SMTP, with logs and delivery "
-"tests."
-msgstr ""
-"Надійне надсилання електронної пошти WordPress через власний SMTP-сервер — "
-"із журналами й тестами доставки."
-
-#: includes/lynbro-modules.php:62
-msgid "Lynbro Forms"
-msgstr "Lynbro Forms"
-
-#: includes/lynbro-modules.php:63
-msgid ""
-"A modern form builder with conditional logic, file uploads and GDPR-friendly"
-" storage."
-msgstr ""
-"Сучасний конструктор форм з умовною логікою, завантаженням файлів і "
-"зберіганням даних із дотриманням вимог GDPR."
-
-#: includes/lynbro-modules.php:68
-msgid "Lynbro SEO"
-msgstr "Lynbro SEO"
-
-#: includes/lynbro-modules.php:69
-msgid ""
-"Clean meta tags, schema, Open Graph and robots — with optional AI on your "
-"own OpenAI key."
-msgstr ""
-"Чисті метатеги, schema, Open Graph і robots — за бажанням, із ШІ та вашим "
-"власним ключем OpenAI."
-
-#: includes/lynbro-modules.php:74
-msgid "Lynbro Anti-Spam"
-msgstr "Lynbro Anti-Spam"
-
-#: includes/lynbro-modules.php:75
-msgid ""
-"Block form and comment spam with a honeypot and Cloudflare Turnstile — no "
-"puzzles for users."
-msgstr ""
-"Блокуйте спам у формах і коментарях за допомогою поля-пастки та Cloudflare "
-"Turnstile — користувачам не доведеться розв’язувати головоломки."
-
-#: includes/onboarding.php:127
-msgid ""
-"Enjoying Lynbro Image Optimizer? A short, honest review helps other site "
-"owners find it. No pressure — only if you have a minute."
-msgstr ""
-"Подобається Lynbro Image Optimizer? Короткий чесний відгук допоможе іншим "
-"власникам сайтів знайти його. Без тиску — лише якщо маєте хвилинку."
-
-#: includes/onboarding.php:131
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr "Написати відгук"
 
-#: includes/onboarding.php:134
-msgid "No thanks, don’t show this again"
-msgstr "Ні, дякую, більше не показувати це"
-
-#: includes/optimizer.php:107
+#: includes/device-scan.php:611 includes/optimizer.php:107
 msgid "Unsupported format."
 msgstr "Непідтримуваний формат."
 
@@ -896,16 +680,16 @@ msgstr "Непідтримуваний формат."
 msgid "Already optimized."
 msgstr "Вже оптимізовано."
 
-#: includes/optimizer.php:124
+#: includes/device-scan.php:629 includes/optimizer.php:124
 msgid "No image library available on this server."
 msgstr "На цьому сервері недоступна бібліотека для роботи із зображеннями."
 
-#: includes/optimizer.php:133
+#: includes/device-scan.php:620 includes/optimizer.php:133
 msgid "Source file missing."
 msgstr "Файл-джерело відсутній."
 
-#. translators: 1: bytes saved (formatted), 2: WebP count, 3: AVIF count.
-#: includes/optimizer.php:195
+#: includes/optimizer.php:256
+#, php-format
 msgid "Optimized — saved %1$s (WebP: %2$d, AVIF: %3$d)."
 msgstr "Оптимізовано — збережено %1$s (WebP: %2$d, AVIF: %3$d)."
 
@@ -913,168 +697,101 @@ msgstr "Оптимізовано — збережено %1$s (WebP: %2$d, AVIF: 
 msgid "Not an image."
 msgstr "Це не зображення."
 
-#: includes/scanner.php:66
+#: includes/scanner.php:72
 msgid "Not found in content (may be used in theme/CSS)."
 msgstr "Не знайдено у вмісті (можливо, використовується в темі/CSS)."
 
-#: includes/tools.php:166
+#: includes/tools.php:168
 msgid "Settings imported successfully."
 msgstr "Налаштування успішно імпортовано."
 
-#: includes/tools.php:167
+#: includes/tools.php:169
 msgid "No file was uploaded."
 msgstr "Жоден файл не було завантажено."
 
-#: includes/tools.php:168
+#: includes/tools.php:170
 msgid "Please upload a .json settings file."
 msgstr "Завантажте файл налаштувань .json."
 
-#: includes/tools.php:169
+#: includes/tools.php:171
 msgid "The file does not contain valid Lynbro Image Optimizer settings."
 msgstr "Файл не містить коректних налаштувань Lynbro Image Optimizer."
 
-#: includes/tools.php:179
+#: includes/tools.php:181
 msgid "Restoring originals in the background. Open Bulk to watch progress."
 msgstr ""
 "Відновлення першоджерел у фоновому режимі. Відкрийте Bulk, щоб стежити за "
 "перебігом."
 
-#: includes/tools.php:180
+#: includes/tools.php:182
 msgid "Regenerating WebP/AVIF in the background. Open Bulk to watch progress."
 msgstr ""
 "Повторне генерування WebP/AVIF у фоновому режимі. Відкрийте Bulk, щоб "
 "стежити за перебігом."
 
-#: includes/tools.php:181
+#: includes/tools.php:183
 msgid "Optimization data cleared. Your images and settings were not changed."
 msgstr "Дані оптимізації очищено. Ваші зображення та налаштування не змінено."
 
-#: includes/tools.php:217
+#: includes/tools.php:219
 msgid "PHP version"
 msgstr "Версія PHP"
 
-#: includes/tools.php:218
+#: includes/tools.php:220
 msgid "Image engine"
 msgstr "Рушій зображень"
 
-#: includes/tools.php:218
+#: includes/tools.php:220
 msgid "None (GD/Imagick missing)"
 msgstr "Недоступний (немає GD/Imagick)"
 
-#: includes/tools.php:219
+#: includes/tools.php:221
 msgid "WebP encoding"
 msgstr "Кодування WebP"
 
-#: includes/tools.php:220
+#: includes/tools.php:222
 msgid "AVIF encoding"
 msgstr "Кодування AVIF"
 
-#: includes/tools.php:221
+#: includes/tools.php:223
 msgid "Max upload size"
 msgstr "Макс. розмір завантаження"
 
-#: includes/tools.php:222
+#: includes/tools.php:224
 msgid "PHP memory limit"
 msgstr "Ліміт пам’яті PHP"
 
-msgid "AI module (optional, your own OpenAI key)"
-msgstr "Модуль ШІ (необов’язково; потрібен власний ключ OpenAI)"
-
-msgid ""
-"This optional module uses YOUR OWN OpenAI API key — it is never routed "
-"through Lynbro. It runs only when you click an AI action and it spends money"
-" on your own OpenAI account. Two capabilities: generate accurate alt text "
-"and metadata grounded in the page context (with a \"does the image match its"
-" context?\" check), and generate or edit images from a reference."
-msgstr ""
-"Цей необов’язковий модуль використовує ВАШ ВЛАСНИЙ ключ API OpenAI — запити "
-"ніколи не проходять через Lynbro. Він запускається, лише коли ви натискаєте "
-"кнопку дії ШІ, і використовує кошти з вашого облікового запису OpenAI. Дві "
-"функції: створювати точний альтернативний текст і метадані на основі "
-"контексту сторінки (зокрема перевіряти, чи відповідає зображення контексту),"
-" а також створювати або редагувати зображення за зразком."
-
+#: admin/ai-tab.php:45
 msgid "Enable AI module"
 msgstr "Увімкнути модуль ШІ"
 
+#: admin/ai-tab.php:49
 msgid "Turn on AI metadata and image generation. Off by default."
 msgstr ""
 "Увімкнути метадані ШІ та генерування зображень. За початкових налаштувань "
 "вимкнено."
 
-msgid "OpenAI API key"
-msgstr "Ключ API OpenAI"
-
-msgid ""
-"A key is saved (%s). Leave unchanged to keep it; type a new key to replace "
-"it."
-msgstr ""
-"Ключ збережено (%s). Залиште поле без змін, щоб зберегти ключ; введіть "
-"новий, щоб замінити його."
-
-msgid ""
-"Paste your own OpenAI API key. It is stored on your server and never shown "
-"again or sent to Lynbro."
-msgstr ""
-"Вставте власний ключ API OpenAI. Він зберігається на вашому сервері, більше "
-"не відображається й не надсилається до Lynbro."
-
-msgid "Use WordPress AI connector"
-msgstr "Використовувати конектор ШІ WordPress"
-
-msgid ""
-"If your WordPress provides a core AI connector key (WP 7.0+), prefer it over"
-" the key above."
-msgstr ""
-"Якщо у WordPress є ключ вбудованого конектора ШІ (версія 7.0+), "
-"використовуйте його замість ключа вище."
-
-msgid "Text / vision model"
-msgstr "Модель для тексту й зображень"
-
-msgid "Image model"
-msgstr "Модель зображень"
-
-msgid "Image size"
-msgstr "Розмір зображення"
-
-msgid "Image quality"
-msgstr "Якість зображення"
-
+#: admin/ai-tab.php:82
 msgid "Cost estimate per metadata op (tokens)"
 msgstr "Орієнтовна вартість однієї операції з метаданими (у токенах)"
 
-msgid ""
-"Used only to preview the estimated cost before a batch runs. The real charge"
-" is billed to your OpenAI account."
-msgstr ""
-"Використовується лише для попереднього перегляду оцінки вартості перед "
-"запуском пакета. Фактичну суму буде списано з вашого облікового запису "
-"OpenAI."
-
-msgid "Test connection"
-msgstr "Перевірити з’єднання"
-
+#: admin/ai-tab.php:101
 msgid "Save AI settings"
 msgstr "Зберегти налаштування ШІ"
 
+#: admin/ai-tab.php:106
 msgid "AI actions"
 msgstr "Дії ШІ"
 
-msgid ""
-"Enable the module and add your OpenAI key above to use AI actions. You can "
-"also start an action from the Reports tab or the Media library row actions."
-msgstr ""
-"Увімкніть модуль і додайте наведений вище ключ OpenAI, щоб використовувати "
-"дії ШІ. Також можна запустити дію на вкладці «Звіти» або в меню дій рядка "
-"бібліотеки медіа."
-
+#: admin/ai-tab.php:124
 msgid "Attachment ID"
 msgstr "ID вкладення"
 
+#: admin/ai-tab.php:130
 msgid "Metadata + context audit"
 msgstr "Аудит метаданих і контексту"
 
+#: admin/ai-tab.php:131
 msgid ""
 "Generates alt text, title, caption, description and an SEO meta description "
 "grounded in the image and where it is used — then tells you whether the "
@@ -1084,21 +801,27 @@ msgstr ""
 "зображення та місця його використання, а потім повідомляє, чи справді "
 "зображення відповідає контексту."
 
+#: admin/ai-tab.php:132
 msgid "Generate metadata (AI)"
 msgstr "Згенерувати метадані (ШІ)"
 
+#: admin/ai-tab.php:135
 msgid "Generate / edit image"
 msgstr "Створити або редагувати зображення"
 
+#: admin/ai-tab.php:137
 msgid "Generate from scratch"
 msgstr "Згенерувати з нуля"
 
+#: admin/ai-tab.php:138
 msgid "Variant from the image above"
 msgstr "Варіант на основі зображення вище"
 
+#: admin/ai-tab.php:139
 msgid "Edit the image above"
 msgstr "Редагувати зображення вище"
 
+#: admin/ai-tab.php:142
 msgid ""
 "e.g. Make it brighter, replace the background with a Copenhagen harbour, or "
 "generate a hero about winter cycling."
@@ -1107,23 +830,19 @@ msgstr ""
 "Копенгагені або створіть головне зображення для матеріалу про зимову їзду на"
 " велосипеді."
 
+#: admin/ai-tab.php:144
 msgid "Generate / edit image (AI)"
 msgstr "Створити або редагувати зображення (ШІ)"
 
-msgid ""
-"Mass scheduling across an entire library (auto-watch, scheduled re-runs) is "
-"a Pro extension. The free module runs on demand on your own key."
-msgstr ""
-"Масове планування для всієї бібліотеки медіа (автоматичне відстеження, "
-"заплановані повторні запуски) доступне в розширенні Pro. Безкоштовний модуль"
-" запускає завдання на вимогу з вашим ключем."
-
+#: admin/ai-tab.php:177
 msgid "AI alt/meta &amp; image"
 msgstr "ШІ: alt-текст/метадані та зображення"
 
+#: admin/bulk.php:36 admin/device-tab.php:74
 msgid "Right-size all oversized"
 msgstr "Змінити розмір усіх завеликих зображень"
 
+#: admin/bulk.php:38
 msgid ""
 "Right-sizing resizes every image flagged oversized by the device scan to its"
 " optimal width. Originals are backed up first, so it is reversible."
@@ -1132,12 +851,15 @@ msgstr ""
 "сканування пристроїв, і приводить його до оптимальної ширини. Спершу "
 "створюються резервні копії першоджерел, тож зміни можна скасувати."
 
+#: admin/bulk.php:128
 msgid "Missing image."
 msgstr "Зображення відсутнє."
 
+#: admin/device-tab.php:63
 msgid "Device sizes (responsive analysis)"
 msgstr "Розміри для пристроїв (адаптивний аналіз)"
 
+#: admin/device-tab.php:68
 msgid ""
 "Measure how large each image really renders on desktop, tablet and mobile "
 "(accounting for screen pixel density), then ship exactly the size each "
@@ -1149,12 +871,15 @@ msgstr ""
 "передавайте зображення саме потрібного розміру — ні більше, ні менше. "
 "Сканування завантажує ваші сторінки локально; нічого нікуди не надсилається."
 
+#: admin/dashboard.php:174 admin/device-tab.php:72
 msgid "Run device scan"
 msgstr "Запустити сканування пристроїв"
 
+#: admin/device-tab.php:77
 msgid "Refresh results"
 msgstr "Оновити результати"
 
+#: admin/device-tab.php:84
 msgid ""
 "Click \"Run device scan\" to measure how your images render on each device. "
 "It can take a minute or two on large sites."
@@ -1163,164 +888,186 @@ msgstr ""
 "ваші зображення на різних пристроях. На великих сайтах сканування може "
 "тривати хвилину-дві."
 
-msgid "No device measurements yet. Run a device scan to populate this report."
-msgstr ""
-"Поки що немає вимірювань пристроїв. Запустіть сканування пристроїв, щоб "
-"заповнити цей звіт."
-
+#: admin/device-tab.php:98
 msgid "You ship"
 msgstr "Ви надсилаєте"
 
+#: admin/device-tab.php:99
 msgid "Desktop needs"
 msgstr "Потрібно для настільного комп’ютера"
 
+#: admin/device-tab.php:100
 msgid "Tablet needs"
 msgstr "Потрібно для планшета"
 
+#: admin/device-tab.php:101
 msgid "Mobile needs"
 msgstr "Потрібно для мобільного пристрою"
 
+#: admin/device-tab.php:102
 msgid "Recommendation"
 msgstr "Рекомендація"
 
+#: admin/device-tab.php:103
 msgid "Action"
 msgstr "Дія"
 
+#: admin/device-tab.php:132
+#, php-format
 msgid "Resize to %1$dpx → save ~%2$s"
 msgstr "Змінити розмір до %1$d px → заощадити ~%2$s"
 
+#: admin/device-tab.php:139
+#, php-format
 msgid "Resize to %dpx"
 msgstr "Змінити розмір до %d px"
 
+#: admin/device-tab.php:141
 msgid "Well sized"
 msgstr "Оптимальний розмір"
 
+#: admin/device-tab.php:146
 msgid "Resize to optimal"
 msgstr "Змінити розмір до оптимального"
 
+#: admin/report.php:72
 msgid "Where used (static analysis)"
 msgstr "Де використовується (статичний аналіз)"
 
+#: admin/report.php:114 admin/settings.php:113
 msgid "AI"
 msgstr "ШІ"
 
+#: admin/images-page.php:244 admin/report.php:173
 msgid "Generate alt/meta (AI)"
 msgstr "Згенерувати alt/meta (ШІ)"
 
+#: admin/report.php:175
 msgid "Edit/Generate image (AI)"
 msgstr "Редагувати/згенерувати зображення (ШІ)"
 
+#: admin/settings.php:199
 msgid "Resizing…"
 msgstr "Зміна розміру…"
 
+#: admin/settings.php:200
 msgid "Done."
 msgstr "Готово."
 
+#: admin/settings.php:201
 msgid "Could not resize. Please retry."
 msgstr "Не вдалося змінити розмір. Спробуйте ще раз."
 
+#: admin/settings.php:279
 msgid "Starting device scan…"
 msgstr "Сканування пристроїв…"
 
+#: admin/settings.php:281
+#, php-format
 msgid "Measuring “%1$s” (%2$s)…"
 msgstr "Вимірюємо „%1$s“ (%2$s)…"
 
+#: admin/settings.php:282
 msgid "Device scan finished."
 msgstr "Сканування пристроїв завершено."
 
+#: admin/settings.php:284
+#, php-format
 msgid "Measured %1$d images — %2$d oversized, ~%3$s wasted."
 msgstr "Виміряно %1$d зображень — %2$d завеликі, марно витрачено ~%3$s."
 
+#: admin/settings.php:286
+#, php-format
 msgid "%d page(s) could not be measured (framing blocked)."
 msgstr "%d сторінок не вдалося виміряти (вбудовування у фрейм заблоковано)."
 
+#: admin/settings.php:287
 msgid "No pages to scan yet. Add some content or run the usage scan first."
 msgstr ""
 "Поки що немає сторінок для сканування. Додайте вміст або спершу запустіть "
 "сканування використання."
 
+#: admin/settings.php:288
 msgid "The device scan could not start. Please retry."
 msgstr "Не вдалося запустити сканування пристроїв. Спробуйте ще раз."
 
-msgid "Enter an attachment ID first."
-msgstr "Спочатку введіть ID вкладення."
-
+#: admin/settings.php:333
 msgid "Working…"
 msgstr "Виконується…"
 
-msgid "Testing…"
-msgstr "Тестування…"
-
+#: admin/settings.php:335
 msgid "Connection OK."
 msgstr "З’єднання успішне."
 
+#: admin/settings.php:337
 msgid "Apply selected"
 msgstr "Застосувати вибране"
 
+#: admin/settings.php:338
 msgid "Metadata applied."
 msgstr "Метадані застосовано."
 
+#: admin/settings.php:339
 msgid "The image fits its context."
 msgstr "Зображення відповідає своєму контексту."
 
+#: admin/settings.php:340
 msgid "Warning: the image may NOT fit its context."
 msgstr "Попередження: зображення може НЕ відповідати своєму контексту."
 
+#: admin/settings.php:341
 msgid "Confidence"
 msgstr "Рівень упевненості"
 
+#: admin/settings.php:342
 msgid "Alt text"
 msgstr "Альтернативний текст"
 
+#: admin/settings.php:343
 msgid "Title"
 msgstr "Заголовок"
 
+#: admin/settings.php:344
 msgid "Caption"
 msgstr "Підзаголовок"
 
+#: admin/settings.php:345
 msgid "Description"
 msgstr "Опис"
 
+#: admin/settings.php:346
 msgid "SEO meta"
 msgstr "SEO-мета"
 
+#: admin/settings.php:347
 msgid "New image added to the media library."
 msgstr "Нове зображення додано до бібліотеки медіа."
 
+#: admin/settings.php:348
 msgid "Open in media library"
 msgstr "Відкрити в бібліотеці медіа"
 
-msgid ""
-"This will run %1$d AI operation(s) on your own OpenAI key for an estimated "
-"$%2$s. Continue?"
-msgstr ""
-"Кількість операцій ШІ: %1$d. Їх буде виконано з використанням вашого ключа "
-"OpenAI; орієнтовна вартість — $%2$s. Продовжити?"
-
+#: admin/settings.php:593
 msgid "Device-size analysis"
 msgstr "Аналіз розмірів зображень на пристроях"
 
-msgid ""
-"The device scan loads your own pages in hidden frames at these viewport "
-"widths to measure how large each image really renders. Run it from the "
-"Reports tab."
-msgstr ""
-"Сканування пристроїв завантажує ваші сторінки в прихованих фреймах із такими"
-" значеннями ширини області перегляду, щоб визначити фактичний розмір кожного"
-" зображення. Запустіть сканування на вкладці «Звіти»."
-
+#: admin/settings.php:597
 msgid "Desktop width (px)"
 msgstr "Ширина для комп’ютера (px)"
 
+#: admin/settings.php:601
 msgid "Tablet width (px)"
 msgstr "Ширина планшета (px)"
 
+#: admin/settings.php:605
 msgid "Mobile width (px)"
 msgstr "Ширина мобільного пристрою (px)"
 
+#: admin/settings.php:609
 msgid "Max pages to scan"
 msgstr "Максимальна кількість сторінок для сканування"
 
+#: admin/settings.php:611
 msgid ""
 "The scan visits your busiest pages first and stops at this cap, so it never "
 "hammers the site."
@@ -1329,9 +1076,11 @@ msgstr ""
 "досягнувши цього обмеження, щоб не створювати надмірного навантаження на "
 "сайт."
 
+#: admin/settings.php:615
 msgid "Web-sufficient quality (right-sizing)"
 msgstr "Якість для вебу (оптимальний розмір)"
 
+#: admin/settings.php:616
 msgid ""
 "Quality used when an image is right-sized to its optimal width. Sensible web"
 " defaults — lower means smaller files."
@@ -1340,38 +1089,24 @@ msgstr ""
 "Рекомендовані початкові налаштування для вебу: що нижче значення, то менший "
 "файл."
 
-msgid "Wasted by oversized images"
-msgstr "Зайвий обсяг через завеликі зображення"
-
-msgid "Oversized for their device"
-msgstr "Завеликі для своїх пристроїв"
-
-msgid "Images measured on devices"
-msgstr "Зображення, виміряні на пристроях"
-
-msgid "Review and right-size them in Reports → Device sizes"
-msgstr ""
-"Перегляньте їх і змініть розмір у розділі «Звіти» → «Розміри пристроїв»"
-
-msgid ""
-"Estimate only. The actual charge is billed to your own OpenAI account and "
-"may differ."
-msgstr ""
-"Лише оцінка. Фактичну суму буде списано з вашого облікового запису OpenAI; "
-"вона може відрізнятися."
-
+#: includes/ai-rest.php:181 includes/worklist-rest.php:103
 msgid "You are not allowed to do this."
 msgstr "Ви не можете виконати цю дію."
 
+#: includes/ai-rest.php:190 includes/worklist-rest.php:107
 msgid "Invalid security token. Please reload and try again."
 msgstr "Невірний токен безпеки. Перезавантажте сторінку й спробуйте ще раз."
 
+#: includes/ai-rest.php:200
 msgid "The AI module is disabled. Enable it in the AI settings tab."
 msgstr "Модуль ШІ вимкнено. Увімкніть його на вкладці налаштувань ШІ."
 
+#: includes/ai-rest.php:224 includes/ai-rest.php:328
+#: includes/worklist-rest.php:121
 msgid "The image could not be found."
 msgstr "Не вдалося знайти зображення."
 
+#: includes/ai-rest.php:259
 msgid ""
 "Look at the image AND the on-page context below. Produce metadata that is "
 "accurate to what the image actually shows and appropriate to its context. "
@@ -1381,33 +1116,40 @@ msgstr ""
 "точно описують те, що зображено, і відповідають контексту. Потім визначте, "
 "чи справді зображення відповідає контексту, у якому його використано."
 
+#: includes/ai-rest.php:294 includes/ai-rest.php:299
 msgid "The AI response could not be parsed."
 msgstr "Не вдалося розібрати відповідь ШІ."
 
+#: includes/ai-rest.php:373
 msgid "No fields were selected to apply."
 msgstr "Не вибрано жодного поля для застосування."
 
+#: includes/ai-rest.php:380
 msgid "Metadata updated."
 msgstr "Метадані оновлено."
 
+#: includes/ai-rest.php:407
 msgid "Please describe what to generate or change."
 msgstr "Будь ласка, опишіть, що згенерувати або змінити."
 
+#: includes/ai-rest.php:426
 msgid "The source image could not be found."
 msgstr "Не вдалося знайти вихідне зображення."
 
-msgid "Connection successful. Your OpenAI key is working."
-msgstr "З’єднання встановлено. Ваш ключ OpenAI працює."
-
+#: includes/ai-rest.php:529
 msgid "AI generated image"
 msgstr "Зображення, згенероване ШІ"
 
+#: includes/class-lynbro-ai.php:313 includes/class-lynbro-ai.php:317
 msgid "The image could not be read."
 msgstr "Не вдалося прочитати зображення."
 
+#: includes/class-lynbro-ai.php:105 includes/class-lynbro-ai.php:156
+#: includes/class-lynbro-ai.php:182
 msgid "The prompt is empty."
 msgstr "Порожній запит."
 
+#: includes/class-lynbro-ai.php:109
 msgid ""
 "You are an accessibility and SEO assistant for a WordPress site. Analyse the"
 " image and its on-page context, then answer strictly as the requested JSON "
@@ -1417,92 +1159,56 @@ msgstr ""
 "Проаналізуйте зображення та контекст сторінки й надайте відповідь лише у "
 "форматі запитаного JSON-об’єкта, без додаткового тексту."
 
+#: includes/class-lynbro-ai.php:134
 msgid "The model returned an empty response."
 msgstr "Модель повернула порожню відповідь."
 
+#: includes/class-lynbro-ai.php:320
 msgid "The image is too large to analyse (over 20 MB)."
 msgstr "Зображення надто велике для аналізу (понад 20 МБ)."
 
-msgid "The source image could not be read."
-msgstr "Не вдалося прочитати вихідне зображення."
-
+#: includes/class-lynbro-ai.php:251
 msgid "The image data could not be decoded."
 msgstr "Не вдалося декодувати дані зображення."
 
-msgid "Unexpected image host."
-msgstr "Несподіваний хост зображення."
-
+#: includes/class-lynbro-ai.php:267
 msgid "The generated image was empty."
 msgstr "Згенероване зображення порожнє."
 
-msgid "No image was returned by the API."
-msgstr "API не повернув жодного зображення."
-
-msgid "A file required for the request could not be read."
-msgstr "Не вдалося прочитати файл, потрібний для запиту."
-
-msgid "Could not reach OpenAI: %s"
-msgstr "Не вдалося встановити з’єднання з OpenAI: %s"
-
-msgid "OpenAI rate limit reached. Please wait a moment and try again."
-msgstr ""
-"Досягнуто ліміт запитів OpenAI. Будь ласка, зачекайте трохи й спробуйте ще "
-"раз."
-
-msgid "OpenAI returned an error (HTTP %d)."
-msgstr "OpenAI повернув помилку (HTTP %d)."
-
-msgid "OpenAI returned a malformed response."
-msgstr "OpenAI повернув некоректну відповідь."
-
-msgid ""
-"No OpenAI API key is configured. Add your own key in the AI tab of Image "
-"Optimizer settings."
-msgstr ""
-"Ключ API OpenAI не налаштовано. Додайте власний ключ на вкладці ШІ в "
-"налаштуваннях Image Optimizer."
-
+#: includes/device-scan.php:148
 msgid "Front page"
 msgstr "Головна сторінка"
 
+#: includes/device-scan.php:595
 msgid "No measurement for this image yet."
 msgstr "Для цього зображення ще немає результатів вимірювання."
 
+#: includes/device-scan.php:602
 msgid "Already an appropriate size."
 msgstr "Розмір зображення вже оптимальний."
 
+#: includes/device-scan.php:654
 msgid "No meaningful reduction available."
 msgstr "Немає можливості суттєво зменшити розмір."
 
+#: includes/device-scan.php:663
 msgid "Could not open the image for resizing."
 msgstr "Не вдалося відкрити зображення для зміни розміру."
 
+#: includes/device-scan.php:692
 msgid "Resizing failed."
 msgstr "Не вдалося змінити розмір."
 
+#: includes/device-scan.php:741
+#, php-format
 msgid "Right-sized to %1$dpx — saved %2$s."
 msgstr "Змінено розмір до %1$dpx — заощаджено %2$s."
 
+#: includes/optimizer.php:167
 msgid "Image too large to process safely."
 msgstr "Зображення надто велике для безпечної обробки."
 
-msgid ""
-"The AI module runs on demand on your own OpenAI key, with no per-action or "
-"per-day limits. Each action shows an estimated cost and asks you to confirm "
-"before anything is spent."
-msgstr ""
-"Модуль ШІ запускається за запитом із вашим власним ключем OpenAI, без "
-"обмежень на кількість дій чи на день. Для кожної дії показано орієнтовну "
-"вартість і запитується підтвердження, перш ніж буде витрачено кошти."
-
-msgid ""
-"Enable the module and add your OpenAI key above to use AI actions. You can "
-"also start an action from the Images page or the Media library row actions."
-msgstr ""
-"Увімкніть модуль і додайте свій ключ OpenAI вище, щоб використовувати дії "
-"ШІ. Ви також можете запустити дію зі сторінки «Зображення» або з меню дій у "
-"рядку бібліотеки медіа."
-
+#: admin/dashboard.php:83
 msgid ""
 "Make every image small, fast and correctly sized — entirely on your own "
 "server."
@@ -1510,40 +1216,44 @@ msgstr ""
 "Зменшуйте розмір кожного зображення, пришвидшуйте завантаження й задавайте "
 "правильні розміри — усе на вашому сервері."
 
+#: admin/dashboard.php:140
+#, php-format
 msgid "Space saved (%s)"
 msgstr "Заощаджено місця (%s)"
 
+#: admin/dashboard.php:146
 msgid "Oversized for device"
 msgstr "Завелике для пристрою"
 
+#: admin/dashboard.php:149 includes/lynbro-core/lynbro-core.php:824
 msgid "Active"
 msgstr "Діючий"
 
+#: admin/dashboard.php:150
 msgid "AI status"
 msgstr "Статус ШІ"
 
+#: admin/dashboard.php:156 includes/tools.php:225
 msgid "None"
 msgstr "Немає"
 
+#: admin/dashboard.php:171
 msgid "Get to work"
 msgstr "До роботи"
 
-msgid ""
-"First time here? Start by optimizing your existing images, then run a device"
-" scan to find images that are larger than they need to be."
-msgstr ""
-"Уперше тут? Спершу оптимізуйте наявні зображення, а потім проскануйте їх, "
-"щоб знайти ті, розмір яких завеликий для екранів пристроїв."
-
+#: admin/dashboard.php:186
 msgid "Needs attention"
 msgstr "Потребує уваги"
 
+#: admin/dashboard.php:195
+#, php-format
 msgid "%d image is larger than its display size"
 msgid_plural "%d images are larger than their display size"
 msgstr[0] "%d зображення має надмірний розмір для відображення на екрані"
 msgstr[1] "%d зображення мають надмірний розмір для відображення на екрані"
 msgstr[2] "%d зображень мають надмірний розмір для відображення на екрані"
 
+#: admin/dashboard.php:201
 msgid ""
 "They ship more pixels than any device shows. Right-size them to cut page "
 "weight."
@@ -1551,102 +1261,62 @@ msgstr ""
 "Вони містять більше пікселів, ніж відображається на будь-якому пристрої. "
 "Зменште їх до потрібного розміру, щоб скоротити обсяг сторінки."
 
+#: admin/dashboard.php:202
 msgid "Review & right-size"
 msgstr "Переглянути й оптимізувати розмір"
 
+#: admin/dashboard.php:213
+#, php-format
 msgid "%d image has no alt text"
 msgid_plural "%d images have no alt text"
 msgstr[0] "%d зображення без альтернативного тексту"
 msgstr[1] "%d зображення без альтернативного тексту"
 msgstr[2] "%d зображень без альтернативного тексту"
 
-msgid ""
-"Alt text helps SEO and accessibility. Let AI write accurate, context-aware "
-"descriptions."
-msgstr ""
-"Альтернативний текст покращує SEO та доступність. Доручіть ШІ створювати "
-"точні описи з урахуванням контексту."
-
+#: admin/dashboard.php:220
 msgid "Generate with AI"
 msgstr "Створити за допомогою ШІ"
 
-msgid "Unlock AI"
-msgstr "Отримати доступ до ШІ"
-
-msgid ""
-"Add your own OpenAI API key to auto-write alt text & descriptions and to "
-"generate or edit images. It is your own key — you pay only OpenAI, nothing "
-"goes through Lynbro."
-msgstr ""
-"Додайте власний ключ API OpenAI, щоб автоматично створювати альтернативний "
-"текст і описи, а також генерувати чи редагувати зображення. Це ваш ключ: ви "
-"платите лише OpenAI, а через Lynbro нічого не передається."
-
-msgid "Add your API key →"
-msgstr "Додайте свій ключ API →"
-
+#: admin/dashboard.php:239
 msgid "AI is active"
 msgstr "ШІ працює"
 
+#: admin/dashboard.php:241 admin/images-page.php:270
 msgid "Open AI tools"
 msgstr "Відкрити інструменти ШІ"
 
+#: admin/dashboard.php:242
 msgid "Images missing alt text"
 msgstr "Зображення без альтернативного тексту"
 
+#: admin/dashboard.php:251
 msgid "Sensible defaults are active — it already works out of the box."
 msgstr ""
 "Використовуються оптимальні початкові налаштування — усе працює відразу."
 
+#: admin/dashboard.php:252
 msgid "Fine-tune in Settings"
 msgstr "Уточнити в налаштуваннях"
 
+#: admin/images-page.php:50 admin/settings.php:112
 msgid "Images"
 msgstr "Зображення"
 
-msgid ""
-"Your image worklist: see where each image is used, how big it really needs "
-"to be per device, and act on it."
-msgstr ""
-"Ваш список завдань для зображень: переглядайте, де використовується кожне "
-"зображення, який розмір йому потрібен для кожного пристрою, і виконуйте "
-"потрібні дії."
-
+#: admin/images-page.php:55 admin/settings.php:445 admin/settings.php:697
+#: admin/settings.php:713 admin/settings.php:729
 msgid "Back to Dashboard"
 msgstr "Назад до Майстерні"
 
+#: admin/images-page.php:72
 msgid "Missing alt"
 msgstr "Відсутній alt-опис"
 
-msgid ""
-"Alt text improves accessibility and SEO. With the AI module on, you can "
-"generate accurate, context-aware alt text in one click."
-msgstr ""
-"Alt-опис покращує доступність і SEO. Коли модуль ШІ увімкнено, ви можете "
-"одним натисканням згенерувати точний alt-опис із урахуванням контексту."
-
-msgid ""
-"Turn on the AI module and add your OpenAI key to generate alt text "
-"automatically."
-msgstr ""
-"Увімкніть модуль ШІ та додайте свій ключ OpenAI, щоб автоматично генерувати "
-"alt-опис."
-
-msgid "Every image has alt text. Nice work."
-msgstr "У кожного зображення є alt-опис. Чудова робота."
-
-msgid "File name"
-msgstr "Назва файлу"
-
-msgid "Add alt text"
-msgstr "Додати alt-опис"
-
-msgid "Dashboard"
-msgstr "Майстерня"
-
+#: admin/settings.php:426
+#, php-format
 msgid "Default: %s"
 msgstr "Початково: %s"
 
+#: admin/settings.php:440
 msgid ""
 "Fine-tune how images are optimized. Sensible defaults are already active — "
 "you only need to change things if you want to."
@@ -1654,6 +1324,7 @@ msgstr ""
 "Налаштуйте оптимізацію зображень. Рекомендовані початкові значення вже "
 "встановлено — змінюйте їх лише за потреби."
 
+#: admin/settings.php:480
 msgid ""
 "How hard to compress. “Glossy” keeps images looking sharp while saving a lot"
 " of weight."
@@ -1661,73 +1332,85 @@ msgstr ""
 "Рівень стиснення. «Glossy» зберігає чіткість зображень і водночас значно "
 "зменшує їхній розмір."
 
+#: admin/settings.php:480
 msgid "Glossy"
 msgstr "Glossy"
 
+#: admin/settings.php:486
 msgid ""
 "JPEG re-encode quality (1–100). Around 80 is visually lossless for the web."
 msgstr ""
 "Якість повторного кодування JPEG (1–100). Значення близько 80 не дає "
 "помітних втрат якості у вебі."
 
+#: admin/settings.php:492
 msgid ""
 "Needed for the “Restore originals” tool. Uses a little extra disk space."
 msgstr ""
 "Потрібно для інструмента «Відновити оригінали». Для цього потрібно трохи "
 "додаткового місця на диску."
 
+#: admin/settings.php:508
 msgid ""
 "WebP is 25–35% smaller than JPEG and supported by every modern browser."
 msgstr ""
 "WebP на 25–35% менший за JPEG і підтримується всіма сучасними браузерами."
 
+#: admin/settings.php:516
 msgid "AVIF is even smaller than WebP but not every host can encode it."
 msgstr "AVIF ще менший за WebP, але його може кодувати не кожен хостинг."
 
+#: admin/settings.php:523
 msgid "WebP encode quality (1–100)."
 msgstr "Якість кодування WebP (1–100)."
 
+#: admin/settings.php:528
 msgid ""
 "AVIF encode quality (1–100). AVIF stays crisp at lower numbers than JPEG."
 msgstr ""
 "Якість кодування AVIF (1–100). AVIF зберігає чіткість за нижчих значень "
 "якості, ніж JPEG."
 
+#: admin/settings.php:534
 msgid "Older browsers automatically keep the original — nothing breaks."
 msgstr ""
 "Старіші браузери автоматично отримують зображення з першоджерела — нічого не"
 " зламається."
 
+#: admin/settings.php:544
 msgid "Stops 6000px phone photos from being stored at full size."
 msgstr ""
 "Не дає зберігати фото з телефона завширшки 6000 пікселів у повному розмірі."
 
+#: admin/settings.php:551
 msgid "Upload cap in pixels."
 msgstr "Ліміт завантаження в пікселях."
 
+#: admin/settings.php:558
 msgid "Set it and forget it — every new image is optimized on the way in."
 msgstr ""
 "Налаштуйте один раз — і все: кожне нове зображення оптимізується під час "
 "завантаження."
 
+#: admin/settings.php:568
 msgid "Defers off-screen images so pages feel faster."
 msgstr ""
 "Відкладає завантаження зображень поза областю перегляду, щоб сторінки "
 "відкривалися швидше."
 
-msgid "A soft blur-up effect while the full image arrives."
-msgstr "Легкий ефект розмиття, поки завантажується повне зображення."
-
+#: admin/settings.php:578
 msgid "Powers the Images work table and the “possibly unused” filter."
 msgstr ""
 "Потрібен для робочої таблиці зображень і фільтра «можливо, не "
 "використовується»."
 
+#: admin/settings.php:589
 msgid "Only runs for logged-in admins; never affects real visitors."
 msgstr ""
 "Працює лише для адміністраторів, які ввійшли в систему, і не впливає на "
 "відвідувачів сайту."
 
+#: admin/settings.php:594
 msgid ""
 "The device scan loads your own pages in hidden frames at these viewport "
 "widths to measure how large each image really renders. Run it from the "
@@ -1737,30 +1420,17 @@ msgstr ""
 "зазначеною шириною області перегляду, щоб виміряти фактичний розмір "
 "відображення кожного зображення. Запустіть його зі сторінки «Зображення»."
 
+#: admin/settings.php:696
 msgid "Import/export your settings, run maintenance and check diagnostics."
 msgstr ""
 "Імпортуйте й експортуйте налаштування, виконуйте обслуговування та "
 "переглядайте діагностичні дані."
 
+#: admin/settings.php:712
 msgid "AI tools"
 msgstr "Інструменти ШІ"
 
-msgid ""
-"Optional AI — your own OpenAI key. Write accurate alt text and metadata, and"
-" generate or edit images."
-msgstr ""
-"Інструменти ШІ (за бажанням) — використовуйте власний ключ OpenAI. Створюйте"
-" точні alt-описи й метадані, а також генеруйте або редагуйте зображення."
-
-msgid ""
-"More free, privacy-first plugins from Lynbro — designed to work together."
-msgstr ""
-"Більше безкоштовних плагінів від Lynbro, що приділяють першочергову увагу "
-"конфіденційності й створені для спільної роботи."
-
-msgid "Remove the saved key (clears it from this site)."
-msgstr "Видалити збережений ключ (його буде вилучено з цього сайту)."
-
+#: admin/ai-tab.php:113
 msgid ""
 "Pick one image, then run an AI action on it below. Each action works on this"
 " single image — to process many at once, use the Images page."
@@ -1769,37 +1439,48 @@ msgstr ""
 "дія обробляє одне зображення за раз — щоб обробити кілька одразу, "
 "скористайтеся сторінкою «Зображення»."
 
+#: admin/ai-tab.php:115 admin/settings.php:324
 msgid "Select image…"
 msgstr "Вибрати зображення…"
 
+#: admin/ai-tab.php:118 admin/settings.php:328
 msgid "No image selected yet — click “Select image”."
 msgstr "Поки що зображення не вибрано — натисніть «Вибрати зображення»."
 
+#: admin/settings.php:323
 msgid "Select an image first."
 msgstr "Спочатку виберіть зображення."
 
+#: admin/settings.php:325
 msgid "Change image"
 msgstr "Змінити зображення"
 
+#: admin/settings.php:326
 msgid "Choose an image to work on"
 msgstr "Виберіть зображення для роботи"
 
+#: admin/settings.php:327
 msgid "Use this image"
 msgstr "Використати це зображення"
 
+#: admin/settings.php:329
 msgid "Analyzing this image with AI… this can take a few seconds."
 msgstr ""
 "Аналізуємо це зображення за допомогою ШІ… це може тривати кілька секунд."
 
+#: admin/settings.php:330
 msgid "Generating with AI… this can take a few seconds."
 msgstr "Генеруємо за допомогою ШІ… це може тривати кілька секунд."
 
+#: admin/settings.php:331
 msgid "Working on this image:"
 msgstr "Обробляємо це зображення:"
 
+#: admin/settings.php:332
 msgid "AI analysis of:"
 msgstr "Аналіз зображення за допомогою ШІ:"
 
+#: admin/images-page.php:51
 msgid ""
 "Your image worklist: pick one, several or all, then process them in turn — "
 "see what you work on, before → after of every change, and roll back any "
@@ -1809,9 +1490,11 @@ msgstr ""
 " їх по черзі. Переглядайте зміни до та після обробки й будь-коли скасовуйте "
 "їх."
 
+#: admin/images-page.php:228
 msgid "Worklist"
 msgstr "Робочий список"
 
+#: admin/images-page.php:235
 msgid ""
 "Tick the images you want to work on, then choose a bulk action. Each runs "
 "one image at a time, in turn, so you can watch the before → after of every "
@@ -1821,32 +1504,27 @@ msgstr ""
 "Зображення оброблятимуться по черзі, по одному за раз, щоб ви могли "
 "порівнювати їх до та після кожної зміни. Будь-яку дію можна скасувати."
 
+#: admin/images-page.php:240
 msgid "selected"
 msgstr "вибрано"
 
+#: admin/images-page.php:241
 msgid "Optimize selected"
 msgstr "Оптимізувати вибрані"
 
+#: admin/images-page.php:242
 msgid "Right-size oversized"
 msgstr "Зменшити завеликі"
 
+#: admin/images-page.php:247
 msgid "Processed one image at a time, in turn."
 msgstr "Обробка відбувається по черзі, по одному зображенню."
 
-msgid ""
-"No oversized images found. Run a device scan below to measure your images."
-msgstr ""
-"Завеликих зображень не знайдено. Запустіть нижче сканування пристрою, щоб "
-"визначити розміри зображень."
-
-msgid "No possibly-unused images found. Run a usage scan below."
-msgstr ""
-"Зображень, які, можливо, не використовуються, не знайдено. Запустіть нижче "
-"перевірку використання."
-
+#: admin/images-page.php:264
 msgid "No images in the media library yet."
 msgstr "У бібліотеці медіа ще немає зображень."
 
+#: admin/images-page.php:269
 msgid ""
 "Tip: turn on the AI module to generate accurate alt text and metadata in "
 "bulk."
@@ -1854,85 +1532,117 @@ msgstr ""
 "Порада: увімкніть модуль ШІ, щоб масово генерувати точний альтернативний "
 "текст і метадані."
 
+#: admin/images-page.php:278
 msgid "Select all images in this view"
 msgstr "Вибрати всі зображення в цьому перегляді"
 
+#: admin/images-page.php:281
 msgid "File"
 msgstr "Файл"
 
+#: admin/images-page.php:282
 msgid "Status"
 msgstr "Статус"
 
+#: admin/images-page.php:283
 msgid "Before → After"
 msgstr "До → Після"
 
+#: admin/images-page.php:284
 msgid "Actions"
 msgstr "Дії"
 
+#: admin/images-page.php:345
+#, php-format
 msgid "Select %s"
 msgstr "Вибрати %s"
 
+#: admin/images-page.php:363
+#, php-format
 msgid "Used in %d place"
 msgid_plural "Used in %d places"
 msgstr[0] "Використовується в %d місці"
 msgstr[1] "Використовується в %d місцях"
 msgstr[2] "Використовується в %d місцях"
 
+#: admin/images-page.php:368
 msgid "Not found in content"
 msgstr "Не знайдено у вмісті"
 
+#: admin/images-page.php:377
 msgid "Not optimized"
 msgstr "Не оптимізовано"
 
+#: admin/images-page.php:385
+#, php-format
 msgid "Oversized → %dpx"
 msgstr "Завелике → %dpx"
 
+#: admin/images-page.php:393 admin/settings.php:242
 msgid "Has alt"
 msgstr "Є альтернативний текст"
 
+#: admin/images-page.php:395 admin/settings.php:241
 msgid "No alt"
 msgstr "Немає альтернативного тексту"
 
+#: admin/images-page.php:400
 msgid "Optimize"
 msgstr "Оптимізувати"
 
+#: admin/images-page.php:402
 msgid "Right-size"
 msgstr "Зменшити до потрібного розміру"
 
+#: admin/images-page.php:405
 msgid "AI alt/meta"
 msgstr "Альтернативний текст/метадані ШІ"
 
+#: admin/images-page.php:407
 msgid "Restore"
 msgstr "Відновити"
 
+#: admin/images-page.php:408
 msgid "Revert alt"
 msgstr "Повернути попередній альтернативний текст"
 
+#: admin/settings.php:233
+#, php-format
 msgid "Processing %1$d / %2$d: %3$s…"
 msgstr "Обробка %1$d / %2$d: %3$s…"
 
+#: admin/settings.php:235
+#, php-format
 msgid "Finished — %d image(s) processed."
 msgstr "Готово — оброблено зображень: %d."
 
+#: admin/settings.php:237
 msgid "Select at least one image first."
 msgstr "Спершу виберіть хоча б одне зображення."
 
+#: admin/settings.php:238
 msgid "None of the selected images are oversized. Run a device scan first."
 msgstr ""
 "Жодне з вибраних зображень не є завеликим. Спершу запустіть сканування "
 "пристрою."
 
+#: admin/settings.php:239
 msgid "None of the selected images have a backed-up original to restore."
 msgstr ""
 "Для жодного з вибраних зображень немає резервної копії першоджерела для "
 "відновлення."
 
+#: admin/settings.php:240 includes/worklist-rest.php:277
+#: includes/worklist-rest.php:287
 msgid "(no alt)"
 msgstr "(без альтернативного тексту)"
 
+#: admin/settings.php:243
 msgid "Alt/metadata applied."
 msgstr "Альтернативний текст і метадані застосовано."
 
+#: admin/settings.php:251
+#, php-format
 msgid ""
 "Restore the original file for %d selected image(s)? This rolls back "
 "optimization and resizing."
@@ -1940,6 +1650,7 @@ msgstr ""
 "Відновити файл-першоджерело для %d вибраних зображень? Це скасує оптимізацію"
 " та зміну розміру."
 
+#: admin/settings.php:252
 msgid ""
 "Restore the original file for this image? This rolls back optimization and "
 "resizing."
@@ -1947,73 +1658,57 @@ msgstr ""
 "Відновити файл-першоджерело для цього зображення? Це скасує оптимізацію та "
 "зміну розміру."
 
+#: admin/settings.php:253
 msgid "Revert this image’s alt text to what it was before the AI change?"
 msgstr ""
 "Повернути попередній альтернативний текст цього зображення, який був до змін"
 " ШІ?"
 
-msgid ""
-"This will run %1$d AI operation(s) on your own OpenAI key for an estimated "
-"$%2$s. Each image is processed in turn. Continue?"
-msgstr ""
-"Для цього буде використано ваш ключ OpenAI. Кількість операцій ШІ — %1$d, "
-"орієнтовна вартість — $%2$s. Зображення оброблятимуться по черзі. "
-"Продовжити?"
-
-msgid "This will run %d AI operation(s) on your own OpenAI key. Continue?"
-msgstr ""
-"Для цього буде використано ваш ключ OpenAI. Кількість операцій ШІ — %d. "
-"Продовжити?"
-
+#: includes/worklist-rest.php:124
 msgid "You are not allowed to edit this image."
 msgstr "Ви не маєте дозволу редагувати це зображення."
 
+#: includes/worklist-rest.php:163
+#, php-format
 msgid "%1$s → %2$s (−%3$d%%)"
 msgstr "%1$s → %2$s (−%3$d%%)"
 
+#: includes/worklist-rest.php:194 includes/worklist-rest.php:239
+#, php-format
 msgid "%1$dpx → %2$dpx"
 msgstr "%1$dpx → %2$dpx"
 
+#: includes/worklist-rest.php:225
 msgid "No backed-up original to restore for this image."
 msgstr "Для цього зображення немає резервної копії першоджерела."
 
+#: includes/worklist-rest.php:231
 msgid "The original could not be restored."
 msgstr "Не вдалося відновити першоджерело."
 
+#: includes/worklist-rest.php:247
 msgid "Original restored."
 msgstr "Першоджерело відновлено."
 
+#: includes/worklist-rest.php:268
 msgid "There is no previous alt text to revert to."
 msgstr ""
 "Немає попереднього альтернативного тексту, до якого можна повернутися."
 
+#: includes/worklist-rest.php:285
 msgid "Alt text reverted."
 msgstr "Попередній альтернативний текст відновлено."
 
+#: includes/worklist-rest.php:287
+#, php-format
 msgid "%1$s → %2$s"
 msgstr "%1$s → %2$s"
 
-msgid "recommended"
-msgstr "рекомендовано"
-
-msgid ""
-"Used for alt text, metadata and the “matches context” check. The default is "
-"optimal for most sites."
-msgstr ""
-"Використовується для альтернативного тексту, метаданих і перевірки "
-"«відповідності контексту». Початкове значення оптимально підходить для "
-"більшості сайтів."
-
-msgid ""
-"Used for image generation and editing. The default is optimal for most "
-"sites."
-msgstr ""
-"Використовується для створення та редагування зображень. Початкове значення "
-"оптимально підходить для більшості сайтів."
-
+#: admin/ai-tab.php:122
 msgid "Advanced"
 msgstr "Передові налаштування"
 
+#: admin/ai-tab.php:126
 msgid ""
 "Power-user shortcut: type a media library ID instead of picking. The visual "
 "picker above is the easy way."
@@ -2022,31 +1717,35 @@ msgstr ""
 "замість того, щоб вибирати елемент. Візуальний вибір вище — простіший "
 "варіант."
 
+#: admin/dashboard.php:102
 msgid "Dismiss the getting-started checklist"
 msgstr "Приховати список початку роботи"
 
+#: admin/dashboard.php:102
 msgid "Dismiss"
 msgstr "Приховати"
 
+#: admin/dashboard.php:103
 msgid "Get started in 3 steps"
 msgstr "Почніть за 3 кроки"
 
+#: admin/dashboard.php:104
 msgid "This quick checklist disappears once the first two steps are done."
 msgstr "Цей короткий список зникне після виконання перших двох кроків."
 
+#: admin/dashboard.php:113
 msgid "Run a device scan"
 msgstr "Запустити перевірку відображення на різних пристроях"
 
+#: admin/dashboard.php:114 admin/dashboard.php:122
 msgid "Open"
 msgstr "Відкрити"
 
-msgid "Add your OpenAI key for AI alt text"
-msgstr ""
-"Додайте ключ OpenAI, щоб генерувати альтернативний текст за допомогою ШІ"
-
+#: admin/dashboard.php:121
 msgid "(optional)"
 msgstr "(необов’язково)"
 
+#: admin/dashboard.php:175 admin/device-tab.php:64
 msgid ""
 "Device scan: loads your own pages at phone, tablet and desktop widths to "
 "measure how large each image really renders, so you can ship exactly the "
@@ -2057,6 +1756,7 @@ msgstr ""
 "кожного зображення, щоб ви могли надавати зображення саме потрібного "
 "розміру."
 
+#: admin/dashboard.php:177
 msgid ""
 "Run device scan: see how big your images really are on phones, tablets and "
 "desktops."
@@ -2064,6 +1764,7 @@ msgstr ""
 "Запустіть перевірку відображення на різних пристроях, щоб дізнатися "
 "фактичний розмір зображень на телефонах, планшетах і комп’ютерах."
 
+#: admin/dashboard.php:219
 msgid ""
 "Alt text helps SEO and accessibility. Let AI write accurate, context-aware "
 "descriptions. (Counts the media-library alt text.)"
@@ -2072,11 +1773,13 @@ msgstr ""
 "створювати точні описи з урахуванням контексту. (Враховується альтернативний"
 " текст у бібліотеці медіа.)"
 
+#: admin/dashboard.php:232
 msgid "Generate alt/meta (AI): accurate alt text for SEO and accessibility."
 msgstr ""
 "Згенерувати альтернативний текст і метадані (ШІ): точний альтернативний "
 "текст для SEO та доступності."
 
+#: admin/device-tab.php:65
 msgid ""
 "Right-size: shrink an image to the size visitors actually see, so pages load"
 " faster without any visible quality loss."
@@ -2084,15 +1787,18 @@ msgstr ""
 "Підігнати розмір: зменшити зображення до розміру, у якому його бачать "
 "відвідувачі, щоб сторінки завантажувалися швидше без помітної втрати якості."
 
+#: admin/device-tab.php:89
 msgid ""
 "Run a device scan to see how big your images really are on each device."
 msgstr ""
 "Запустіть перевірку відображення на різних пристроях, щоб дізнатися "
 "фактичний розмір зображень на кожному пристрої."
 
+#: admin/device-tab.php:92
 msgid "All your images are already the right size for every device."
 msgstr "Усі ваші зображення вже мають правильний розмір для кожного пристрою."
 
+#: admin/images-page.php:231
 msgid ""
 "Counts the canonical media-library alt text (the \"Alternative Text\" field "
 "on each image). The same definition is used on the Dashboard, this filter "
@@ -2102,9 +1808,11 @@ msgstr ""
 "текст» для кожного зображення). Те саме визначення використовується в "
 "Майстерні, цьому фільтрі та позначці «Без альтернативного тексту»."
 
+#: admin/images-page.php:258
 msgid "All images have alt text."
 msgstr "Усі зображення мають альтернативний текст."
 
+#: admin/images-page.php:260
 msgid ""
 "All your images are already the right size. Run a device scan below to keep "
 "this accurate as you add content."
@@ -2113,6 +1821,7 @@ msgstr ""
 "відображення на різних пристроях, щоб дані залишалися актуальними, коли ви "
 "додаватимете вміст."
 
+#: admin/images-page.php:262
 msgid ""
 "No possibly-unused images found - every image is used somewhere. Run a usage"
 " scan below to refresh this."
@@ -2121,6 +1830,7 @@ msgstr ""
 "десь використовуються. Запустіть нижче перевірку використання, щоб оновити "
 "ці дані."
 
+#: admin/report.php:73
 msgid ""
 "Where-used: lists every place an image appears — content, featured image, "
 "page builders (Elementor, Divi, WPBakery) and custom fields — so you can "
@@ -2131,6 +1841,7 @@ msgstr ""
 "власних полях — так ви зможете знайти зображення, які ніде не "
 "використовуються."
 
+#: admin/report.php:75
 msgid ""
 "See where each image is used and which images are far larger than the space "
 "they display in. Page-builder and custom-field usage is included, so "
@@ -2141,118 +1852,90 @@ msgstr ""
 "сторінок і власні поля, тож позначка «Можливо, не використовується» "
 "залишається актуальною."
 
+#: admin/report.php:219
 msgid "Custom field (ACF/meta)"
 msgstr "Власне поле (ACF/метадані)"
 
+#: admin/report.php:220
 msgid "Elementor"
 msgstr "Elementor"
 
+#: admin/report.php:221
 msgid "Divi Builder"
 msgstr "Divi Builder"
 
+#: admin/report.php:222
 msgid "WPBakery"
 msgstr "WPBakery"
 
+#: admin/settings.php:244
 msgid "Undo"
 msgstr "Скасувати"
 
+#: admin/settings.php:246 includes/worklist-rest.php:205
 msgid "Resized"
 msgstr "Розмір змінено"
 
+#: admin/settings.php:247
 msgid "Alt text applied"
 msgstr "Альтернативний текст застосовано"
 
+#: admin/settings.php:248
 msgid "Original restored"
 msgstr "Першоджерело відновлено"
 
+#: admin/settings.php:249
 msgid "Alt text reverted"
 msgstr "Зміни альтернативного тексту скасовано"
 
+#: includes/worklist-rest.php:165
+#, php-format
 msgid "−%s saved"
 msgstr "−%s збережено"
 
+#: includes/worklist-rest.php:165
 msgid "Already optimal"
 msgstr "Вже оптимально"
 
+#: includes/worklist-rest.php:205
+#, php-format
 msgid "Resized to %dpx"
 msgstr "Розмір змінено до %d пікс."
 
-msgid "Get your API key →"
-msgstr "Отримати API-ключ →"
-
-msgid "How to get an OpenAI API key (step by step)"
-msgstr "Як отримати ключ API OpenAI (покрокова інструкція)"
-
-msgid ""
-"Open <a href=\"%s\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">platform.openai.com/api-keys</a> and sign in (or create a free "
-"account)."
-msgstr ""
-"Відкрийте <a href=\"%s\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">platform.openai.com/api-keys</a> і ввійдіть (або створіть "
-"безкоштовний обліковий запис)."
-
-msgid ""
-"Add a payment method under <a href=\"%s\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">Billing</a> — a few dollars is plenty; you only pay for what "
-"you use."
-msgstr ""
-"Додайте спосіб оплати в розділі <a href=\"%s\" target=\"_blank\" "
-"rel=\"noopener noreferrer\">Billing</a> — кількох доларів цілком достатньо; "
-"ви платите лише за те, що використовуєте."
-
-msgid ""
-"Click “Create new secret key”, name it (e.g. WordPress) and copy the key (it"
-" starts with sk-…)."
-msgstr ""
-"Натисніть «Створити новий секретний ключ», задайте назву (наприклад, "
-"WordPress) і скопіюйте ключ (він починається з sk-…)."
-
-msgid "Paste it above, click “Save AI settings”, then “Test connection”."
-msgstr ""
-"Вставте його вище, натисніть «Зберегти налаштування ШІ», потім «Перевірити "
-"з’єднання»."
-
+#: admin/ai-tab.php:89
 msgid "Estimated cost"
 msgstr "Орієнтовна вартість"
 
+#: admin/ai-tab.php:93
 msgid "Estimate for"
 msgstr "Оцінка для"
 
+#: admin/ai-tab.php:94
 msgid "images"
 msgstr "зображень"
 
-msgid "Check your OpenAI usage & billing →"
-msgstr "Перевірити використання та оплату OpenAI →"
-
-msgid ""
-"About $%1$s total for %2$d image(s) (~$%3$s each) on your own OpenAI key. "
-"Continue?"
-msgstr ""
-"Загальна вартість обробки зображень — близько $%1$s (кількість: %2$d; ≈ "
-"$%3$s за одне) з вашим ключем OpenAI. Продовжити?"
-
-msgid ""
-"Typical cost on your own key: alt text ≈ $%1$s per image (~%2$s tokens); "
-"image generation ≈ $%3$s per image. A preview is always shown before "
-"anything is spent."
-msgstr ""
-"Типова вартість із вашим ключем: альтернативний текст ≈ $%1$s за зображення "
-"(~%2$s токенів); генерація зображень ≈ $%3$s за зображення. Попередній "
-"перегляд завжди показується, перш ніж буде витрачено кошти."
-
+#: admin/settings.php:354
+#, php-format
 msgid "≈ $%1$s for alt text · ≈ $%2$s if generating images"
 msgstr "≈ $%1$s за альтернативний текст · ≈ $%2$s у разі генерації зображень"
 
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
 msgid "Our plugins"
 msgstr "Наші плагіни"
 
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
 msgid "Insufficient permissions."
 msgstr "Недостатньо дозволів."
 
+#: includes/lynbro-core/lynbro-core.php:791
 msgid "Lynbro plugins"
 msgstr "Плагіни Lynbro"
 
+#: includes/lynbro-core/lynbro-core.php:792
 msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
 " credits, your data stays on your site."
@@ -2261,6 +1944,7 @@ msgstr ""
 "конфіденційності — створені в Данії. Без кредитів, а ваші дані залишаються "
 "на сайті."
 
+#: includes/lynbro-core/lynbro-core.php:800
 msgid ""
 "The rest of the suite. What is already on this site is marked; nothing "
 "installs without you asking for it."
@@ -2268,12 +1952,15 @@ msgstr ""
 "Решта набору. Те, що вже є на цьому сайті, позначено; нічого не буде "
 "встановлено без вашого запиту."
 
+#: includes/lynbro-core/lynbro-core.php:828
 msgid "On WordPress.org"
 msgstr "На WordPress.org"
 
+#: includes/lynbro-core/lynbro-core.php:853
 msgid "About Lynbro"
 msgstr "Про Lynbro"
 
+#: includes/lynbro-core/lynbro-core.php:854
 msgid ""
 "Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
 "free cores — no credits, no paywalls on the essentials, your data on your "
@@ -2284,9 +1971,11 @@ msgstr ""
 "платного доступу до основних функцій. Ваші дані залишаються на вашому сайті."
 " Створено в Данії."
 
+#: includes/lynbro-core/lynbro-core.php:857
 msgid "Suggest a feature or report a bug"
 msgstr "Запропонувати функцію або повідомити про помилку"
 
+#: includes/lynbro-core/lynbro-core.php:859
 msgid ""
 "Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
 "nothing is sent from your site."
@@ -2294,6 +1983,8 @@ msgstr ""
 "Натиснувши «Відгук», ви відкриєте нашу публічну дорожню карту на "
 "plugins.lynbro.dk у новій вкладці — з вашого сайту нічого не надсилається."
 
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
 msgid ""
 "Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
 " this site)."
@@ -2301,9 +1992,12 @@ msgstr ""
 "Спільні компоненти Lynbro v%1$s, надані %2$s (це найновіша з %3$d версій на "
 "цьому сайті)."
 
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
 msgid "Is %s doing its job?"
 msgstr "Чи %s виконує свою роботу?"
 
+#: includes/lynbro-core/lynbro-core.php:1354
 msgid ""
 "You have used it for a couple of weeks now. If it works for you, a short "
 "review on WordPress.org helps other site owners find it — honest ones, "
@@ -2313,6 +2007,7 @@ msgstr ""
 "відгук на WordPress.org допоможе іншим власникам сайтів знайти його — "
 "вітаються чесні відгуки, зокрема й критичні."
 
+#: includes/lynbro-core/lynbro-core.php:1356
 msgid ""
 "You have used it for a couple of weeks now. If it works for you — or if "
 "something is missing — tell us on our public roadmap. That is how we decide "
@@ -2322,48 +2017,68 @@ msgstr ""
 "чогось бракує — залиште відгук у нашій публічній дорожній карті. Так ми "
 "вирішуємо, що розробляти далі."
 
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "(opens in a new tab)"
 msgstr "(відкривається у новій вкладці)"
 
+#: includes/lynbro-core/lynbro-core.php:1363
 msgid "Share feedback"
 msgstr "Надіслати відгук"
 
+#: includes/lynbro-core/lynbro-core.php:1365
 msgid "Maybe later"
 msgstr "Можливо, пізніше"
 
+#: includes/lynbro-core/lynbro-core.php:1366
 msgid "Don't ask again"
 msgstr "Більше не питати"
 
+#: includes/lynbro-core/lynbro-core.php:1369
 msgid "Something not working? Ask for help"
 msgstr "Щось не працює? Попросіть про допомогу"
 
+#: includes/lynbro-core/lynbro-core.php:1423
 msgid "WooCommerce is active"
 msgstr "Плагін WooCommerce діє"
 
+#: includes/lynbro-core/lynbro-core.php:1424
 msgid "a form plugin is active"
 msgstr "Діє плагін для форм"
 
+#: includes/lynbro-core/lynbro-core.php:1425
 msgid "the site is set up for Denmark"
 msgstr "сайт налаштований для Данії"
 
+#: includes/lynbro-core/lynbro-core.php:1426
 msgid "comments are open"
 msgstr "коментарі відкриті"
 
+#: includes/lynbro-core/lynbro-core.php:1427
 msgid "tracking tags are active"
 msgstr "Теги відстеження діють"
 
+#: includes/lynbro-core/lynbro-core.php:1428
 msgid "visitors can create accounts"
 msgstr "Відвідувачі можуть створювати облікові записи"
 
+#: includes/lynbro-core/lynbro-core.php:1437
 msgid "Suggested because %l."
 msgstr "Рекомендовано, бо %l."
 
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
 msgid "Suggested for this site"
 msgstr "Рекомендовано для цього сайту"
 
+#: includes/lynbro-core/lynbro-core.php:1492
 msgid "Hide suggestions"
 msgstr "Приховати рекомендації"
 
+#: includes/lynbro-core/lynbro-core.php:1494
 msgid ""
 "Other Lynbro plugins that fit what this site uses. Nothing is installed "
 "unless you click."
@@ -2371,9 +2086,11 @@ msgstr ""
 "Інші плагіни Lynbro, які підходять для цього сайту. Нічого не буде "
 "встановлено, доки ви не натиснете відповідну кнопку."
 
+#: includes/lynbro-core/lynbro-core.php:1495
 msgid "All Lynbro plugins"
 msgstr "Усі плагіни Lynbro"
 
+#: includes/lynbro-core/lynbro-core.php:1523
 msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent"
 " anywhere."
@@ -2381,6 +2098,7 @@ msgstr ""
 "Підібрано на основі того, що вже використовується на цьому сайті; дані "
 "зчитуються лише на цьому сайті й нікуди не надсилаються."
 
+#: includes/lynbro-core/lynbro-core.php:1643
 msgid ""
 "Export this plugin&#8217;s settings as a JSON backup, or reset them to "
 "defaults. 100% local — nothing leaves your site."
@@ -2388,30 +2106,30 @@ msgstr ""
 "Експортуйте налаштування цього плагіна як резервну копію JSON або скиньте їх"
 " до початкових значень. 100% локально — дані не залишають ваш сайт."
 
+#: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
 msgstr "Скинути всі налаштування до початкових значень?"
 
+#: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
 msgstr "Скинути до початкових значень"
 
+#. Plugin URI of the plugin
+#: lynbro-image-optimizer.php
 msgid "https://plugins.lynbro.dk/lynbro-image-optimizer"
 msgstr "https://plugins.lynbro.dk/lynbro-image-optimizer"
 
-msgid ""
-"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
-"load and a unique where-used + display-size report. 100% local, no API, no "
-"credits."
-msgstr ""
-"Локальна оптимізація зображень без кредитів: WebP/AVIF, інтелектуальна зміна"
-" розміру, відкладене завантаження та унікальний звіт про місця використання "
-"й розмір зображень під час відображення. 100% локально, без API та кредитів."
-
+#. Author of the plugin
+#: lynbro-image-optimizer.php
 msgid "Lynbro"
 msgstr "Lynbro"
 
+#. Author URI of the plugin
+#: lynbro-image-optimizer.php
 msgid "https://lynbro.dk"
 msgstr "https://lynbro.dk"
 
+#: includes/lynbro-core/lynbro-core.php:468
 msgid ""
 "Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
 "all on your own server."
@@ -2420,9 +2138,11 @@ msgstr ""
 " до оптимального й вмикайте відкладене завантаження — усе на власному "
 "сервері."
 
+#: includes/lynbro-core/lynbro-core.php:471
 msgid "AI Studio"
 msgstr "Студія ШІ"
 
+#: includes/lynbro-core/lynbro-core.php:472
 msgid ""
 "Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
 " credits in between."
@@ -2430,9 +2150,11 @@ msgstr ""
 "Пишіть записи й створюйте для них ілюстрації за допомогою ШІ, використовуючи"
 " власний ключ OpenAI: за собівартістю, без посередницьких кредитів."
 
+#: includes/lynbro-core/lynbro-core.php:475
 msgid "Analytics"
 msgstr "Аналітика"
 
+#: includes/lynbro-core/lynbro-core.php:476
 msgid ""
 "Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
 "your database."
@@ -2440,9 +2162,11 @@ msgstr ""
 "Аналітика на власному хостингу без файлів cookie та з воронками. Дані "
 "відвідувачів не залишають вашу базу даних."
 
+#: includes/lynbro-core/lynbro-core.php:479
 msgid "Tags"
 msgstr "Теги"
 
+#: includes/lynbro-core/lynbro-core.php:480
 msgid ""
 "GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
 "waits for consent."
@@ -2450,9 +2174,11 @@ msgstr ""
 "GA4, Tag Manager, Google Ads, Meta Pixel та інші без коду — кожен тег чекає "
 "на згоду."
 
+#: includes/lynbro-core/lynbro-core.php:483
 msgid "Forms"
 msgstr "Форми"
 
+#: includes/lynbro-core/lynbro-core.php:484
 msgid ""
 "Forms with entries saved for free and no cap, conditional logic checked "
 "server-side, and signed webhooks."
@@ -2460,9 +2186,11 @@ msgstr ""
 "Форми з безкоштовним збереженням записів без обмежень, серверною умовною "
 "логікою та підписаними вебхуками."
 
+#: includes/lynbro-core/lynbro-core.php:487
 msgid "Verify"
 msgstr "Перевірка"
 
+#: includes/lynbro-core/lynbro-core.php:488
 msgid ""
 "Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
 " one-time code by e-mail or SMS."
@@ -2470,9 +2198,11 @@ msgstr ""
 "Виявляйте помилки в доменах e-mail і некоректні номери телефонів та "
 "підтверджуйте їх одноразовим кодом через e-mail або SMS."
 
+#: includes/lynbro-core/lynbro-core.php:491
 msgid "Cache"
 msgstr "Кеш"
 
+#: includes/lynbro-core/lynbro-core.php:492
 msgid ""
 "Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
 "every purge verified against the cache itself."
@@ -2480,9 +2210,11 @@ msgstr ""
 "Надійне очищення кешу FastCGI у nginx і об’єктного кешу Redis; кожне "
 "очищення перевіряється безпосередньо в кеші."
 
+#: includes/lynbro-core/lynbro-core.php:499
 msgid "Translate"
 msgstr "Переклад"
 
+#: includes/lynbro-core/lynbro-core.php:500
 msgid ""
 "Run your site in several languages, with machine translation on your own "
 "OpenAI key — nothing metered, nothing sold by the word."
@@ -2490,9 +2222,11 @@ msgstr ""
 "Запускайте сайт кількома мовами з машинним перекладом із власним ключем "
 "OpenAI — без тарифікації за обсягом і без оплати за кожне слово."
 
+#: includes/lynbro-core/lynbro-core.php:507
 msgid "Shield"
 msgstr "Захист"
 
+#: includes/lynbro-core/lynbro-core.php:508
 msgid ""
 "Security headers, HTTPS with HSTS, a small firewall against injection probes"
 " and the hardening switches every site needs."
@@ -2500,9 +2234,11 @@ msgstr ""
 "Хедери безпеки, HTTPS із HSTS, невеликий фаєрвол проти спроб ін’єкцій і "
 "необхідні перемикачі для посилення захисту."
 
+#: includes/lynbro-core/lynbro-core.php:511
 msgid "Anti-Spam"
 msgstr "Антиспам"
 
+#: includes/lynbro-core/lynbro-core.php:512
 msgid ""
 "Spam checks that run on your own server. No account, no subscription, every "
 "block says why — and a held message is never lost."
@@ -2511,9 +2247,11 @@ msgstr ""
 " блокування супроводжується поясненням, а затримане повідомлення ніколи не "
 "губиться."
 
+#: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
 msgstr "Захист входу"
 
+#: includes/lynbro-core/lynbro-core.php:516
 msgid ""
 "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
 " three ways back in."
@@ -2522,9 +2260,11 @@ msgstr ""
 " та додайте двофакторну автентифікацію через застосунок — із трьома "
 "способами відновити доступ."
 
+#: includes/lynbro-core/lynbro-core.php:519
 msgid "Cookie Consent"
 msgstr "Згода на використання файлів cookie"
 
+#: includes/lynbro-core/lynbro-core.php:520
 msgid ""
 "A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
 " button and 35 languages."
@@ -2532,9 +2272,11 @@ msgstr ""
 "Банер згоди відповідно до GDPR та ePrivacy, з Consent Mode v2, такою ж "
 "помітною кнопкою «Відхилити» та підтримкою 35 мов."
 
+#: includes/lynbro-core/lynbro-core.php:523
 msgid "Activity Log"
 msgstr "Журнал діяльності"
 
+#: includes/lynbro-core/lynbro-core.php:524
 msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
@@ -2542,9 +2284,11 @@ msgstr ""
 "Записи про те, хто, що, коли й звідки зробив, зберігаються на вашому "
 "сервері; їх можна шукати й експортувати, а видаляти — за вашим графіком."
 
+#: includes/lynbro-core/lynbro-core.php:527
 msgid "Data Retention"
 msgstr "Зберігання даних"
 
+#: includes/lynbro-core/lynbro-core.php:528
 msgid ""
 "Find where personal data actually sits in your database, then delete it on a"
 " schedule — with a dry run before every deletion."
@@ -2553,9 +2297,11 @@ msgstr ""
 "видаляйте їх за встановленим графіком — із пробним запуском перед кожним "
 "видаленням."
 
+#: includes/lynbro-core/lynbro-core.php:531
 msgid "Accessibility"
 msgstr "Доступність"
 
+#: includes/lynbro-core/lynbro-core.php:532
 msgid ""
 "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
 "overlay, no page limit."
@@ -2564,9 +2310,11 @@ msgstr ""
 "виправляйте те, що можна виправити. Без накладення й обмежень на кількість "
 "сторінок."
 
+#: includes/lynbro-core/lynbro-core.php:539
 msgid "SEO"
 msgstr "SEO"
 
+#: includes/lynbro-core/lynbro-core.php:540
 msgid ""
 "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
 "phones home."
@@ -2574,9 +2322,11 @@ msgstr ""
 "Легке SEO з безкоштовною структурованою розміткою LocalBusiness, мапами "
 "сайту та картками для соцмереж. Дані нікуди не передаються."
 
+#: includes/lynbro-core/lynbro-core.php:543
 msgid "SMTP Mailer"
 msgstr "Надсилання пошти через SMTP"
 
+#: includes/lynbro-core/lynbro-core.php:544
 msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
@@ -2585,23 +2335,29 @@ msgstr ""
 "журналом листів, повторним надсиланням, резервним з’єднанням і сповіщеннями "
 "про помилки."
 
+#: includes/lynbro-core/lynbro-core.php:551
 msgid "Social Feed"
 msgstr "Канал соцмережі"
 
+#: includes/lynbro-core/lynbro-core.php:552
 msgid ""
 "An Instagram feed on your site without a Meta token stored in WordPress."
 msgstr ""
 "Канал Instagram на вашому сайті без збереження токена Meta у WordPress."
 
+#: includes/lynbro-core/lynbro-core.php:555
 msgid "Reviews Cache"
 msgstr "Кеш відгуків"
 
+#: includes/lynbro-core/lynbro-core.php:556
 msgid "Show your Google reviews without putting an API key in WordPress."
 msgstr "Показуйте свої відгуки Google без API-ключа у WordPress."
 
+#: includes/lynbro-core/lynbro-core.php:559
 msgid "Links"
 msgstr "Посилання"
 
+#: includes/lynbro-core/lynbro-core.php:560
 msgid ""
 "Find broken links and manage redirects on your own server, with the reason "
 "for every verdict."
@@ -2609,9 +2365,11 @@ msgstr ""
 "Знаходьте непрацюючі посилання та керуйте перенаправленнями на власному "
 "сервері, переглядаючи пояснення до кожного результату."
 
+#: includes/lynbro-core/lynbro-core.php:563
 msgid "Danadresse Autofill"
 msgstr "Автозаповнення Danadresse"
 
+#: includes/lynbro-core/lynbro-core.php:564
 msgid ""
 "Danish address autocomplete and validation for WooCommerce, WPForms, "
 "Gravity, Fluent, Formidable and EDD."
@@ -2619,9 +2377,11 @@ msgstr ""
 "Автозаповнення та перевірка данських адрес для WooCommerce, WPForms, "
 "Gravity, Fluent, Formidable та EDD."
 
+#: includes/lynbro-core/lynbro-core.php:567
 msgid "Soge Lookup"
 msgstr "Soge Lookup"
 
+#: includes/lynbro-core/lynbro-core.php:568
 msgid ""
 "Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
 "number."
@@ -2629,9 +2389,11 @@ msgstr ""
 "Пошук данських транспортних засобів (DMR) і компаній (CVR) за номерним "
 "знаком, VIN-кодом або номером CVR."
 
+#: includes/lynbro-core/lynbro-core.php:571
 msgid "CVR Checkout"
 msgstr "CVR Checkout"
 
+#: includes/lynbro-core/lynbro-core.php:572
 msgid ""
 "Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
 " validation and an EAN/GLN field."
@@ -2639,9 +2401,11 @@ msgstr ""
 "Данське B2B-оформлення замовлення для WooCommerce: автозаповнення даних "
 "компанії за CVR, перевірка CVR/EU-VAT (VIES) і поле EAN/GLN."
 
+#: includes/lynbro-core/lynbro-core.php:575
 msgid "Danish Shipping"
 msgstr "Данська доставка"
 
+#: includes/lynbro-core/lynbro-core.php:576
 msgid ""
 "Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
 "checkout, plus clean shipping methods."
@@ -2649,9 +2413,11 @@ msgstr ""
 "Безкоштовний вибір пункту видачі PostNord і GLS Denmark під час оформлення "
 "замовлення у WooCommerce, а також упорядковані способи доставки."
 
+#: includes/lynbro-core/lynbro-core.php:579
 msgid "API Auth"
 msgstr "API-автентифікація"
 
+#: includes/lynbro-core/lynbro-core.php:580
 msgid ""
 "JSON Web Tokens for the REST API that you can actually revoke, with scopes "
 "and a journal of refusals."
@@ -2659,15 +2425,15 @@ msgstr ""
 "JSON Web Tokens для REST API, які можна відкликати, з областями доступу та "
 "журналом відмов."
 
+#: admin/dashboard.php:230
 msgid "AI tools (optional)"
 msgstr "Інструменти ШІ (необов’язково)"
 
-msgid "Add your API key"
-msgstr "Додайте свій API-ключ"
-
+#: includes/lynbro-core/lynbro-core.php:495
 msgid "Booking"
 msgstr "Бронювання"
 
+#: includes/lynbro-core/lynbro-core.php:496
 msgid ""
 "Appointment booking for one business on your own server: services, staff, "
 "schedules, reminders and a one-click move from Amelia."
@@ -2675,9 +2441,11 @@ msgstr ""
 "Запис на прийом для одного бізнесу на власному хостингу: послуги, персонал, "
 "графіки роботи, нагадування та перенесення з Amelia одним натисканням."
 
+#: includes/lynbro-core/lynbro-core.php:503
 msgid "Contact Buttons"
 msgstr "Кнопки зв’язку"
 
+#: includes/lynbro-core/lynbro-core.php:504
 msgid ""
 "WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
 "load only when a visitor asks."
@@ -2685,9 +2453,11 @@ msgstr ""
 "WhatsApp, Messenger, телефон і онлайн-чат в одній легкій кнопці — скрипти "
 "чату завантажуються лише після запиту відвідувача."
 
+#: includes/lynbro-core/lynbro-core.php:535
 msgid "Site Check"
 msgstr "Перевірка сайту"
 
+#: includes/lynbro-core/lynbro-core.php:536
 msgid ""
 "A free website check for your visitors: HTTPS, headers, cookies before "
 "consent, accessibility, SPF/DKIM/DMARC — report on screen."
@@ -2695,9 +2465,11 @@ msgstr ""
 "Безкоштовна перевірка сайту для відвідувачів: HTTPS, хедери, файли cookie до"
 " надання згоди, доступність, SPF/DKIM/DMARC — звіт на екрані."
 
+#: includes/lynbro-core/lynbro-core.php:547
 msgid "Newsletter"
 msgstr "Розсилка"
 
+#: includes/lynbro-core/lynbro-core.php:548
 msgid ""
 "Self-hosted newsletters with safe sending: consent records, a test after the"
 " last edit and approval by typing the exact recipient count."
@@ -2706,9 +2478,12 @@ msgstr ""
 "тест після останнього редагування та підтвердження введенням точної "
 "кількості одержувачів."
 
+#: includes/optimizer.php:197
 msgid "No saved original, so it was not compressed again."
 msgstr "Збереженого першоджерела немає, тому повторного стиснення не було."
 
+#: includes/queue.php:326
+#, php-format
 msgid ""
 "%d image has no saved original, so it was left as it is (compressing it "
 "again would lose quality)."
@@ -2725,12 +2500,17 @@ msgstr[2] ""
 "%d зображень не мають збережених першоджерел, тому їх залишено без змін "
 "(повторне стиснення погіршило б якість)."
 
+#: includes/cli.php:52
+#, php-format
 msgid "Optimized: %1$d of %2$d JPEG/PNG images"
 msgstr "Оптимізовано: %1$d із %2$d зображень JPEG/PNG"
 
+#: includes/cli.php:54
+#, php-format
 msgid "Saved: %s"
 msgstr "Збережено: %s"
 
+#: includes/cli.php:57
 msgid ""
 "A background job from the admin is running; the commands here work beside it"
 " on the same images."
@@ -2738,39 +2518,55 @@ msgstr ""
 "Фонове завдання, запущене в адмінпанелі, виконується; наведені тут команди "
 "виконуються паралельно з ним для тих самих зображень."
 
+#: includes/cli.php:92
 msgid "Optimizing"
 msgstr "Оптимізація"
 
+#: includes/cli.php:100
+#, php-format
 msgid "Image %1$d: %2$s"
 msgstr "Зображення %1$d: %2$s"
 
+#: includes/cli.php:110
+#, php-format
 msgid "%1$d optimized, %2$d skipped, %3$d errors, %4$s saved."
 msgstr "Оптимізовано: %1$d, пропущено: %2$d, помилок: %3$d, збережено: %4$s."
 
+#: includes/cli.php:140
+#, php-format
 msgid "Restore the original of %d images?"
 msgstr "Відновити першоджерела для %d зображень?"
 
+#: includes/cli.php:144
 msgid "Restoring"
 msgstr "Відновлення"
 
+#: includes/cli.php:158
+#, php-format
 msgid "%1$d restored, %2$d without a saved original."
 msgstr "Відновлено: %1$d, без збереженого першоджерела: %2$d."
 
+#: includes/cli.php:187
 msgid "Give one or more attachment IDs, or --all."
 msgstr "Вкажіть один або кілька ID вкладень або --all."
 
+#: admin/dashboard.php:161
 msgid "Saved originals"
 msgstr "Збережені першоджерела"
 
+#: admin/dashboard.php:164
 msgid "WebP/AVIF copies"
 msgstr "Копії WebP/AVIF"
 
+#: admin/settings.php:495
 msgid "When the plugin is deleted"
 msgstr "Після видалення плагіна"
 
+#: admin/settings.php:497
 msgid "Keep the saved originals"
 msgstr "Зберігати першоджерела"
 
+#: admin/settings.php:498
 msgid ""
 "Off: deleting the plugin also deletes the folder uploads/lynbro-io-"
 "originals, and your site keeps the optimized images. On: that folder stays, "
@@ -2783,22 +2579,12 @@ msgstr ""
 "Щоб спочатку відновити всі першоджерела, скористайтеся меню «Інструменти → "
 "Відновити всі першоджерела»."
 
+#: includes/tools.php:225
 msgid "Media offload plugin"
 msgstr "Плагін для вивантаження медіафайлів"
 
-msgid ""
-"%s is active. Compression works as usual, but the WebP and AVIF copies are "
-"written next to the files on this server and served only while those local "
-"files exist. If %s removes local copies after upload, keep that option off "
-"or switch off \"Serve next-gen\" under Settings, so no page points at a "
-"missing file."
-msgstr ""
-"%s діючий. Стиснення працює як завжди, але копії WebP і AVIF зберігаються "
-"поруч із файлами на цьому сервері й доступні лише поки ці локальні файли "
-"існують. Якщо %s видаляє локальні копії після завантаження, залиште цей "
-"параметр вимкненим або вимкніть «Віддавати зображення нового покоління» в "
-"розділі «Налаштування», щоб жодна сторінка не посилалася на відсутній файл."
-
+#: includes/queue.php:350
+#, php-format
 msgid ""
 "%d image was skipped because the server stopped twice while working on it "
 "(usually its memory limit). The rest went on; \"Re-optimize all\" tries it "
@@ -2820,6 +2606,8 @@ msgstr[2] ""
 "через обмеження пам’яті). Обробку решти продовжено; команда «Повторно "
 "оптимізувати все» спробує ще раз."
 
+#: includes/tools.php:273
+#, php-format
 msgid ""
 "%1$s is active. Compression works as usual, but the WebP and AVIF copies are"
 " written next to the files on this server and served only while those local "
@@ -2833,18 +2621,23 @@ msgstr ""
 "цей параметр або вимкніть «Віддавати зображення нового покоління» в розділі "
 "«Налаштування», щоб жодна сторінка не посилалася на відсутній файл."
 
+#: admin/ai-tab.php:26
 msgid "Square"
 msgstr "Квадрат"
 
+#: admin/ai-tab.php:27
 msgid "Landscape"
 msgstr "Альбомна орієнтація"
 
+#: admin/ai-tab.php:28
 msgid "Portrait"
 msgstr "Книжкова орієнтація"
 
+#: admin/ai-tab.php:29
 msgid "Let the provider decide"
 msgstr "Нехай вирішує постачальник"
 
+#: admin/ai-tab.php:34
 msgid "AI module (optional)"
 msgstr ""
 "Цей необов’язковий модуль використовує постачальника ШІ, якого ви підключили"
@@ -2856,6 +2649,7 @@ msgstr ""
 "перевіркою «чи відповідає зображення контексту?»), а також створення або "
 "редагування зображень на основі зображення-зразка."
 
+#: admin/ai-tab.php:36
 msgid ""
 "This optional module uses the AI provider you connect in WordPress itself "
 "(Settings → Connectors) — OpenAI, Google, Anthropic or any provider plugin. "
@@ -2874,9 +2668,11 @@ msgstr ""
 "відповідає зображення контексту?»), а також створення або редагування "
 "зображень на основі зразка."
 
+#: admin/ai-tab.php:54
 msgid "AI provider"
 msgstr "Постачальник ШІ"
 
+#: admin/ai-tab.php:57
 msgid ""
 "The AI tools need WordPress 7.0 or newer, where you connect an AI provider "
 "once under Settings → Connectors. Everything else in this plugin works on "
@@ -2886,6 +2682,7 @@ msgstr ""
 " раз підключити постачальника ШІ в розділі Налаштування → Підключення. Усе "
 "інше в цьому плагіні працює з вашою поточною версією WordPress."
 
+#: admin/ai-tab.php:59
 msgid ""
 "Connect a provider under Settings → Connectors and paste its API key there. "
 "For alt text it needs a model that can read images; for image generation, "
@@ -2896,18 +2693,23 @@ msgstr ""
 "аналізувати зображення; для створення зображень — модель, що може їх "
 "генерувати (OpenAI та Google підтримують обидві функції)."
 
+#: admin/ai-tab.php:61
 msgid "Open Settings → Connectors"
 msgstr "Відкрити Налаштування → Підключення"
 
+#: admin/ai-tab.php:64
 msgid "Check connection"
 msgstr "Перевірити з’єднання"
 
+#: admin/ai-tab.php:71
 msgid "Image shape"
 msgstr "Форма зображення"
 
+#: admin/ai-tab.php:78
 msgid "Used when generating or editing images."
 msgstr "Використовується під час створення або редагування зображень."
 
+#: admin/ai-tab.php:85
 msgid ""
 "Used only to preview the estimated cost before a batch runs. The real charge"
 " is billed by your AI provider."
@@ -2916,6 +2718,7 @@ msgstr ""
 "запуском пакетної обробки. Рахунок за фактичну суму виставляє ваш "
 "постачальник ШІ."
 
+#: admin/ai-tab.php:109
 msgid ""
 "Enable the module and connect an AI provider under Settings → Connectors to "
 "use AI actions. You can also start an action from the Images page or the "
@@ -2925,6 +2728,7 @@ msgstr ""
 "З’єднання, щоб використовувати дії ШІ. Також можна запустити дію зі сторінки"
 " «Зображення» або через меню дій у рядку бібліотеки медіа."
 
+#: admin/ai-tab.php:147
 msgid ""
 "The AI module runs on demand through your connected AI provider, with no "
 "per-action or per-day limits. Each action shows an estimated cost and asks "
@@ -2934,9 +2738,11 @@ msgstr ""
 "обмежень на кількість дій за раз чи на день. Для кожної дії показується "
 "орієнтовна вартість, а перед списанням коштів потрібно її підтвердити."
 
+#: admin/dashboard.php:120
 msgid "Turn on AI alt text"
 msgstr "Увімкнути альтернативний текст за допомогою ШІ"
 
+#: admin/dashboard.php:231
 msgid ""
 "Use the AI provider you connected in WordPress (Settings → Connectors) to "
 "write alt text & descriptions and to generate or edit images. You pay only "
@@ -2947,9 +2753,12 @@ msgstr ""
 "також генерувати або редагувати зображення. Ви платите лише своєму "
 "постачальнику; оплата не проходить через Lynbro."
 
+#: admin/dashboard.php:234
 msgid "Set up AI tools"
 msgstr "Налаштувати інструменти ШІ"
 
+#: admin/settings.php:255
+#, php-format
 msgid ""
 "This will run %1$d AI operation(s) through your AI provider for an estimated"
 " $%2$s. Each image is processed in turn. Continue?"
@@ -2957,12 +2766,17 @@ msgstr ""
 "Кількість операцій ШІ: %1$d. Орієнтовна вартість — $%2$s. Кожне зображення "
 "буде оброблено по черзі. Продовжити?"
 
+#: admin/settings.php:257
+#, php-format
 msgid "This will run %d AI operation(s) through your AI provider. Continue?"
 msgstr "Кількість операцій ШІ: %d. Продовжити?"
 
+#: admin/settings.php:334
 msgid "Checking…"
 msgstr "Перевірка…"
 
+#: admin/settings.php:350
+#, php-format
 msgid ""
 "About $%1$s total for %2$d image(s) (~$%3$s each) through your AI provider. "
 "Continue?"
@@ -2970,6 +2784,7 @@ msgstr ""
 "Загальна сума — близько $%1$s. Вартість одного зображення — близько $%3$s. "
 "Кількість зображень: %2$d. Продовжити?"
 
+#: admin/settings.php:712
 msgid ""
 "Optional AI through the provider you connected in WordPress. Write accurate "
 "alt text and metadata, and generate or edit images."
@@ -2978,6 +2793,7 @@ msgstr ""
 "Створюйте точний альтернативний текст і метадані, генеруйте або редагуйте "
 "зображення."
 
+#: includes/ai-options.php:164
 msgid ""
 "Estimate only. The actual charge is billed by the AI provider you connected "
 "and may differ."
@@ -2985,23 +2801,27 @@ msgstr ""
 "Лише оцінка. Фактичну оплату стягує підключений вами постачальник ШІ; сума "
 "може відрізнятися."
 
+#: includes/ai-rest.php:488
 msgid "Connected. Your AI provider can write alt text and generate images."
 msgstr ""
 "Підключено. Ваш постачальник ШІ може створювати альтернативний текст і "
 "генерувати зображення."
 
+#: includes/ai-rest.php:490
 msgid ""
 "Connected. Your AI provider can write alt text, but cannot generate images."
 msgstr ""
 "Підключено. Ваш постачальник ШІ може створювати альтернативний текст, але не"
 " може генерувати зображення."
 
+#: includes/ai-rest.php:492
 msgid ""
 "Connected. Your AI provider can generate images, but cannot write alt text."
 msgstr ""
 "Підключено. Ваш постачальник ШІ може генерувати зображення, але не може "
 "створювати альтернативний текст."
 
+#: includes/class-lynbro-ai.php:123
 msgid ""
 "None of the AI providers connected under Settings → Connectors can read "
 "images. Connect a provider with a vision model (for example OpenAI or "
@@ -3011,6 +2831,7 @@ msgstr ""
 "не може аналізувати зображення. Підключіть постачальника з моделлю "
 "комп’ютерного зору (наприклад, OpenAI або Google) і спробуйте ще раз."
 
+#: includes/class-lynbro-ai.php:224
 msgid ""
 "None of the AI providers connected under Settings → Connectors can generate "
 "images. Connect a provider with an image model (for example OpenAI or "
@@ -3020,9 +2841,11 @@ msgstr ""
 "не може генерувати зображення. Підключіть постачальника з моделлю для роботи"
 " із зображеннями (наприклад, OpenAI або Google) і спробуйте ще раз."
 
+#: includes/class-lynbro-ai.php:244 includes/class-lynbro-ai.php:258
 msgid "No image was returned by the AI provider."
 msgstr "Постачальник ШІ не повернув зображення."
 
+#: includes/class-lynbro-ai.php:291
 msgid ""
 "No AI provider is connected yet. Open Settings → Connectors, connect a "
 "provider (for example OpenAI or Google) and try again."
@@ -3031,15 +2854,18 @@ msgstr ""
 "З’єднання, підключіть постачальника (наприклад, OpenAI або Google) і "
 "спробуйте ще раз."
 
+#: includes/class-lynbro-ai.php:358
 msgid ""
 "The AI provider is rate-limiting requests. Wait a minute and try again."
 msgstr ""
 "Постачальник ШІ обмежує частоту запитів. Зачекайте хвилину й спробуйте ще "
 "раз."
 
+#: includes/class-lynbro-ai.php:361 includes/class-lynbro-ai.php:379
 msgid "AI is switched off on this site."
 msgstr "ШІ вимкнено на цьому сайті."
 
+#: includes/class-lynbro-ai.php:375
 msgid ""
 "The AI tools need WordPress 7.0 or newer, which lets you connect an AI "
 "provider under Settings → Connectors. Image optimization works without it."
@@ -3048,6 +2874,8 @@ msgstr ""
 "можна підключити постачальника ШІ в розділі Налаштування → З’єднання. "
 "Оптимізація зображень працює і без цього."
 
+#: admin/settings.php:352
+#, php-format
 msgid ""
 "Typical cost with your AI provider: alt text ≈ $%1$s per image (~%2$s "
 "tokens); image generation ≈ $%3$s per image. A preview is always shown "
@@ -3057,16 +2885,8 @@ msgstr ""
 "зображення (~%2$s токенів); генерація зображення ≈ $%3$s за зображення. "
 "Перед списанням коштів завжди показується попередній перегляд вартості."
 
-msgid ""
-"Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
-"load and a unique where-used + display-size report. Images are optimized on "
-"your own server, with no credits."
-msgstr ""
-"Локальна оптимізація зображень без витрати кредитів: WebP/AVIF, розумна "
-"зміна розміру, відкладене завантаження та унікальний звіт про місця "
-"використання зображень і їхній розмір на екрані. Зображення оптимізуються на"
-" вашому сервері без витрати кредитів."
-
+#. Description of the plugin
+#: lynbro-image-optimizer.php
 msgid ""
 "Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-"
 "load and a unique where-used + display-size report. Images are optimized on "
@@ -3077,6 +2897,7 @@ msgstr ""
 "використання зображень і їхній розмір на екрані. Зображення оптимізуються на"
 " вашому сервері."
 
+#: includes/optimizer.php:181
 msgid "The file is damaged or not a real image, so it was left as it is."
 msgstr ""
 "Файл пошкоджено або він не є файлом зображення, тому його залишено без змін."

@@ -567,12 +567,6 @@ function lynbro_image_optimizer_render_settings_page() {
 						<?php esc_html_e( 'Native lazy-load with guaranteed width/height (zero layout shift).', 'lynbro-image-optimizer' ); ?></label>
 						<p class="description"><?php esc_html_e( 'Defers off-screen images so pages feel faster.', 'lynbro-image-optimizer' ); ?> <?php $badge( $on_off( $d['lazyload_enabled'] ) ); ?></p></td>
 				</tr>
-				<tr>
-					<th scope="row"><?php esc_html_e( 'Placeholder', 'lynbro-image-optimizer' ); ?></th>
-					<td><label><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[lazyload_lqip]" value="1" <?php checked( $o['lazyload_lqip'], 1 ); ?>>
-						<?php esc_html_e( 'Show a low-quality placeholder while images load.', 'lynbro-image-optimizer' ); ?></label>
-						<p class="description"><?php esc_html_e( 'A soft blur-up effect while the full image arrives.', 'lynbro-image-optimizer' ); ?> <?php $badge( $on_off( $d['lazyload_lqip'] ) ); ?></p></td>
-				</tr>
 			</table>
 
 			<h2 class="title"><?php esc_html_e( 'Usage report', 'lynbro-image-optimizer' ); ?></h2>

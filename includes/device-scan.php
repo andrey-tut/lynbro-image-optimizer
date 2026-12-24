@@ -665,6 +665,7 @@ function lynbro_image_optimizer_rightsize_attachment( $attachment_id ) {
 	}
 
 	// Resize the full-size file to the target width (height auto, no crop).
+	lynbro_image_optimizer_apply_rotation( $editor );
 	$editor->resize( $target_w, null, false );
 
 	// Apply the web-sufficient quality floor for the source format.
@@ -695,8 +696,21 @@ function lynbro_image_optimizer_rightsize_attachment( $attachment_id ) {
 	// Regenerate intermediate sizes from the now-smaller full-size file so
 	// WordPress responsive images (srcset/sizes) stay correct.
 	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$old_meta = wp_get_attachment_metadata( $attachment_id, true );
+	$was_done = lynbro_image_optimizer_is_done( $attachment_id );
+	if ( $was_done ) {
+		// The files were just encoded at the right quality; the upload hook would compress them once more.
+		remove_filter( 'wp_generate_attachment_metadata', 'lynbro_image_optimizer_auto_optimize_on_upload', 20 );
+	}
 	$meta = wp_generate_attachment_metadata( $attachment_id, $path );
+	if ( $was_done ) {
+		add_filter( 'wp_generate_attachment_metadata', 'lynbro_image_optimizer_auto_optimize_on_upload', 20, 2 );
+	}
 	if ( $meta ) {
+		// Keep the link to WordPress's own full-size original ("-scaled" uploads).
+		if ( is_array( $old_meta ) && ! empty( $old_meta['original_image'] ) && empty( $meta['original_image'] ) ) {
+			$meta['original_image'] = $old_meta['original_image'];
+		}
 		wp_update_attachment_metadata( $attachment_id, $meta );
 	}
 

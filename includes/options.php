@@ -53,7 +53,6 @@ function lynbro_image_optimizer_default_options() {
 
 		// Lazy-load.
 		'lazyload_enabled'  => 1,
-		'lazyload_lqip'     => 0,         // Low-quality placeholder (opt-in).
 
 		// Auto-optimize newly uploaded images.
 		'auto_optimize'     => 1,
@@ -162,7 +161,6 @@ function lynbro_image_optimizer_sanitize_options( $input ) {
 	$clean['resize_enabled']   = empty( $input['resize_enabled'] ) ? 0 : 1;
 	$clean['serve_nextgen']    = empty( $input['serve_nextgen'] ) ? 0 : 1;
 	$clean['lazyload_enabled'] = empty( $input['lazyload_enabled'] ) ? 0 : 1;
-	$clean['lazyload_lqip']    = empty( $input['lazyload_lqip'] ) ? 0 : 1;
 	$clean['auto_optimize']    = empty( $input['auto_optimize'] ) ? 0 : 1;
 	$clean['scan_enabled']     = empty( $input['scan_enabled'] ) ? 0 : 1;
 	$clean['frontend_sampler'] = empty( $input['frontend_sampler'] ) ? 0 : 1;

@@ -221,34 +221,18 @@ function lynbro_image_optimizer_optimize_attachment( $attachment_id, $force = fa
 	$avif_count = 0;
 
 	foreach ( $files as $file ) {
-		// Recompress (JPEG quality applies; PNG is re-saved/optimized by the editor).
-		lynbro_image_optimizer_recompress( $file, $mime, $quality );
-
-		if ( ! empty( $options['generate_webp'] ) && $caps['webp'] ) {
-			if ( lynbro_image_optimizer_generate_nextgen( $file, 'webp', (int) $options['webp_quality'] ) ) {
-				$webp_count++;
-			}
-		}
-		if ( ! empty( $options['generate_avif'] ) && $caps['avif'] ) {
-			if ( lynbro_image_optimizer_generate_nextgen( $file, 'avif', (int) $options['avif_quality'] ) ) {
-				$avif_count++;
-			}
-		}
+		$made        = lynbro_image_optimizer_process_file( $file, $mime, $quality, $options, $caps );
+		$webp_count += $made['webp'];
+		$avif_count += $made['avif'];
 	}
+	lynbro_image_optimizer_save_real_metadata( $attachment_id );
 
 	clearstatcache();
 	$size_after = lynbro_image_optimizer_attachment_bytes( $attachment_id );
 	$saved      = max( 0, $size_before - $size_after );
 
 	// Disk the WebP/AVIF copies take, shown in the statistics next to the saving.
-	$nextgen_bytes = 0;
-	foreach ( $files as $file ) {
-		foreach ( array( '.webp', '.avif' ) as $ext ) {
-			if ( file_exists( $file . $ext ) ) {
-				$nextgen_bytes += (int) filesize( $file . $ext );
-			}
-		}
-	}
+	$nextgen_bytes = lynbro_image_optimizer_nextgen_on_disk( $files )['bytes'];
 
 	$state = array(
 		'optimized'   => 1,
@@ -275,6 +259,111 @@ function lynbro_image_optimizer_optimize_attachment( $attachment_id, $force = fa
 			$avif_count
 		),
 	);
+}
+
+/**
+ * Compress one file and make its WebP/AVIF copies, as the settings say.
+ *
+ * "Lossless" means a JPEG keeps every byte: the image libraries cannot re-encode a
+ * JPEG without loss, so it is not re-encoded at all. PNG is lossless at every level.
+ *
+ * @param string              $file    Absolute path.
+ * @param string              $mime    image/jpeg or image/png.
+ * @param int                 $quality Effective JPEG quality.
+ * @param array<string,mixed> $options Plugin options.
+ * @param array<string,mixed> $caps    Server capabilities.
+ * @return array{webp:int,avif:int} Copies made.
+ */
+function lynbro_image_optimizer_process_file( $file, $mime, $quality, $options, $caps ) {
+	if ( 'image/jpeg' !== $mime || 'lossless' !== $options['compression_level'] ) {
+		lynbro_image_optimizer_recompress( $file, $mime, $quality );
+	}
+	$made = array(
+		'webp' => 0,
+		'avif' => 0,
+	);
+	foreach ( array_keys( $made ) as $format ) {
+		if ( ! empty( $options[ 'generate_' . $format ] ) && $caps[ $format ]
+			&& lynbro_image_optimizer_generate_nextgen( $file, $format, (int) $options[ $format . '_quality' ] ) ) {
+			$made[ $format ] = 1;
+		}
+	}
+	return $made;
+}
+
+/**
+ * The WebP/AVIF copies that exist next to the given files.
+ *
+ * @param string[] $files Absolute paths.
+ * @return array{webp:int,avif:int,bytes:int}
+ */
+function lynbro_image_optimizer_nextgen_on_disk( $files ) {
+	$out = array(
+		'webp'  => 0,
+		'avif'  => 0,
+		'bytes' => 0,
+	);
+	foreach ( array_unique( $files ) as $file ) {
+		foreach ( array( 'webp', 'avif' ) as $format ) {
+			if ( file_exists( $file . '.' . $format ) ) {
+				++$out[ $format ];
+				$out['bytes'] += (int) filesize( $file . '.' . $format );
+			}
+		}
+	}
+	return $out;
+}
+
+/**
+ * Attachment metadata with the width, height and byte sizes the files really have.
+ *
+ * srcset is built from these numbers: after a resize a 2560 px file announced as
+ * "4000w" makes the browser pick the wrong one.
+ *
+ * @param int                      $attachment_id Attachment ID.
+ * @param array<string,mixed>|null $meta          Metadata; null reads the stored one.
+ * @return array<string,mixed>|false
+ */
+function lynbro_image_optimizer_real_metadata( $attachment_id, $meta = null ) {
+	$meta = is_array( $meta ) ? $meta : wp_get_attachment_metadata( $attachment_id, true );
+	$file = get_attached_file( $attachment_id );
+	if ( ! is_array( $meta ) || ! $file || ! file_exists( $file ) ) {
+		return $meta;
+	}
+	clearstatcache();
+	$size = @getimagesize( $file ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged -- unreadable files keep their stored numbers.
+	if ( is_array( $size ) && ! empty( $size[0] ) && ! empty( $size[1] ) ) {
+		$meta['width']  = (int) $size[0];
+		$meta['height'] = (int) $size[1];
+	}
+	if ( isset( $meta['filesize'] ) ) {
+		$meta['filesize'] = (int) filesize( $file );
+	}
+	if ( ! empty( $meta['sizes'] ) && is_array( $meta['sizes'] ) ) {
+		$dir = trailingslashit( dirname( $file ) );
+		foreach ( $meta['sizes'] as $name => $info ) {
+			if ( isset( $info['filesize'], $info['file'] ) && file_exists( $dir . $info['file'] ) ) {
+				$meta['sizes'][ $name ]['filesize'] = (int) filesize( $dir . $info['file'] );
+			}
+		}
+	}
+	return $meta;
+}
+
+/**
+ * Store the real numbers when they differ from what is stored.
+ *
+ * @param int $attachment_id Attachment ID.
+ * @return bool Whether the metadata was corrected.
+ */
+function lynbro_image_optimizer_save_real_metadata( $attachment_id ) {
+	$old = wp_get_attachment_metadata( $attachment_id, true );
+	$new = lynbro_image_optimizer_real_metadata( $attachment_id, $old );
+	if ( ! is_array( $new ) || $new === $old ) {
+		return false;
+	}
+	wp_update_attachment_metadata( $attachment_id, $new );
+	return true;
 }
 
 /**
@@ -306,7 +395,12 @@ function lynbro_image_optimizer_maybe_resize( $path, $mime, $max_width, $max_hei
 	if ( is_wp_error( $editor ) ) {
 		return false;
 	}
+	lynbro_image_optimizer_apply_rotation( $editor );
 	$editor->resize( $max_width, $max_height, false ); // No crop; keep aspect ratio.
+	if ( 'image/jpeg' === $mime ) {
+		// The compression step that follows sets the final quality; a low one here would count twice.
+		$editor->set_quality( 95 );
+	}
 	$saved = $editor->save( $path, $mime );
 	return ! is_wp_error( $saved );
 }
@@ -369,12 +463,117 @@ function lynbro_image_optimizer_auto_optimize_on_upload( $metadata, $attachment_
 	if ( empty( lynbro_image_optimizer_get_option( 'auto_optimize', 1 ) ) ) {
 		return $metadata;
 	}
-	if ( wp_attachment_is_image( $attachment_id ) ) {
+	if ( ! wp_attachment_is_image( $attachment_id ) ) {
+		return $metadata;
+	}
+	if ( lynbro_image_optimizer_is_done( $attachment_id ) ) {
+		lynbro_image_optimizer_optimize_rebuilt_files( $attachment_id, $metadata );
+	} else {
 		lynbro_image_optimizer_optimize_attachment( $attachment_id, false );
 	}
-	return $metadata;
+	// WordPress saves what this filter returns, so it must carry the new numbers.
+	return lynbro_image_optimizer_real_metadata( $attachment_id, $metadata );
 }
 add_filter( 'wp_generate_attachment_metadata', 'lynbro_image_optimizer_auto_optimize_on_upload', 20, 2 );
+
+/**
+ * Thumbnails were rebuilt for an image that is already optimized (a new theme with
+ * its own sizes, "Regenerate Thumbnails", `wp media regenerate`): treat the new files.
+ *
+ * Only files written during this request count. A file date alone proves nothing
+ * (moving a site renews all of them), and compressing an old file again costs quality.
+ *
+ * @param int                 $attachment_id Attachment ID.
+ * @param array<string,mixed> $metadata      Metadata just generated, maybe not stored yet.
+ * @return int Files treated.
+ */
+function lynbro_image_optimizer_optimize_rebuilt_files( $attachment_id, $metadata ) {
+	$mime = get_post_mime_type( $attachment_id );
+	$caps = lynbro_image_optimizer_capabilities();
+	$full = get_attached_file( $attachment_id );
+	if ( ! in_array( $mime, lynbro_image_optimizer_supported_mimes(), true ) || 'none' === $caps['library'] || ! $full ) {
+		return 0;
+	}
+	$files = lynbro_image_optimizer_attachment_files( $attachment_id );
+	foreach ( (array) ( $metadata['sizes'] ?? array() ) as $size ) {
+		if ( ! empty( $size['file'] ) ) {
+			$files[] = trailingslashit( dirname( $full ) ) . $size['file'];
+		}
+	}
+	$state   = lynbro_image_optimizer_get_state( $attachment_id );
+	$started = isset( $_SERVER['REQUEST_TIME'] ) ? (int) $_SERVER['REQUEST_TIME'] : time();
+	$since   = max( $started, (int) ( $state['time'] ?? 0 ) + 1 );
+	$options = lynbro_image_optimizer_get_options();
+	$quality = lynbro_image_optimizer_effective_jpeg_quality( $options['compression_level'], (int) $options['jpeg_quality'] );
+	$n       = 0;
+	clearstatcache();
+	foreach ( array_unique( $files ) as $file ) {
+		if ( file_exists( $file ) && (int) filemtime( $file ) >= $since ) {
+			lynbro_image_optimizer_process_file( $file, $mime, $quality, $options, $caps );
+			++$n;
+		}
+	}
+	if ( $n > 0 ) {
+		// The statistics follow the files on disk; the saving counted earlier stays.
+		clearstatcache();
+		$files                = array_filter( array_unique( $files ), 'file_exists' );
+		$copies               = lynbro_image_optimizer_nextgen_on_disk( $files );
+		$state['webp']        = $copies['webp'];
+		$state['avif']        = $copies['avif'];
+		$state['nextgen']     = $copies['bytes'];
+		$state['size_after']  = array_sum( array_map( 'filesize', $files ) );
+		$state['size_before'] = $state['size_after'] + (int) ( $state['saved'] ?? 0 );
+		$state['time']        = time();
+		update_post_meta( $attachment_id, LYNBRO_IMAGE_OPTIMIZER_META, $state );
+	}
+	return $n;
+}
+
+/**
+ * After an update from a version before 0.8.3: correct the stored width and height
+ * of images those versions had resized. Runs once, in the background.
+ *
+ * @return void
+ */
+function lynbro_image_optimizer_maybe_upgrade() {
+	$from = (string) get_option( 'lynbro_image_optimizer_version', '' );
+	if ( LYNBRO_IMAGE_OPTIMIZER_VERSION === $from ) {
+		return;
+	}
+	update_option( 'lynbro_image_optimizer_version', LYNBRO_IMAGE_OPTIMIZER_VERSION );
+	if ( version_compare( '' === $from ? '0' : $from, '0.8.3', '<' ) && ! wp_next_scheduled( 'lynbro_image_optimizer_fix_metadata_event' ) ) {
+		wp_schedule_single_event( time() + 30, 'lynbro_image_optimizer_fix_metadata_event' );
+	}
+}
+add_action( 'init', 'lynbro_image_optimizer_maybe_upgrade' );
+
+/**
+ * One background batch of the correction: at most 200 images or 15 seconds, then
+ * the next batch is scheduled from where this one stopped. No image file is touched.
+ *
+ * @return void
+ */
+function lynbro_image_optimizer_fix_metadata_batch() {
+	global $wpdb;
+	$cursor = (int) get_option( 'lynbro_image_optimizer_fix_cursor', 0 );
+	// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- one-time background pass over our own post meta.
+	$ids = array_map( 'intval', (array) $wpdb->get_col( $wpdb->prepare( "SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = %s AND post_id > %d ORDER BY post_id ASC LIMIT 200", LYNBRO_IMAGE_OPTIMIZER_META, $cursor ) ) );
+	$end = time() + 15;
+	foreach ( $ids as $id ) {
+		lynbro_image_optimizer_save_real_metadata( $id );
+		$cursor = $id;
+		if ( time() >= $end ) {
+			break;
+		}
+	}
+	if ( ! $ids || ( count( $ids ) < 200 && end( $ids ) === $cursor ) ) {
+		delete_option( 'lynbro_image_optimizer_fix_cursor' );
+		return;
+	}
+	update_option( 'lynbro_image_optimizer_fix_cursor', $cursor, false );
+	wp_schedule_single_event( time() + 30, 'lynbro_image_optimizer_fix_metadata_event' );
+}
+add_action( 'lynbro_image_optimizer_fix_metadata_event', 'lynbro_image_optimizer_fix_metadata_batch' );
 
 /**
  * Restore the backed-up original for an attachment and forget its state.

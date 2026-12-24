@@ -41,11 +41,16 @@ function lynbro_image_optimizer_rewrite_content( $content ) {
 		return $content;
 	}
 
-	return (string) preg_replace_callback(
-		'/<img\b[^>]*>/i',
+	// A <picture> the theme or another plugin already printed is matched as a whole
+	// and left alone: a <picture> inside a <picture> is invalid and hides the image's
+	// own sources.
+	$out = preg_replace_callback(
+		'/<picture\b.*?<\/picture\s*>|<img\b[^>]*>/is',
 		'lynbro_image_optimizer_wrap_img',
 		$content
 	);
+	// null = the regex engine gave up (backtrack limit on a huge page): show the page as it is.
+	return null === $out ? $content : $out;
 }
 add_filter( 'the_content', 'lynbro_image_optimizer_rewrite_content', 20 );
 add_filter( 'post_thumbnail_html', 'lynbro_image_optimizer_rewrite_content', 20 );
@@ -96,8 +101,8 @@ function lynbro_image_optimizer_rewrite_attachment_image( $html, $attachment_id 
 function lynbro_image_optimizer_wrap_img( $match ) {
 	$img = $match[0];
 
-	// Don't double-wrap, and skip images already inside a <picture> handled upstream.
-	if ( false !== stripos( $img, 'data-lynbro-io' ) ) {
+	// Don't double-wrap, and leave an existing <picture> as it is.
+	if ( 0 === stripos( $img, '<picture' ) || false !== stripos( $img, 'data-lynbro-io' ) ) {
 		return $img;
 	}
 
@@ -129,7 +134,10 @@ function lynbro_image_optimizer_wrap_img( $match ) {
 	// Mark the img so we never re-process it.
 	$img = preg_replace( '/<img\b/i', '<img data-lynbro-io="1"', $img, 1 );
 
-	return '<picture>' . $sources . $img . '</picture>';
+	// display:contents takes the wrapper out of the layout. As a box of its own it broke
+	// rules written for "figure > img": a cropped gallery (img height 100%) showed
+	// photos of different heights.
+	return '<picture style="display:contents">' . $sources . $img . '</picture>';
 }
 
 /**
@@ -214,5 +222,14 @@ function lynbro_image_optimizer_url_to_path( $url ) {
 	if ( false !== strpos( $relative, '..' ) ) {
 		return false;
 	}
-	return trailingslashit( $basedir ) . $relative;
+	$path = trailingslashit( $basedir ) . $relative;
+	// Non-ASCII file names (blåbær.jpg) are often percent-encoded in the URL.
+	if ( false !== strpos( $relative, '%' ) && ! file_exists( $path ) ) {
+		$decoded = rawurldecode( $relative );
+		if ( false !== strpos( $decoded, '..' ) || false !== strpos( $decoded, "\0" ) ) {
+			return false;
+		}
+		$path = trailingslashit( $basedir ) . $decoded;
+	}
+	return $path;
 }

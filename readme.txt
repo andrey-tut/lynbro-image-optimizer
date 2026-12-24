@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, lazy load, alt text
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.8.2
+Stable tag: 0.8.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,11 +18,11 @@ Next to local optimization it includes a **where-used + display-size report**. I
 
 = Free features (all local, no credits, no paywall) =
 
-* **Local compression** of JPEG and PNG via your server's GD or Imagick — lossless, glossy or lossy.
+* **Local compression** of JPEG and PNG via your server's GD or Imagick — glossy, lossy, or lossless (a JPEG keeps every byte; only its WebP/AVIF copies are made).
 * **WebP and AVIF generation** alongside your originals, with no paywall (AVIF when your server supports it; WebP otherwise).
 * **Next-gen delivery** through `<picture>` rewriting — server-agnostic and cache-safe, with automatic fallback for older browsers. No `.htaccess` edits.
 * **Smart resize on upload** — cap new uploads to a maximum dimension and never upscale.
-* **Lazy-load with zero layout shift** — native `loading="lazy"` with guaranteed width/height and an LCP-priority hint.
+* **Lazy-load with zero layout shift** — WordPress's native lazy loading with guaranteed width/height and a priority hint for the featured image.
 * **Bulk optimization** of your whole library in background batches, with live progress and **no per-image limits**. Never a single blocking request.
 * **Where-used scanner** — featured images, block editor images (`core/image`, gallery, cover, media-text) and classic content, cached in a dedicated table.
 * **Display-size report** — flags oversized images (retina-aware) and lists images that appear to be unused.
@@ -134,6 +134,18 @@ When generating metadata, the AI also judges whether the image genuinely fits th
 
 == Changelog ==
 
+= 0.8.3 =
+* Fix: cropped galleries (and other layouts that style the image inside its figure) keep their look when WebP/AVIF is served. The `<picture>` element took part in the layout, so photos of different shapes no longer filled their gallery cells.
+* Fix: after an image is resized, WordPress gets its real width, height and file size. Before, a 4000 px upload reduced to 2560 px was still announced to browsers as 4000 px wide. Images resized by earlier versions are corrected once in the background after the update; no image file is touched.
+* Fix: "Lossless" no longer re-encodes a JPEG (it was saved at quality 95). The file stays byte for byte as uploaded and only the WebP/AVIF copies are made.
+* Fix: thumbnails rebuilt after a theme change or with a regenerate tool are compressed and get their WebP/AVIF copies too. The full-size file is not compressed a second time.
+* Fix: WebP/AVIF is served for file names with letters such as æ, ø, å when the address is percent-encoded.
+* Fix: an image already inside a `<picture>` from the theme or another plugin is left alone.
+* Fix: `loading="lazy"` is no longer added to images WordPress leaves eager at the top of the page, and lazy loading a site has switched off stays off.
+* Old photos that rely on their EXIF orientation are turned upright before they are re-encoded, so they no longer end up on their side on servers with GD.
+* Right-sizing keeps the link to WordPress's own full-size original of large ("-scaled") uploads.
+* Removed the "Placeholder" setting: it had no effect.
+
 = 0.8.2 =
 * Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
 * On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
@@ -240,6 +252,9 @@ When generating metadata, the AI also judges whether the image genuinely fits th
 * Initial release: local JPEG/PNG compression, WebP/AVIF generation and delivery, smart resize, CLS-safe lazy-load, batched bulk optimization, and the where-used + display-size report.
 
 == Upgrade Notice ==
+
+= 0.8.3 =
+Fixes cropped galleries with WebP on, wrong image widths after a resize, "Lossless" for JPEG and missing WebP on rebuilt thumbnails.
 
 = 0.8.1 =
 Security: AI actions check access to each image and leave private posts of other users out of the AI context.

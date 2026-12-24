@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Image Optimizer
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-image-optimizer
  * Description:       Local, credit-free image optimization with WebP/AVIF, smart resize, lazy-load and a unique where-used + display-size report. Images are optimized on your own server.
- * Version:           0.8.2
+ * Version:           0.8.3
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_IMAGE_OPTIMIZER_VERSION', '0.8.2' );
+define( 'LYNBRO_IMAGE_OPTIMIZER_VERSION', '0.8.3' );
 define( 'LYNBRO_IMAGE_OPTIMIZER_FILE', __FILE__ );
 define( 'LYNBRO_IMAGE_OPTIMIZER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_IMAGE_OPTIMIZER_URL', plugin_dir_url( __FILE__ ) );
@@ -133,7 +133,7 @@ add_action( 'wp_initialize_site', 'lynbro_image_optimizer_on_new_site', 20 );
  * @return void
  */
 function lynbro_image_optimizer_deactivate() {
-	foreach ( array( 'lynbro_image_optimizer_bulk_event', 'lynbro_image_optimizer_scan_event' ) as $event ) {
+	foreach ( array( 'lynbro_image_optimizer_bulk_event', 'lynbro_image_optimizer_scan_event', 'lynbro_image_optimizer_fix_metadata_event' ) as $event ) {
 		$timestamp = wp_next_scheduled( $event );
 		if ( $timestamp ) {
 			wp_unschedule_event( $timestamp, $event );

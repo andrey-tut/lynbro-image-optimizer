@@ -4,8 +4,7 @@
  *
  * WordPress core already adds loading="lazy" since 5.5. This module makes sure
  * width/height are always present (so the browser reserves space and avoids
- * Cumulative Layout Shift), marks the likely LCP image as fetchpriority="high",
- * and optionally enables a lightweight low-quality placeholder.
+ * Cumulative Layout Shift) and marks the likely LCP image as fetchpriority="high".
  *
  * @package LynbroImageOptimizer
  */
@@ -23,20 +22,6 @@ function lynbro_image_optimizer_lazyload_enabled() {
 	}
 	return ! empty( lynbro_image_optimizer_get_option( 'lazyload_enabled', 1 ) );
 }
-
-/**
- * Ensure content images always carry loading="lazy".
- *
- * @param string $value The current default value for the loading attribute.
- * @return string
- */
-function lynbro_image_optimizer_force_lazy( $value ) {
-	if ( ! lynbro_image_optimizer_lazyload_enabled() ) {
-		return $value;
-	}
-	return $value ? $value : 'lazy';
-}
-add_filter( 'wp_lazy_loading_enabled', '__return_true' );
 
 /**
  * Guarantee width/height attributes on attachment images (CLS protection).
@@ -57,11 +42,9 @@ function lynbro_image_optimizer_ensure_dimensions( $attr, $attachment, $size ) {
 			$attr['height'] = (int) $src[2];
 		}
 	}
-	// Not on the image WordPress itself picked as the main one (fetchpriority
-	// high, no loading attribute): "fetch it first, but lazily" contradicts itself.
-	if ( empty( $attr['loading'] ) && 'high' !== ( $attr['fetchpriority'] ?? '' ) ) {
-		$attr['loading'] = 'lazy';
-	}
+	// The loading attribute is WordPress' decision: when it left "lazy" out, the image
+	// is at the top of the page (or the theme asked for that), and adding it back
+	// would delay what the visitor sees first.
 	return $attr;
 }
 add_filter( 'wp_get_attachment_image_attributes', 'lynbro_image_optimizer_ensure_dimensions', 10, 3 );

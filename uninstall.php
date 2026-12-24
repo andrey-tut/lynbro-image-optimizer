@@ -19,6 +19,7 @@ $lynbro_image_optimizer_opts       = get_option( 'lynbro_image_optimizer_options
 $lynbro_image_optimizer_keep_files = is_array( $lynbro_image_optimizer_opts ) && ! empty( $lynbro_image_optimizer_opts['keep_originals_on_uninstall'] );
 
 delete_option( 'lynbro_image_optimizer_version' );
+delete_option( 'lynbro_image_optimizer_fix_cursor' );
 delete_option( 'lynbro_image_optimizer_options' );
 delete_option( 'lynbro_image_optimizer_db_version' );
 delete_option( 'lynbro_image_optimizer_job' );
@@ -46,7 +47,7 @@ $lynbro_image_optimizer_device_table = $wpdb->prefix . 'lynbro_io_device';
 $wpdb->query( "DROP TABLE IF EXISTS {$lynbro_image_optimizer_device_table}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.DirectDatabaseQuery,PluginCheck.Security.DirectDB.UnescapedDBParameter -- one-time uninstall cleanup; table name from $wpdb->prefix.
 
 // Clear scheduled events.
-foreach ( array( 'lynbro_image_optimizer_bulk_event', 'lynbro_image_optimizer_scan_event' ) as $lynbro_image_optimizer_event ) {
+foreach ( array( 'lynbro_image_optimizer_bulk_event', 'lynbro_image_optimizer_scan_event', 'lynbro_image_optimizer_fix_metadata_event' ) as $lynbro_image_optimizer_event ) {
 	$lynbro_image_optimizer_timestamp = wp_next_scheduled( $lynbro_image_optimizer_event );
 	if ( $lynbro_image_optimizer_timestamp ) {
 		wp_unschedule_event( $lynbro_image_optimizer_timestamp, $lynbro_image_optimizer_event );
