@@ -59,12 +59,12 @@ $lynbro_image_optimizer_uploads = wp_upload_dir();
 if ( ! $lynbro_image_optimizer_keep_files && empty( $lynbro_image_optimizer_uploads['error'] ) && ! empty( $lynbro_image_optimizer_uploads['basedir'] ) ) {
 	$lynbro_image_optimizer_dir = trailingslashit( $lynbro_image_optimizer_uploads['basedir'] ) . 'lynbro-io-originals';
 	if ( is_dir( $lynbro_image_optimizer_dir ) ) {
-		require_once ABSPATH . 'wp-admin/includes/file.php';
-		WP_Filesystem();
-		global $wp_filesystem;
-		if ( $wp_filesystem ) {
-			$wp_filesystem->delete( $lynbro_image_optimizer_dir, true );
-		}
+		// Direct: the files were written by PHP, so PHP can delete them. WP_Filesystem() asks for
+		// FTP access where PHP is not the owner of the WordPress files, and the call then ends in a fatal error.
+		require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-base.php';
+		require_once ABSPATH . 'wp-admin/includes/class-wp-filesystem-direct.php';
+		$lynbro_image_optimizer_fs = new WP_Filesystem_Direct( null );
+		$lynbro_image_optimizer_fs->delete( $lynbro_image_optimizer_dir, true );
 	}
 }
 

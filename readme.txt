@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, lazy load, alt text
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.8.3
+Stable tag: 0.8.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -133,6 +133,9 @@ When generating metadata, the AI also judges whether the image genuinely fits th
 6. The "Missing alt" worklist — every image without alt text in one list, ready for the AI tools or a manual fix.
 
 == Changelog ==
+
+= 0.8.4 =
+* Fix: deleting the plugin stopped with a fatal error on servers where PHP runs as another user than the owner of the WordPress files, and the folder with saved originals stayed behind.
 
 = 0.8.3 =
 * Fix: cropped galleries (and other layouts that style the image inside its figure) keep their look when WebP/AVIF is served. The `<picture>` element took part in the layout, so photos of different shapes no longer filled their gallery cells.
